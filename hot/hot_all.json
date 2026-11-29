@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:42:57Z",
+ "updated": "2026-11-29T17:59:09Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
@@ -17,7 +17,7 @@
     "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
     "alt_en": "A flooded street and houses"
    },
-   "outlets": 2,
+   "outlets": 1,
    "count": 3,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
@@ -36,28 +36,82 @@
    },
    "items": [
     {
-     "title": "“ชมพู่ อารยา” รับเปิดใจดัน ‘พายุ’ สู่สนามแข่งระดับโลก ย้ำบางเรื่องข่าวปั่นกระแสจนเกินความจริง!",
-     "url": "https://www.dailynews.co.th/news/6399520/",
+     "title": "ภาคใต้ฝนตกหนัก ฝนสะสมเกิน 150 มม. กรมธรณีเตือนทั้ง 14 จังหวัด ระวังดินถล่ม-น้ำป่า จนถึง 30 พ.ย.",
+     "url": "https://www.matichon.co.th/local/news_5995398",
      "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-11-29T07:30:00Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T13:39:28Z"
     },
     {
-     "title": "พยากรณ์อากาศ 29 พ.ย. 69 เตือนภาคใต้ฝนตกหนักมาก ระวังน้ำท่วมฉับพลัน ไทยตอนบนอากาศเย็น-ลมแรง",
-     "url": "https://www.prachachat.net/news/news-2104008",
+     "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
+     "url": "https://www.matichon.co.th/region/news_5995197",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-29T00:54:50Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:21:01Z"
     },
     {
-     "title": "ระทึก! ฝนหนักสุราษฎร์ฯ น้ำท่วมหลายจุด เร่งช่วยหนุ่มข้ามถนนไฟดูดหมดสติ",
-     "url": "https://www.dailynews.co.th/news/6399858/",
+     "title": "เตือนภัยสายทาสอย่าชะล่าใจ เลี้ยงระบบปิด ฉีดวัคซีนครบ โดนกัด ก็เสี่ยงติดเชื้อรุนแรง",
+     "url": "https://www.matichon.co.th/local/news_5995180",
      "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-11-29T07:03:38Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:05:57Z"
+    }
+   ]
+  },
+  {
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
+   },
+   "outlets": 1,
+   "count": 3,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 40,
+    "date": "2026-11-23",
+    "url": "agriculture/2569/#read-40"
+   },
+   "items": [
+    {
+     "title": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’",
+     "url": "https://www.matichon.co.th/local/news_5995147",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T09:42:21Z"
+    },
+    {
+     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
+     "url": "https://www.matichon.co.th/politics/news_5994556",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T02:20:14Z"
+    },
+    {
+     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
+     "url": "https://www.matichon.co.th/economy/news_5993050",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-27T10:10:25Z"
     }
    ]
   },
@@ -75,7 +129,7 @@
     "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
     "alt_en": "A border checkpoint building"
    },
-   "outlets": 2,
+   "outlets": 1,
    "count": 2,
    "body": {
     "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
@@ -112,52 +166,6 @@
    ]
   },
   {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 1,
-   "count": 2,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
-   },
-   "items": [
-    {
-     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
-     "url": "https://www.matichon.co.th/politics/news_5994556",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-29T02:20:14Z"
-    },
-    {
-     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
-     "url": "https://www.matichon.co.th/economy/news_5993050",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-27T10:10:25Z"
-    }
-   ]
-  },
-  {
    "id": "drought",
    "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
    "en": "Drought and water for farms",
@@ -190,35 +198,35 @@
    },
    "items": [
     {
-     "title": "สุชาติสั่ง คพ. เฝ้าระวังแหล่งน้ำข้ามพรมแดน เร่งตรวจแม่น้ำกระบุรีและน้ำประปาหมู่บ้านระนอง",
-     "url": "https://www.matichon.co.th/local/news_5994944",
+     "title": "ทส.เร่งของบเพิ่ม เจาะบ่อบาดาลอีก 13 บ่อ ดูแลคนแม่สาย หารือเมียนมาพรุ่งนี้ แก้มลพิษข้ามแดน",
+     "url": "https://www.matichon.co.th/local/news_5995380",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-29T07:40:26Z"
+     "date": "2026-11-29T13:18:40Z"
     }
    ]
   },
   {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
    "icon": "cs-security",
    "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
@@ -226,18 +234,18 @@
     "url": "military/2569/"
    },
    "meeting": {
-    "n": 26,
+    "n": 32,
     "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
+    "url": "military/2569/sub-military.html#read-32"
    },
    "items": [
     {
-     "title": "แก๊งมิจฉาชีพหลอกเด็กวัย 19 ปี อ้างเอี่ยวบัญชีม้า สอนวิธีงัดตู้เซฟ สูญเงินเฉียด 3 ล้านบาท",
-     "url": "https://www.matichon.co.th/local/crime/news_5994784",
+     "title": "สหรัฐฯ ไม่พอใจ ญี่ปุ่นเล็งจัดสรรงบกลาโหม 5 ปี ไม่ถึง 60 ล้านล้านเยน",
+     "url": "https://www.infoquest.co.th/2026/686913",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-29T05:35:45Z"
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-11-29T08:33:56Z"
     }
    ]
   },
@@ -318,48 +326,6 @@
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
      "date": "2026-11-29T03:10:00Z"
-    }
-   ]
-  },
-  {
-   "id": "socialsec",
-   "th": "ประกันสังคม",
-   "en": "Social security",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/socialsec",
-    "credit": "SquidHomme",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
-    "alt_th": "ป้ายกระทรวงแรงงาน",
-    "alt_en": "The Ministry of Labour sign"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
-    "en": "Subcommittee on Social Security",
-    "url": "labour/2569/sub-socialsec.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "labour/2569/sub-socialsec.html#read-20"
-   },
-   "items": [
-    {
-     "title": "เปิดข้อกฎหมาย ผู้ทรงคุณวุฒิในบอร์ดประกันสังคม ใครแต่งตั้ง มีอำนาจมากน้อยแค่ไหน",
-     "url": "https://www.bbc.com/thai/articles/cmgj3yz23qqgo?at_medium=RSS&at_campaign=rss",
-     "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-11-27T13:16:45Z"
     }
    ]
   }
