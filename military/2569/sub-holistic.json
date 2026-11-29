@@ -15,7 +15,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=qeqAdogCeAwpNS6gkRw"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "media/sub-holistic-v24pre.mp4",
+    "poster": "img/poster-sub-holistic-24pre.jpg",
+    "vtt": "media/sub-holistic-v24pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:07",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "holistic-24p",
+    "size": 5264678
+   },
+   "videos": [
+    {
+     "src": "media/sub-holistic-v24pre.mp4",
+     "poster": "img/poster-sub-holistic-24pre.jpg",
+     "vtt": "media/sub-holistic-v24pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:07",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "holistic-24p",
+     "size": 5264678
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "upcoming": true,
@@ -58,7 +83,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=339Xat5lSLYtwH2yDlo"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "media/sub-holistic-v23pre.mp4",
+    "poster": "img/poster-sub-holistic-23pre.jpg",
+    "vtt": "media/sub-holistic-v23pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:59",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "holistic-23p",
+    "size": 5014570
+   },
+   "videos": [
+    {
+     "src": "media/sub-holistic-v23pre.mp4",
+     "poster": "img/poster-sub-holistic-23pre.jpg",
+     "vtt": "media/sub-holistic-v23pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:59",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "holistic-23p",
+     "size": 5014570
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "upcoming": true,
