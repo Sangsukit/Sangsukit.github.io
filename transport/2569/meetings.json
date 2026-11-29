@@ -7,15 +7,19 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Vy7GUt77pfmOsBdlhk2ogp4IUaz00dot3SKvtETPaBo5_hEebyVU9ZR5Oid_j7jnrw2R2kzCmL4I67zGSasUYHAC3q16HwttqQSPwQZU8qiCGiXZAYY6yjNOeTXEQwcsMtdCZQHOkqz1Hui9nz_0cljsm57nVhVvr99o3Q==&ref=11216957"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v2lNnIuDSECWKEF6wtKgSEpIQtdFRXkE9EwmEaY8IRBzRBYZqozwWt6sNRMAn_myO7jVl5KP2051NyMNDdfnQzRYOFaavy6XKfZZd7qcd1SCfNKByUK60mm4QerTrTAR1eNVq02TCmqT6Lkgh6MkFZUu-rSn7A0eF3jXJw==&ref=11216957"
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vMBRftuY3yKQfDZ3I5xy-wyS6mJT-6_WqNudNXBaGJBVMLrA6-iUdeeIXnkgs189i37U__eLAWcKarwBytz4JRkzhFdI5hJTdF-MvmQnM-nnDLuyUGQiPvIKxMp6zPlES1hryuxd_ajuFW1aKpk4g4yAaKfCGez9BFHXXQ==&ref=11244188"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=LOt4c8t5922VfS9MYPCQkUekPxUYzxhDJMod9eUruGr8Y-loLG8Zx5Fyb0DthqQSK8pwdjlZoGN3YBAVimix3EDXGeAl3vQT9MXI5W08Bp7-owKqxQdEKaPOsxCF4IeAXBdBrnANGCYQmPQPxpY5FVezmBc-CtL2aT6jVQ==&ref=11244188"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=y1_TRYmdbDyzpgVdN77Jud5u-ezm1mdVlq2DfNvWIFP_ogz6IG5IOgiIQgEke6Q_qswDCQEv9eT-PdBo7y-MT_QF4Ao_xxjyfATT_qip54l3gl6FEIBudkTUft7bWklAWTz0JV6vvY1SHi4e7npg-GS09vhuniLJH7DfvQ==&ref=11274952"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=isK_aFYphrCiByENb_E"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=aXkuqfhZo0mM_ZbyMmA"
    }
   ],
   "media": {
@@ -46,43 +50,29 @@
   },
   "chair": "นายวุฒิชาติ กัลยาณมิตร",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
-  "headline": "สายการบินขนาดเล็ก และแนวคิดการลงทุนโครงการเมืองใหม่คลองไทย",
-  "summary": "การประชุมวันพุธที่ 25 พฤศจิกายน 2569 เวลา 14.00 น. ห้องประชุมกรรมาธิการ CB 411 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุมและระเบียบวาระการประชุม วาระคือการพิจารณาศึกษาแนวทางส่งเสริมสายการบินขนาดเล็กเพื่อเชื่อมโยงโครงข่ายการคมนาคมทางอากาศ โดยรับฟังข้อมูลจากสำนักงานนโยบายและแผนการขนส่งและจราจร (สนข.) และสำนักงานการบินพลเรือนแห่งประเทศไทย (กพท.) และการพิจารณาข้อเสนอแนวคิดเกี่ยวกับรูปแบบการลงทุนในโครงการเมืองใหม่คลองไทย โดยเชิญผู้แทนคณะกรรมาธิการการเศรษฐกิจ การเงิน และการคลัง วุฒิสภา เข้าร่วมประชุม นอกจากนี้มีรายงานความคืบหน้าการพิจารณาร่างพระราชบัญญัติที่มีผู้แทนของคณะกรรมาธิการร่วมพิจารณา และเรื่องร้องเรียน เช่น ข้อเสนอให้คงเที่ยวบินเส้นทางดอนเมือง–น่าน สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "headline": "ส่งเสริมสายการบินขนาดเล็ก และข้อเสนอแนวคิดการลงทุนโครงการเมืองใหม่คลองไทย",
+  "summary": "ที่ประชุมพิจารณาแนวทางส่งเสริมสายการบินขนาดเล็กและอากาศยานขึ้นลงบนผิวน้ำ (Seaplane) เพื่อเชื่อมเมืองหลักกับเมืองรองและเชื่อมเส้นทางบินระหว่างภูมิภาคโดยตรง โดยเน้นทบทวนกฎหมาย ระเบียบ และอัตราค่าธรรมเนียมขึ้นลง ค่าจอด และค่าบริการภาคพื้นดินให้เหมาะกับขนาดและจำนวนที่นั่งของอากาศยาน ควบคู่กับมาตรฐานความปลอดภัยการบินตามหลักสากล ที่ประชุมรับฟังข้อมูลจากสำนักงานนโยบายและแผนการขนส่งและจราจร (สนข.) เรื่องแผนพัฒนาโครงข่ายคมนาคมเชื่อมเมืองหลักและเมืองรอง และจากสำนักงานการบินพลเรือนแห่งประเทศไทย (กพท.) เรื่องนโยบายการบินพลเรือนและการอนุญาตประกอบกิจการ ผู้ประกอบการสายการบินขนาดเล็กสะท้อนปัญหา เช่น ค่าบริการภาคพื้นดินที่สูง ข้อจำกัดของเที่ยวบินแบบไม่ประจำ ข้อกำหนดเรื่องจำนวนนักบิน และความไม่พร้อมของสถานีเติมเชื้อเพลิงและศูนย์ซ่อมบำรุงในท่าอากาศยานเมืองรอง มติให้ฝ่ายเลขานุการรวบรวมปัญหาและข้อเสนอเพื่อประกอบการทบทวนกฎหมาย ระเบียบ และอัตราค่าธรรมเนียม จากนั้นที่ประชุมรับทราบผลการศึกษาโครงการคลองไทยของคณะกรรมาธิการชุดต่าง ๆ ที่ผ่านมา และรับฟังข้อเสนอแนวคิดจากผู้แทนคณะกรรมาธิการการเศรษฐกิจ การเงิน และการคลัง วุฒิสภา เรื่องการพัฒนาเมืองใหม่ควบคู่กับคลองคู่ตามแนวเส้นทาง R9A จากอำเภอสิเกา จังหวัดตรัง ถึงอำเภอระโนด จังหวัดสงขลา ระยะทางประมาณ 135 กิโลเมตร โดยเสนอให้ภาคเอกชนลงทุนโดยไม่ใช้งบประมาณแผ่นดิน ข้อเสนอประมาณการมูลค่าลงทุนเบื้องต้น 5.5–9 ล้านล้านบาท พร้อมแนวทางชดเชยและเยียวยาผู้ได้รับผลกระทบ คณะกรรมาธิการให้ความสำคัญกับความเป็นไปได้ ความคุ้มค่า และผลกระทบด้านสังคม สิ่งแวดล้อม และความมั่นคง มติให้คณะอนุกรรมาธิการด้านท่าเรือน้ำลึกฝั่งอันดามันรับข้อเสนอไปศึกษาเพิ่มเติมโดยเปรียบเทียบกับผลการศึกษาที่ผ่านมา",
   "items": [
    [
-    "แนวทางส่งเสริมสายการบินขนาดเล็กเพื่อเชื่อมโยงโครงข่ายการคมนาคมทางอากาศ",
-    "วาระที่ 3.1",
+    "แนวทางส่งเสริมสายการบินขนาดเล็กและอากาศยานขึ้นลงบนผิวน้ำ: ให้ฝ่ายเลขานุการรวบรวมปัญหาและข้อเสนอเพื่อทบทวนกฎหมาย ระเบียบ และอัตราค่าธรรมเนียม",
+    "พิจารณา",
     "other"
    ],
    [
-    "ข้อเสนอแนวคิดเกี่ยวกับรูปแบบการลงทุนในโครงการเมืองใหม่คลองไทย (เชิญคณะกรรมาธิการการเศรษฐกิจ การเงิน และการคลัง วุฒิสภา)",
-    "วาระที่ 3.2",
+    "ข้อเสนอแนวคิดรูปแบบการลงทุนโครงการเมืองใหม่คลองไทย: ให้คณะอนุกรรมาธิการด้านท่าเรือน้ำลึกฝั่งอันดามันศึกษาเพิ่มเติม",
+    "พิจารณา",
     "other"
-   ],
-   [
-    "รายงานความคืบหน้าการพิจารณาร่างพระราชบัญญัติที่มีผู้แทนของคณะกรรมาธิการร่วมพิจารณา เช่น ร่างพระราชบัญญัติการเดินเรือในน่านน้ำไทย",
-    "วาระที่ 3.3",
-    "bill"
-   ],
-   [
-    "เรื่องร้องเรียน: จุดกลับรถบนทางหลวงหมายเลข 403 จังหวัดตรัง และข้อเสนอให้คงเที่ยวบินเส้นทางดอนเมือง–น่าน",
-    "วาระที่ 3.4",
-    "complaint"
    ]
   ],
   "tags": [
    "สายการบินขนาดเล็ก",
-   "คลองไทย",
-   "วาระการประชุม"
+   "Seaplane",
+   "คลองไทย"
   ],
-  "places": [],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CB 411 ชั้น 4 อาคารรัฐสภา"
-  }
+  "places": [
+   "ตรัง",
+   "สงขลา"
+  ]
  },
  {
   "n": 26,
@@ -92,21 +82,24 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Z7zvuJOSSN_ePIrBlJhYNgEtBsDxeQChUFwLyHP-zZq80L0Dm_670z2H3hSw04Fxv6e91-3Td2pEk7Lq6BzaAOz_8Cio0IEqJbeJN8fymuIUp9ULXVT3Xwj_ZUueMeghGpsZvr6oFuec4NAT9c7XGJyiirNCP_YlAq3F5Q==&ref=11165507",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wRxplW-jPhynVl69EM5NV9If5MFroElni4xOnkBnaRQpxgtI-OrpQJxAbxD1VlyM8SxI4w8B6akI2gbhgKvggxstdDyMgD_4FJXlZ3B2l1f6_3apLEuhDLMjL5sJ3oguRfxKjVQYc1OLSVomFqK9c5rdxKgJtpj6kdUSDA==&ref=11165507",
     "size": 148966
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SGBrybD6Q3PrVsbtlJubMfnaLxArhMuQVLeqN963Hoqn9DTn0_IOhO_Mlvoet9UQ86wRIv2sOHrnN-VrcmZsYoKtjyjopj-IHuUmrBKly7JXRgQpQozRkhqwc2dHsHExa_oMkSzcRNbBPs0fz-xE2095mMw5KAPY2ZdEzg==&ref=11194703"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=86Wpb2fW2KAm2wgKDlnTbLOrJLD8OkqH1k_KSdIlJpgvugbjGyqYxify0eihX5xFOIc5yp04jbqp2qJ5Q8lp3m_hpkU-AlZPF0z0YHnY6XC0G__KqZr17SRuXyGhL7w59ggM9BQZnzxug0xgU6MLzT_KNWuBziV7qJ__og==&ref=11194703"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n2j--oTHeqmQLzwR4pH-V3W7uJJCDhxdjboKGnB9NEBYZzb7TJf_Q4O1dyA4usf6RlDKOkjgbOjdeMx7nmfD7HQZ10cHCkIMAxravhiH9DV03r9CMFii-k3Gww1C7S-FHuTeprZD8MZQxWgwUIKkaKkFJRlNVt0-mCr6mw==&ref=11216407",
-    "size": 7526097
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=RA3qvPz0thgEt2xaudhV5c-N6fYoZ99vxsDccE9ZSCTjXsfTkXq-uYukvISG53tP6A1q0WDlmbeZMAyFHqG6fHoE92yBzKOsQZbzf4vY8JwcXh6n1JRQ4U9gdfTizrsSaXw8ewPQO0V9q74KzXwNt8X5oug3UYFR1uXCLQ==&ref=11216407"
+   },
+   {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2l3VdyoUUTXIecFs8TQeWRBDMOfHJGHipoARkCYC1TgIsPqhwdMxIHzMKXZ8Dw7xzzZnmvb5f8-4MujLmHZmqN8PDmgwSs_YpE5U2b42nPtTac2csLC_XgR7dezHKyPuI4ErWA7Nl27gChT6OHI4ukFfDyrXk8iFsjEwnQ==&ref=11264794"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=kNV8NuZF0e3hIKJOP1g"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=29UpPG0RbLyZFv8adZA"
    }
   ],
   "media": {
