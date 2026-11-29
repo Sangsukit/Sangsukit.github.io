@@ -1,66 +1,8 @@
 {
- "updated": "2026-11-28T23:46:29Z",
+ "updated": "2026-11-29T07:42:57Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 3,
-   "count": 3,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "military/2569/sub-holistic.html#read-20"
-   },
-   "items": [
-    {
-     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
-     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
-     "lang": "en",
-     "outlet_th": "ซีเอ็นเอ",
-     "outlet_en": "CNA",
-     "date": "2026-11-28T13:23:00Z"
-    },
-    {
-     "title": "ไทย-เมียนมาเปิดแผน 3 ปี สกัดมลพิษข้ามแดน ลุยตรวจแม่น้ำกก-สาย คุมแร่เสี่ยงปนเปื้อน",
-     "url": "https://www.prachachat.net/economic/news-2103876",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-28T03:25:53Z"
-    },
-    {
-     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
-     "url": "https://www.matichon.co.th/economy/news_5993004",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-27T09:43:13Z"
-    }
-   ]
-  },
   {
    "id": "disaster",
    "th": "น้ำท่วมและภัยพิบัติ",
@@ -94,128 +36,78 @@
    },
    "items": [
     {
-     "title": "อุตุฯ เตือนภาคใต้รับมือฝนถล่มหนักถึงหนักมาก เสี่ยงน้ำท่วมฉับพลัน-น้ำป่าไหลหลาก",
-     "url": "https://www.dailynews.co.th/news/6398957/",
+     "title": "“ชมพู่ อารยา” รับเปิดใจดัน ‘พายุ’ สู่สนามแข่งระดับโลก ย้ำบางเรื่องข่าวปั่นกระแสจนเกินความจริง!",
+     "url": "https://www.dailynews.co.th/news/6399520/",
      "lang": "th",
      "outlet_th": "เดลินิวส์",
      "outlet_en": "Daily News",
-     "date": "2026-11-28T23:00:00Z"
+     "date": "2026-11-29T07:30:00Z"
     },
     {
-     "title": "ชมพู่ เปิดใจดัน ‘พายุ’ สู่สนามแข่งโลก วางแผนควบคู่เรื่องเรียน- เคลียร์ชัดยังไม่มีเพจออฟฟิเชียล",
-     "url": "https://www.matichon.co.th/entertainment/news_5994433",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-28T12:35:08Z"
-    },
-    {
-     "title": "ปลัด มท. จี้ท้องถิ่นเชียงใหม่ คุมเข้ม ‘ไฟป่า-ฝุ่นควัน’ ก่อนอากาศปิด ย้ำเผาซ้ำซากต้องมีคนรับผิดชอบ!",
-     "url": "https://www.matichon.co.th/politics/news_5994301",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-28T10:24:23Z"
-    }
-   ]
-  },
-  {
-   "id": "jobs",
-   "th": "การหางานและแรงงานต่างชาติ",
-   "en": "Jobs and migrant workers",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/jobs",
-    "credit": "Bigcitydata",
-    "lic": "CC BY 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Park_Silom_-_Bangkok.jpg",
-    "alt_th": "อาคารสำนักงานย่านสีลม กรุงเทพฯ",
-    "alt_en": "Office towers in Silom, Bangkok"
-   },
-   "outlets": 2,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการด้านการจัดหางานและพัฒนาฝีมือแรงงาน",
-    "en": "Subcommittee on Employment and Skills",
-    "url": "labour/2569/sub-employment.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "meeting": {
-    "n": 24,
-    "date": "2026-11-18",
-    "url": "labour/2569/sub-employment.html#read-24"
-   },
-   "items": [
-    {
-     "title": "ยืนยันเดอะมอลล์โคราชไปต่อ 100% ไม่มีคนตกงาน เตรียมแถลง 1 ธ.ค.นี้",
-     "url": "https://www.prachachat.net/economic/local-economy/news-2103966",
+     "title": "พยากรณ์อากาศ 29 พ.ย. 69 เตือนภาคใต้ฝนตกหนักมาก ระวังน้ำท่วมฉับพลัน ไทยตอนบนอากาศเย็น-ลมแรง",
+     "url": "https://www.prachachat.net/news/news-2104008",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-11-28T12:10:49Z"
+     "date": "2026-11-29T00:54:50Z"
     },
     {
-     "title": "100% ไม่ปิด!! ‘ศุภลักษณ์ อัมพุช’ ยันเอง เดอะมอลล์โคราช ไปต่อ พนง.อยู่ครบไม่มีใครตกงาน",
-     "url": "https://www.matichon.co.th/region/news_5994411",
+     "title": "ระทึก! ฝนหนักสุราษฎร์ฯ น้ำท่วมหลายจุด เร่งช่วยหนุ่มข้ามถนนไฟดูดหมดสติ",
+     "url": "https://www.dailynews.co.th/news/6399858/",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-28T11:52:17Z"
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-11-29T07:03:38Z"
     }
    ]
   },
   {
-   "id": "socialsec",
-   "th": "ประกันสังคม",
-   "en": "Social security",
-   "icon": "cs-labour",
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
    "photo": {
-    "src": "hot/img/socialsec",
-    "credit": "SquidHomme",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
-    "alt_th": "ป้ายกระทรวงแรงงาน",
-    "alt_en": "The Ministry of Labour sign"
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
    },
    "outlets": 2,
    "count": 2,
    "body": {
-    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
-    "en": "Subcommittee on Social Security",
-    "url": "labour/2569/sub-socialsec.html"
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
    },
    "meeting": {
     "n": 20,
     "date": "2026-11-11",
-    "url": "labour/2569/sub-socialsec.html#read-20"
+    "url": "military/2569/sub-holistic.html#read-20"
    },
    "items": [
     {
-     "title": "ก่อแก้ว ท้า ‘ธนพงษ์’ โชว์เอกสาร กกต.ประกันสังคม เตือนไม่เปิดตอนนี้ยิ่งถูกสงสัย",
-     "url": "https://www.matichon.co.th/politics/news_5994306",
+     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
+     "lang": "en",
+     "outlet_th": "ซีเอ็นเอ",
+     "outlet_en": "CNA",
+     "date": "2026-11-28T13:23:00Z"
+    },
+    {
+     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
+     "url": "https://www.matichon.co.th/economy/news_5993004",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-28T10:37:08Z"
-    },
-    {
-     "title": "เปิดข้อกฎหมาย ผู้ทรงคุณวุฒิในบอร์ดประกันสังคม ใครแต่งตั้ง มีอำนาจมากน้อยแค่ไหน",
-     "url": "https://www.bbc.com/thai/articles/cmgj3yz23qqgo?at_medium=RSS&at_campaign=rss",
-     "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-11-27T13:16:45Z"
+     "date": "2026-11-27T09:43:13Z"
     }
    ]
   },
@@ -248,12 +140,12 @@
    },
    "items": [
     {
-     "title": "อนุทิน เปิดเบื้องหลังดีลภาษีมะกัน 18 % เขียนจดหมายลายมือถึง ทรัมป์ แลกหอมมะลิ-ข้าวโพด",
-     "url": "https://www.matichon.co.th/politics/news_5994436",
+     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
+     "url": "https://www.matichon.co.th/politics/news_5994556",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-28T23:00:28Z"
+     "date": "2026-11-29T02:20:14Z"
     },
     {
      "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
@@ -298,12 +190,54 @@
    },
    "items": [
     {
-     "title": "สุชาติ ห่วงชาวบ้านลุ่มน้ำกก สั่งเร่งหาแหล่งน้ำผิวดินสะอาดทดแทน ลดใช้น้ำเสี่ยงสารพิษ",
-     "url": "https://www.matichon.co.th/region/news_5994418",
+     "title": "สุชาติสั่ง คพ. เฝ้าระวังแหล่งน้ำข้ามพรมแดน เร่งตรวจแม่น้ำกระบุรีและน้ำประปาหมู่บ้านระนอง",
+     "url": "https://www.matichon.co.th/local/news_5994944",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-28T12:02:43Z"
+     "date": "2026-11-29T07:40:26Z"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
+   },
+   "items": [
+    {
+     "title": "แก๊งมิจฉาชีพหลอกเด็กวัย 19 ปี อ้างเอี่ยวบัญชีม้า สอนวิธีงัดตู้เซฟ สูญเงินเฉียด 3 ล้านบาท",
+     "url": "https://www.matichon.co.th/local/crime/news_5994784",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T05:35:45Z"
     }
    ]
   },
@@ -336,12 +270,96 @@
    },
    "items": [
     {
-     "title": "ราคาข้าวเปลือกแม่สายฟื้นแตะตันละ 10,000 บาท พาณิชย์เปิดตลาดนัด วันแรกรับซื้อเกือบ 400 ตัน",
-     "url": "https://www.prachachat.net/economic/news-2103960",
+     "title": "ค้าภายใน เปิดตลาดนัดข้าวเปลือกแม่สาย สร้างความมั่นใจไร้สารพิษ ปลื้มราคาทะลุตันละ 1 หมื่น",
+     "url": "https://www.matichon.co.th/economy/news_5994618",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T03:27:50Z"
+    }
+   ]
+  },
+  {
+   "id": "livestock",
+   "th": "ปศุสัตว์และประมง",
+   "en": "Livestock and fisheries",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/livestock",
+    "credit": "Love Krittaya",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "alt_th": "วัวกินหญ้าในทุ่งนา",
+    "alt_en": "A cow grazing in a rice field"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
+    "en": "Subcommittee on Livestock and Fisheries Standards",
+    "url": "agriculture/2569/sub-livestock.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 7,
+    "date": "2026-07-15",
+    "url": "agriculture/2569/sub-livestock.html#read-7"
+   },
+   "items": [
+    {
+     "title": "คะตะลิสต์ x ทวีภัณฑ์ภูเก็ต ชูไข่ไก่ไร้กรง-สวัสดิภาพสัตว์ ปั้นเมืองอาหารยั่งยืน",
+     "url": "https://www.prachachat.net/sd/news-2103571",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-11-28T11:27:38Z"
+     "date": "2026-11-29T03:10:00Z"
+    }
+   ]
+  },
+  {
+   "id": "socialsec",
+   "th": "ประกันสังคม",
+   "en": "Social security",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/socialsec",
+    "credit": "SquidHomme",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
+    "alt_th": "ป้ายกระทรวงแรงงาน",
+    "alt_en": "The Ministry of Labour sign"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
+    "en": "Subcommittee on Social Security",
+    "url": "labour/2569/sub-socialsec.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "labour/2569/sub-socialsec.html#read-20"
+   },
+   "items": [
+    {
+     "title": "เปิดข้อกฎหมาย ผู้ทรงคุณวุฒิในบอร์ดประกันสังคม ใครแต่งตั้ง มีอำนาจมากน้อยแค่ไหน",
+     "url": "https://www.bbc.com/thai/articles/cmgj3yz23qqgo?at_medium=RSS&at_campaign=rss",
+     "lang": "th",
+     "outlet_th": "บีบีซีไทย",
+     "outlet_en": "BBC News Thai",
+     "date": "2026-11-27T13:16:45Z"
     }
    ]
   }
