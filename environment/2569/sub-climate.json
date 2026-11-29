@@ -1,14 +1,49 @@
 [
  {
   "n": 5,
-  "date": "2026-11-26",
-  "cancelled": true,
+  "date": "2026-12-03",
+  "time": "13.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา",
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p2jaXi23JxxcSkQ4ZKaU6IbnZdKHeZ-OzQXcHwdoZJ3hmf4vjQIwSTeTJ-Upq2slmwduID0CNE_ivXPYt9a75qzcEZ0q7VnXKcJwv7z_rf1xX2GMlgZFAAjvLLorTUpvhkw1Je6vaxdtLxceW37ScHlJq-gYsGXiTYfuEw==&ref=11244958"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=9MznUsImSvBYgFE9R42AZxQUNW8IpEeo7bJX4pwQY0EZINCrg55XK67QfwjdnTIj4aWmSALIiliBQEemmX1x6NnorseR9v9mdcaGwHS1KWth3_kDNxyzO3D6qsviGHnOkGUBjdzzdYXpg-q94KTN9EREUkoO4mY9sR4CRg==&ref=11274014"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=YXpZm7Gk0jwkPVERWgs"
    }
   ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "แนวทางขับเคลื่อนนโยบายด้านการเปลี่ยนแปลงสภาพภูมิอากาศ ตามการประชุม COP 31",
+  "summary": "นัดประชุมวันพฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น. ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา แทนนัดเดิมวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 ซึ่งงดประชุม วาระคือการพิจารณาศึกษาแนวทางการขับเคลื่อนนโยบายและมาตรการด้านการเปลี่ยนแปลงสภาพภูมิอากาศของประเทศไทย ตามการประชุมรัฐภาคีกรอบอนุสัญญาสหประชาชาติว่าด้วยการเปลี่ยนแปลงสภาพภูมิอากาศ สมัยที่ 31 (COP 31) ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "แนวทางการขับเคลื่อนนโยบายและมาตรการด้านการเปลี่ยนแปลงสภาพภูมิอากาศของประเทศไทย ตามการประชุมรัฐภาคีกรอบอนุสัญญาสหประชาชาติว่าด้วยการเปลี่ยนแปลงสภาพภูมิอากาศ สมัยที่ 31 (COP 31)",
+    "พิจารณา",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "COP 31",
+   "การเปลี่ยนแปลงสภาพภูมิอากาศ",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
+  "n": 5,
+  "date": "2026-11-26",
+  "cancelled": true,
+  "docs": [],
   "time": "",
   "room": ""
  },

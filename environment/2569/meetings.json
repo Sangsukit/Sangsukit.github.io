@@ -1,25 +1,24 @@
 [
  {
-  "n": 42,
-  "date": "2026-11-24",
+  "n": 43,
+  "date": "2026-12-01",
   "time": "14.00",
   "room": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา",
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUB0ECZBsWbGEE1TJxOHaRgjAjDh5LN9j2h0wr3zVJe50VxknlJV_LbCj7sMvwznG2294UwHmf-opgjSK_vtPVGrPnaVks_Qn6o31hgwvbDt977vI66nImJs91eDqlkDQETJO0NRQhRb37lu2UQ6z-gidGcMuFNetL7ZRg==&ref=11227765",
-    "size": 133242
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=HTHyo5nD7cy_A7e7nabPU9HKmgGU7QAV9FpuAGX40NsmBLkM67Si0-iAx0CkZrwjL9YqhXYSAq_Y89U1SyQUnvgP1lgsqRcWY5nUBx8tJ8Kx3a3OpcrAvh6AOmlarSn952RaaFZ8CeRD0MvbcFe1FDsMwbx9fQr8mPPBlA==&ref=11274345"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4EOdZIxnUzZ9GpZAhsc"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eZkYrBbFJKaTa8Jz_Mg"
    }
   ],
   "chair": "นายชีวะภาพ ชีวะธรรม",
   "chair_role": "ประธานคณะกรรมาธิการ",
   "upcoming": true,
-  "headline": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการปนเปื้อนโลหะหนักในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
-  "summary": "การประชุมวันอังคารที่ 24 พฤศจิกายน 2569 เวลา 14.00 น. ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระคือการพิจารณาการดำเนินงานของคณะอนุกรรมาธิการ เรื่องร้องเรียนกรณีการบุกรุกพื้นที่ป่าต้นน้ำเพื่อเพาะปลูกขิงในอำเภอไชยปราการ จังหวัดเชียงใหม่ โดยเชิญกรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช และการพิจารณาศึกษาการแก้ไขปัญหาการปนเปื้อนสารโลหะหนักในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง จังหวัดเชียงรายและจังหวัดใกล้เคียง โดยเชิญกรมควบคุมมลพิษ กรมอนามัย กรมวิชาการเกษตร และกรมศุลกากร มาให้ข้อมูล สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "headline": "อุทกภัยในจังหวัดปราจีนบุรี และมลพิษทางน้ำจากโรงงานกำจัดขยะอุตสาหกรรมในพื้นที่ป่าสงวนแห่งชาติ",
+  "summary": "การประชุมวันอังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น. ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระคือการพิจารณาการดำเนินงานของคณะอนุกรรมาธิการ และการพิจารณาศึกษาปัญหาอุทกภัยในพื้นที่จังหวัดปราจีนบุรี และแนวทางการแก้ไขปัญหามลพิษทางน้ำที่เกิดจากโรงงานกำจัดขยะอุตสาหกรรมที่ตั้งอยู่ในบริเวณพื้นที่ป่าสงวนแห่งชาติ โดยเชิญอธิบดีกรมที่ดิน อธิบดีกรมป่าไม้ และเลขาธิการสำนักงานการปฏิรูปที่ดินเพื่อเกษตรกรรม หรือผู้แทน มาให้ข้อมูล สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
   "items": [
    [
     "การดำเนินงานของคณะอนุกรรมาธิการ",
@@ -27,25 +26,19 @@
     "sub"
    ],
    [
-    "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง อำเภอไชยปราการ จังหวัดเชียงใหม่ (กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช)",
+    "ปัญหาอุทกภัยในจังหวัดปราจีนบุรี และแนวทางแก้ไขมลพิษทางน้ำจากโรงงานกำจัดขยะอุตสาหกรรมในพื้นที่ป่าสงวนแห่งชาติ (กรมที่ดิน กรมป่าไม้ ส.ป.ก.)",
     "วาระที่ 3.2",
-    "complaint"
-   ],
-   [
-    "การแก้ไขปัญหาการปนเปื้อนสารโลหะหนักในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง (กรมควบคุมมลพิษ กรมอนามัย กรมวิชาการเกษตร กรมศุลกากร)",
-    "วาระที่ 3.3",
     "other"
    ]
   ],
   "tags": [
-   "ป่าต้นน้ำ",
-   "โลหะหนัก",
-   "แม่น้ำกก",
+   "อุทกภัย",
+   "มลพิษทางน้ำ",
+   "ป่าสงวนแห่งชาติ",
    "วาระการประชุม"
   ],
   "places": [
-   "เชียงใหม่",
-   "เชียงราย",
+   "ปราจีนบุรี",
    "อาคารรัฐสภา"
   ],
   "map": {
@@ -53,7 +46,54 @@
    "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
    "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
    "t": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา"
-  },
+  }
+ },
+ {
+  "n": 42,
+  "date": "2026-11-24",
+  "time": "14.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7sgnsiMW8GgpVOs1_LPVLJFvWzUnkLaC-xi405VCHhq7dxaK-7YptTj8iDUEBXryfUOPve0LKb9ToDWs5ufMr6hLMZwk8uLz3mqV14URqefV5pKtHK6WcTwHrjBgK_4hiaFkX6Fjwh4XDfBZm05CX9XTx4UfdS2uuU5TQQ==&ref=11227765",
+    "size": 133242
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=8_4FDrBE081AtgjMkNSx3hpR7llvzquD5pM7SH8Ngw8Z48V8RQomMetxyUQFcFrv8KkwLJ_1-OMmbzmA7_lZkjjtWzFotD4NxffAry54cgnHdjSL4iMSF3raJ2M-y5PXvN16-sGI0KZQX4FLDlz6FoNiWEkBjl86BqrbCw==&ref=11274504"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=0mFh5-dRjr-5OoJFJHI"
+   }
+  ],
+  "chair": "นายชีวะภาพ ชีวะธรรม",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "headline": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการเฝ้าระวังสารหนูในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
+  "summary": "คณะกรรมาธิการพิจารณา 2 เรื่อง เรื่องแรก เรื่องร้องเรียนกรณีการบุกรุกพื้นที่ป่าต้นน้ำเพื่อเพาะปลูกขิงในอำเภอไชยปราการ จังหวัดเชียงใหม่ กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช ให้ข้อมูลความเป็นมาของการเตรียมประกาศอุทยานแห่งชาติดอยเวียงผา ตั้งแต่การสำรวจครั้งแรกในปี 2532 เนื้อที่ประมาณ 441,875 ไร่ การรังวัดแนวเขตใหม่ในช่วงปี 2545–2552 เหลือประมาณ 222,986 ไร่ คณะกรรมการอุทยานแห่งชาติเห็นชอบหลักการ 189,136 ไร่ ในปี 2562 การสำรวจเพิ่มเติมในปี 2563–2565 ทำให้เพิ่มเป็น 214,603.49 ไร่ และในปี 2568 ปรับปรุงแนวเขตอีกครั้งโดยกันพื้นที่ที่มีร่องรอยการทำกินของราษฎรและพื้นที่ภาระผูกพันของหน่วยงานอื่นออก คงเหลือ 189,151.23 ไร่ เรื่องที่สอง การแก้ไขปัญหาการปนเปื้อนสารโลหะหนักในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง จังหวัดเชียงรายและจังหวัดใกล้เคียง กรมควบคุมมลพิษให้ข้อมูลว่า ติดตามคุณภาพน้ำ 22 จุด ตั้งแต่เดือนมีนาคม 2568 เทียบกับมาตรฐานสารหนูในน้ำผิวดิน 0.010 มิลลิกรัมต่อลิตร แม่น้ำกกช่วงต้นน้ำพบค่าเกินมาตรฐานบ่อยครั้งตามฤดูน้ำหลาก ล่าสุดเดือนตุลาคม 2569 อยู่ที่ต่ำกว่า 0.010–0.011 มิลลิกรัมต่อลิตร แม่น้ำสายพบค่าเกินมาตรฐานต่อเนื่อง สูงสุดเดือนสิงหาคม 2569 ที่ 0.184–0.284 มิลลิกรัมต่อลิตร และเดือนตุลาคม 2569 อยู่ที่ 0.011–0.013 มิลลิกรัมต่อลิตร ส่วนแม่น้ำรวกและแม่น้ำโขง ค่าในน้ำต่ำกว่ามาตรฐาน แต่ตะกอนท้องน้ำสะสมสูง จึงต้องเฝ้าระวังต่อเนื่อง กรมอนามัยให้ข้อมูลว่า ผลตรวจน้ำประปาหมู่บ้านและน้ำบริโภคในจังหวัดเชียงใหม่และจังหวัดเชียงราย ไม่พบโลหะหนักเกินเกณฑ์มาตรฐาน กรมวิชาการเกษตรลงพื้นที่เก็บตัวอย่างดิน น้ำ และพืช ในลุ่มน้ำกก สาย และรวก ระหว่างวันที่ 23–25 พฤศจิกายน 2569 แนะนำให้รักษาความเป็นกรดด่างของดินที่ 6.0–6.5 เลี่ยงการปลูกข้าว ผักกินใบ และพืชหัว และจัดทำแผนที่เฝ้าระวัง 3 สี เพื่อช่วยเหลือเกษตรกรแบบพุ่งเป้า กรมศุลกากรให้ข้อมูลสถิติการนำเข้าแร่และผลิตภัณฑ์แร่ผ่านด่านศุลกากรภาคเหนือและภาคตะวันออกเฉียงเหนือ ส่วนใหญ่มาจากเมียนมาและ สปป. ลาว ที่ประชุมเห็นควรรวบรวมข้อมูลจากหน่วยงานที่เกี่ยวข้องทั้ง 2 กรณี เพื่อประกอบการพิจารณาต่อไป และนัดประชุมครั้งต่อไปวันอังคารที่ 1 ธันวาคม 2569 เรื่องร้องเรียนเป็นข้อกล่าวอ้างที่หน่วยงานอยู่ระหว่างตรวจสอบ",
+  "items": [
+   [
+    "เรื่องร้องเรียนการบุกรุกพื้นที่ป่าต้นน้ำเพื่อเพาะปลูกขิง อำเภอไชยปราการ จังหวัดเชียงใหม่: ความเป็นมาของแนวเขตเตรียมการอุทยานแห่งชาติดอยเวียงผา (กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช)",
+    "รับฟังข้อมูล",
+    "complaint"
+   ],
+   [
+    "การแก้ไขปัญหาการปนเปื้อนสารโลหะหนักในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง (กรมควบคุมมลพิษ กรมอนามัย กรมวิชาการเกษตร กรมศุลกากร)",
+    "รับฟังข้อมูล",
+    "other"
+   ]
+  ],
+  "tags": [
+   "ป่าต้นน้ำ",
+   "สารหนู",
+   "แม่น้ำกก",
+   "แม่น้ำสาย"
+  ],
+  "places": [
+   "เชียงใหม่",
+   "เชียงราย"
+  ],
   "media": {
    "video": {
     "src": "/video-2/environment/2569/media/v42pre.mp4",
@@ -89,17 +129,21 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YaReYRL5jnHujaO8sMq9Kztie6FyKbOBkXJAGZ1xXTjX1oUA3Rkd0DgMy-CiK7-spYKLPj3wDidM0W44pew5cwd95PvfkoEbrAOgodvVaBKpskASKoqZsfsJXsy42Cx_-6yBQnc_63UMlf8tR2rcelfX65PWq04i1L5NJA==&ref=11175171",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sAKvVNpWj7V9U5dTMMRg4SclSpjqxkFAXdRIqFrcMkJrH7_wUqFv5AobSvIIq5ss7uSRypEz2QPB4Wwl4j9z2JYaNCf1HbHAXqQDG0VR5-POnmM1LXwATvgtDK41OTJMyU96FqH3TT9p5bOBMa0MC6uoJlbIni7MSnIUWQ==&ref=11175171",
     "size": 127434
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Yhyh-LY2HtrMsuOwxvWoGMi77-rlbnREb7v8CBj9qkSjwillMBu0NrQt20HXphn6F-UQ8nl4Ft81FciqO9RCJ_K3QbKDn0-WdeeUyCQw8MZgnj2qkouyE6rl4hjizIdV_30w60IyCgeO4wXgJSc2clvSAXeC3dRvhjEHJw==&ref=11226642",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=mZKUx-ukX8gtuyU7fNC-596CA0bPNYQxphXF0LErWAeEJEWSbj_TxikJl0JNyH1kHHuyTuvxSA91zSlUXave2TH7ZUs_3OkqOpq7uFwzSACF1DrMhYwNqiqsBeA3QdC-ppeuqtnMpUntdw3X1gqlEOX_8Hgn98CQSCPTOg==&ref=11226642",
     "size": 1589428
    },
    {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=79faq7JUOb-9-_CjZr1gzKuGkXtieOd8bicKh_-uSEgzkB5n4FPW3lAF8hf-NbgQtlD3BKtrJrU4Zxa_n4dU8kUCkgi1cXZoB8_Iv1c0ivY6LxYPqjuKlfZufD3bxB5_HuICR9w6ju2Jf51OqfKga9Ydbq7aYgNi1sxRiA==&ref=11274433"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=TjKjoag8uEz1LQMqoy0"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=JGrXf8YwHYBDw0_JsXE"
    }
   ],
   "media": {

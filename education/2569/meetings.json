@@ -1,5 +1,52 @@
 [
  {
+  "n": 48,
+  "date": "2026-12-02",
+  "time": "10.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=O57ecmPUtrVxZjxo36QWGXlx8Fru4XIZG_ucDcQaceI0Zq7j7c7UxhK4iRozh2AOwTbzEJDTTAZeiAoPJG8lMdqKR3lbDfmyzn387dP2EKYxcIiYub9sZTIKjwurrKF6vCR0GOEqj1L6x2wh_xjQj-0ZmvRyonuhS9lA-g==&ref=11254742"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=C5zpWX8kbi-Gm0IcgP8"
+   }
+  ],
+  "chair": "นายกมล รอดคล้าย",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "upcoming": true,
+  "headline": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
+  "summary": "การประชุมวันพุธที่ 2 ธันวาคม 2569 เวลา 10.30 น. ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือพิจารณาศึกษาแนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิกองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) ต่อจากการประชุมครั้งก่อน โดยเชิญปลัดกระทรวงศึกษาธิการ และปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม หรือผู้แทน มาให้ข้อมูล และพิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "แนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิก OECD (กระทรวงศึกษาธิการ กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม)",
+    "วาระที่ 3.1",
+    "other"
+   ],
+   [
+    "ผลการดำเนินงานของคณะอนุกรรมาธิการ",
+    "วาระที่ 3.2",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "OECD",
+   "การศึกษา",
+   "วาระการประชุม"
+  ],
+  "places": [
+   "อาคารรัฐสภา"
+  ],
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 47,
   "date": "2026-11-25",
   "time": "10.30",
@@ -7,24 +54,23 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5EYZa71RvO68hUsDvViSaScyw3rQcw4qliqt-2Qa1FGEyYTsaS9Dti_PUd5olFoQX842b6jWgH0Vh33uC3qH40OBPInrWlZdbzvNlTgpnExyx8SNfUpXWBuMpBzBjKYgOnTUo1JwW9Msh7CJ-lRwTQc6Xxe__mvhaentAA==&ref=11216064",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TaS9AeevORZwUsf8jMFeIzKFHPeK1vaTdGVb8e_UNz9Jkpx8JP7qiTJ26zqKUV_Kv0QYM8jqGRZx8XXVv-QXb1-SB4JoOWn3FiXW9j5rw6693zg3U8xGKiWAJhG2-E9SArbIaFKdQbgIvhr7QfuayUI3O1LyTv0lmDzpYw==&ref=11216064",
     "size": 111064
    },
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=MhNgt7aCl8iHXYgYsAqhnFBSBKZVI9qxuSGdcicK-Ql0If1kms242bZakHUTMzJA6YlqU4WfdzQl8oP4wAZBmmh355SwWQ-YwcXKaZrp-0n8f0rwdMPbOe4whg6WX2mh_dP7gKzOxYIclxbm2utLxSGlHMnFUyCYHZC9Rg==&ref=11216302",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pkXEl9IE8VJoyHX0Y66ha6nWEJOB5k5s5TW09IFORvroDKcJkl5l7J9rJTD131R7to0ZqtcIe0XcFV_lkgWgEMKcUyX4FBioEQCBCnTaojCAJPxoGKEHjsi0jPhaFaGxPfWDEjsYYhXCZTT5T-CB-ltT63azq9xpOlJMxw==&ref=11216302",
     "size": 111064
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=57enmeGS73-5igjQ_ME"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=fUFqYyrRfsKrlXIigKo"
    }
   ],
   "chair": "นายกมล รอดคล้าย",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
   "headline": "เตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิก OECD",
-  "summary": "การประชุมวันพุธที่ 25 พฤศจิกายน 2569 เวลา 10.30 น. ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือพิจารณาศึกษาแนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิกองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) โดยเชิญสถาบันพระปกเกล้า และสำนักงานสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ มาให้ข้อมูล และผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "summary": "ประชุมวันพุธที่ 25 พฤศจิกายน 2569 ตามหนังสือนัดประชุม วาระคือการพิจารณาศึกษาแนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิกองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) โดยเชิญสถาบันพระปกเกล้า และสำนักงานสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ มาให้ข้อมูล และผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
   "items": [
    [
     "แนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิก OECD (สถาบันพระปกเกล้า สำนักงานสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ)",
@@ -43,12 +89,6 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา"
-  },
   "media": {
    "video": {
     "src": "/video-2/education/2569/media/v47pre.mp4",
@@ -74,7 +114,8 @@
      "size": 6158973
     }
    ]
-  }
+  },
+  "agenda_only": true
  },
  {
   "n": 46,
