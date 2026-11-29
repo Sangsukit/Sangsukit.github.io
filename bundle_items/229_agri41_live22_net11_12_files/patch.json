@@ -1,0 +1,931 @@
+{
+ "updated": "2026-11-30",
+ "pages": {
+  "index.html": {
+   "json": "meetings.json",
+   "records": [
+    {
+     "n": 41,
+     "date": "2026-11-30",
+     "time": "15.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TW4vV1NrVK-rkK358ctHYz6JUx1Kp7dBQtUwO0dWP1D3iqh1blF0YhuN0Q5Ha3JIlUIxuFvR8MVDirodioYIVel3lggKdGYFOTvIONUVq3jB0CP2n4FluEww51sOP55E--0jrdUiH2LB5Ww37p1aq4eUkdqV91_UmdoKJg==&ref=11274532"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4aQKD_CbGUd9LwGPKj4"
+      }
+     ],
+     "media": {},
+     "chair": "นายสุนทร เชาว์กิจค้า",
+     "chair_role": "ประธานคณะกรรมาธิการ",
+     "upcoming": true,
+     "headline": "พิจารณาแต่งตั้งคณะอนุกรรมาธิการในคณะกรรมาธิการการเกษตรและสหกรณ์",
+     "summary": "การประชุมวันจันทร์ที่ 30 พฤศจิกายน 2569 เวลา 15.00 น. ห้อง CA 331 ชั้น 3 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระสำคัญคือการพิจารณาแต่งตั้งคณะอนุกรรมาธิการในคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา พร้อมวาระรับรองบันทึกการประชุม เรื่องสืบเนื่อง และเรื่องเพื่อทราบ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+     "items": [
+      [
+       "รับรองบันทึกการประชุม เรื่องสืบเนื่อง และเรื่องเพื่อทราบ",
+       "วาระที่ 2–4",
+       "other"
+      ],
+      [
+       "พิจารณาแต่งตั้งคณะอนุกรรมาธิการ ในคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา",
+       "วาระที่ 5",
+       "appoint"
+      ],
+      [
+       "เรื่องอื่น ๆ และกำหนดวันประชุมครั้งต่อไป",
+       "วาระที่ 6",
+       "other"
+      ]
+     ],
+     "tags": [
+      "อนุกรรมาธิการ",
+      "แต่งตั้ง",
+      "วาระการประชุม"
+     ],
+     "places": [],
+     "map": {
+      "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+      "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+      "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+      "t": "ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา"
+     }
+    }
+   ],
+   "json_records": [
+    {
+     "n": 41,
+     "date": "2026-11-30",
+     "time": "15.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TW4vV1NrVK-rkK358ctHYz6JUx1Kp7dBQtUwO0dWP1D3iqh1blF0YhuN0Q5Ha3JIlUIxuFvR8MVDirodioYIVel3lggKdGYFOTvIONUVq3jB0CP2n4FluEww51sOP55E--0jrdUiH2LB5Ww37p1aq4eUkdqV91_UmdoKJg==&ref=11274532"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4aQKD_CbGUd9LwGPKj4"
+      }
+     ],
+     "media": {},
+     "chair": "นายสุนทร เชาว์กิจค้า",
+     "chair_role": "ประธานคณะกรรมาธิการ",
+     "upcoming": true,
+     "headline": "พิจารณาแต่งตั้งคณะอนุกรรมาธิการในคณะกรรมาธิการการเกษตรและสหกรณ์",
+     "summary": "การประชุมวันจันทร์ที่ 30 พฤศจิกายน 2569 เวลา 15.00 น. ห้อง CA 331 ชั้น 3 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระสำคัญคือการพิจารณาแต่งตั้งคณะอนุกรรมาธิการในคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา พร้อมวาระรับรองบันทึกการประชุม เรื่องสืบเนื่อง และเรื่องเพื่อทราบ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+     "items": [
+      [
+       "รับรองบันทึกการประชุม เรื่องสืบเนื่อง และเรื่องเพื่อทราบ",
+       "วาระที่ 2–4",
+       "other"
+      ],
+      [
+       "พิจารณาแต่งตั้งคณะอนุกรรมาธิการ ในคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา",
+       "วาระที่ 5",
+       "appoint"
+      ],
+      [
+       "เรื่องอื่น ๆ และกำหนดวันประชุมครั้งต่อไป",
+       "วาระที่ 6",
+       "other"
+      ]
+     ],
+     "tags": [
+      "อนุกรรมาธิการ",
+      "แต่งตั้ง",
+      "วาระการประชุม"
+     ],
+     "places": [],
+     "map": {
+      "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+      "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+      "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+      "t": "ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา"
+     }
+    }
+   ],
+   "share_v": {
+    "41": "de09e478"
+   },
+   "cal": {
+    "41": {
+     "ics": "cal/41.ics",
+     "g": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1+%E0%B8%81%E0%B8%A1%E0%B8%98.%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%AA%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C+%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2+%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88+41%2F2569&dates=20261130T080000Z%2F20261130T110000Z&details=%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88+%E0%B9%83%E0%B8%AA%E0%B9%88%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99+%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%88%E0%B8%84%E0%B8%B3%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1+%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B2%E0%B8%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87+%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B8%94%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2+%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93+%28%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1+%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%29%0A%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B8%A2%E0%B8%94%3A+https%3A%2F%2Fparliamentx.com%2Fagriculture%2F2569%2F%23read-41&location=%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3+CA+331+%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99+3+%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%AA%E0%B8%A0%E0%B8%B2+%28%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%9B%E0%B8%B2%E0%B8%A2%E0%B8%B0%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99+1111+%E0%B8%96%E0%B8%99%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%99+%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95+%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3%29&ctz=Asia%2FBangkok"
+    }
+   }
+  },
+  "sub-livestock.html": {
+   "json": "sub-livestock.json",
+   "records": [
+    {
+     "n": 22,
+     "date": "2026-12-02",
+     "time": "",
+     "room": "",
+     "docs": [
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=mTu-12VxgO4_zHZ3K7s"
+      }
+     ],
+     "media": {},
+     "chair": "",
+     "chair_role": "",
+     "headline": "การประชุมครั้งที่ 22/2569",
+     "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+     "items": [],
+     "tags": [],
+     "places": [],
+     "pending": false,
+     "upcoming": true
+    },
+    {
+     "n": 21,
+     "date": "2026-11-25",
+     "time": "14.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 319 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eNQ7I_VPNk5zFmQzWtU"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-livestock-v21pre.mp4",
+       "poster": "img/poster-sub-livestock-21pre.jpg",
+       "vtt": "media/sub-livestock-v21pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "2:06",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "livestock-21p",
+       "size": 5196807
+      },
+      "videos": [
+       {
+        "src": "media/sub-livestock-v21pre.mp4",
+        "poster": "img/poster-sub-livestock-21pre.jpg",
+        "vtt": "media/sub-livestock-v21pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "2:06",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "livestock-21p",
+        "size": 5196807
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+     "summary": "ระเบียบวาระตามหนังสือนัดประชุม: รับรองบันทึกการประชุมครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569) และพิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+     "items": [
+      [
+       "รับรองบันทึกการประชุม ครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569)",
+       "วาระที่ 2",
+       "other"
+      ],
+      [
+       "พิจารณา (ร่าง) รายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+       "วาระที่ 3",
+       "other"
+      ],
+      [
+       "กำหนดวันและเวลาในการประชุมครั้งต่อไป",
+       "วาระที่ 4",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "วาระการประชุม"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    }
+   ],
+   "json_records": [
+    {
+     "n": 22,
+     "date": "2026-12-02",
+     "time": "",
+     "room": "",
+     "docs": [
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=mTu-12VxgO4_zHZ3K7s"
+      }
+     ],
+     "media": {},
+     "chair": "",
+     "chair_role": "",
+     "headline": "การประชุมครั้งที่ 22/2569",
+     "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+     "items": [],
+     "tags": [],
+     "places": [],
+     "pending": false,
+     "upcoming": true
+    },
+    {
+     "n": 21,
+     "date": "2026-11-25",
+     "time": "14.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 319 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eNQ7I_VPNk5zFmQzWtU"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-livestock-v21pre.mp4",
+       "poster": "img/poster-sub-livestock-21pre.jpg",
+       "vtt": "media/sub-livestock-v21pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "2:06",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "livestock-21p",
+       "size": 5196807
+      },
+      "videos": [
+       {
+        "src": "media/sub-livestock-v21pre.mp4",
+        "poster": "img/poster-sub-livestock-21pre.jpg",
+        "vtt": "media/sub-livestock-v21pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "2:06",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "livestock-21p",
+        "size": 5196807
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+     "summary": "ระเบียบวาระตามหนังสือนัดประชุม: รับรองบันทึกการประชุมครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569) และพิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+     "items": [
+      [
+       "รับรองบันทึกการประชุม ครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569)",
+       "วาระที่ 2",
+       "other"
+      ],
+      [
+       "พิจารณา (ร่าง) รายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+       "วาระที่ 3",
+       "other"
+      ],
+      [
+       "กำหนดวันและเวลาในการประชุมครั้งต่อไป",
+       "วาระที่ 4",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "วาระการประชุม"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    }
+   ],
+   "share_v": {
+    "22": "e2ac884c",
+    "21": "aec9c639"
+   },
+   "tl": [
+    [
+     "2026-12-02",
+     null,
+     "cal",
+     "นัดประชุมครั้งที่ 22/2569",
+     "",
+     "plan",
+     22
+    ]
+   ],
+   "cal": {
+    "22": {
+     "ics": "cal-sub/livestock/22.ics",
+     "g": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%93%E0%B8%B0%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%98%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%9B%E0%B8%A8%E0%B8%B8%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C+%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%87+%28%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2%29+%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88+22%2F2569&dates=20261202%2F20261203&details=%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88+%E0%B9%83%E0%B8%AA%E0%B9%88%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99+%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%88%E0%B8%84%E0%B8%B3%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%8D%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1+%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B2%E0%B8%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87+%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B8%94%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B8%E0%B8%92%E0%B8%B4%E0%B8%AA%E0%B8%A0%E0%B8%B2+%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%AA%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93+%28%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1+%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%29%0A%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%AD%E0%B8%B5%E0%B8%A2%E0%B8%94%3A+https%3A%2F%2Fparliamentx.com%2Fagriculture%2F2569%2Fsub-livestock.html%23read-22&location=&ctz=Asia%2FBangkok"
+    }
+   }
+  },
+  "sub-water.html": {
+   "json": "sub-water.json",
+   "records": [
+    {
+     "n": 21,
+     "date": "2026-11-24",
+     "time": "14.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m_mq2D7uvoMU2jjlsflPzE4GKFGrtRFx5fJh5JwxzP07NH71C1xJ_Ri2FairXdAfpTENtZkKOmI4WQFq7Ce5HDkuJP6pTpM5gYaQMyNYps6OBHDNVBsoQDUlRkzUVRJt21SZEEg8a1T0-LjZL8r0Hat4nK3-a2vttrVa0Q==&ref=11216382"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EkTt6I-zVa0aVvmRFhQ"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-water-v21pre.mp4",
+       "poster": "img/poster-sub-water-21pre.jpg",
+       "vtt": "media/sub-water-v21pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "2:16",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "water-21p",
+       "size": 5756449
+      },
+      "videos": [
+       {
+        "src": "media/sub-water-v21pre.mp4",
+        "poster": "img/poster-sub-water-21pre.jpg",
+        "vtt": "media/sub-water-v21pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "2:16",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "water-21p",
+        "size": 5756449
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "พิจารณาร่างรายงานการศึกษาเรื่องน้ำนอกเขตชลประทาน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา",
+     "summary": "ระเบียบวาระ: พิจารณา (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา (วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม)",
+     "items": [
+      [
+       "พิจารณา (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "นอกเขตชลประทาน"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    },
+    {
+     "n": 20,
+     "date": "2026-11-18",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 329 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ouOgVUl2FV9wzb2dZZIVKEGiaNlSah0cVlrmMaAgT84lPb6voHXw5uFOk5zWWtYP0dD3u38wxFYl2gr_jbYJMbhySsVmAbKjWoCNkTvcgBNMQxdqr1c_H-Ij_2xNnqlREh0u7Tzwf6ipFTTMoQdiyNgNEzhiORF9KHTZ_w==&ref=11165971",
+       "size": 152690
+      },
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VehgUl6SQCdNz51sa8X1rDc2R644PQ5cKHPwm24mRmtHIJCF46btXMrddxkDyqPxwCpniN-b5uLBjtj1ByUtalQ5nchozQqPC_grwB-8GOpl621ODYb6ELtWrBI3tStyEXwy5ifdpnGwJEKi72TLiX4KZFLqe9TgKzjm6A==&ref=11165994"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=CIdaA6JLMkY7g-ie4YU"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-water-v20pre.mp4",
+       "poster": "img/poster-sub-water-20pre.jpg",
+       "vtt": "media/sub-water-v20pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "1:56",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "water-20p",
+       "size": 5090643
+      },
+      "videos": [
+       {
+        "src": "media/sub-water-v20pre.mp4",
+        "poster": "img/poster-sub-water-20pre.jpg",
+        "vtt": "media/sub-water-v20pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "1:56",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "water-20p",
+        "size": 5090643
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "ปรับปรุงร่างรายงานการศึกษาเรื่องน้ำนอกเขตชลประทาน ตามข้อคิดเห็นของคณะกรรมาธิการ",
+     "summary": "ระเบียบวาระ: พิจารณาปรับปรุงแก้ไข (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ตามข้อคิดเห็นและข้อเสนอแนะของที่ประชุมคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา เมื่อวันจันทร์ที่ 16 พฤศจิกายน 2569 (วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม)",
+     "items": [
+      [
+       "พิจารณาปรับปรุงแก้ไข (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ตามข้อคิดเห็นและข้อเสนอแนะของที่ประชุมคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา เมื่อวันจันทร์ที่ 16 พฤศจิกายน 2569",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ],
+      [
+       "รับรองบันทึกการประชุม ครั้งที่ 18/2569 (วันพุธที่ 28 ตุลาคม 2569)",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "นอกเขตชลประทาน"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    }
+   ],
+   "json_records": [
+    {
+     "n": 21,
+     "date": "2026-11-24",
+     "time": "14.00",
+     "room": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m_mq2D7uvoMU2jjlsflPzE4GKFGrtRFx5fJh5JwxzP07NH71C1xJ_Ri2FairXdAfpTENtZkKOmI4WQFq7Ce5HDkuJP6pTpM5gYaQMyNYps6OBHDNVBsoQDUlRkzUVRJt21SZEEg8a1T0-LjZL8r0Hat4nK3-a2vttrVa0Q==&ref=11216382"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EkTt6I-zVa0aVvmRFhQ"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-water-v21pre.mp4",
+       "poster": "img/poster-sub-water-21pre.jpg",
+       "vtt": "media/sub-water-v21pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "2:16",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "water-21p",
+       "size": 5756449
+      },
+      "videos": [
+       {
+        "src": "media/sub-water-v21pre.mp4",
+        "poster": "img/poster-sub-water-21pre.jpg",
+        "vtt": "media/sub-water-v21pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "2:16",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "water-21p",
+        "size": 5756449
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "พิจารณาร่างรายงานการศึกษาเรื่องน้ำนอกเขตชลประทาน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา",
+     "summary": "ระเบียบวาระ: พิจารณา (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา (วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม)",
+     "items": [
+      [
+       "พิจารณา (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ฉบับสมบูรณ์ เพื่อเสนอต่อที่ประชุมวุฒิสภา",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "นอกเขตชลประทาน"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    },
+    {
+     "n": 20,
+     "date": "2026-11-18",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 329 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ouOgVUl2FV9wzb2dZZIVKEGiaNlSah0cVlrmMaAgT84lPb6voHXw5uFOk5zWWtYP0dD3u38wxFYl2gr_jbYJMbhySsVmAbKjWoCNkTvcgBNMQxdqr1c_H-Ij_2xNnqlREh0u7Tzwf6ipFTTMoQdiyNgNEzhiORF9KHTZ_w==&ref=11165971",
+       "size": 152690
+      },
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VehgUl6SQCdNz51sa8X1rDc2R644PQ5cKHPwm24mRmtHIJCF46btXMrddxkDyqPxwCpniN-b5uLBjtj1ByUtalQ5nchozQqPC_grwB-8GOpl621ODYb6ELtWrBI3tStyEXwy5ifdpnGwJEKi72TLiX4KZFLqe9TgKzjm6A==&ref=11165994"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=CIdaA6JLMkY7g-ie4YU"
+      }
+     ],
+     "media": {
+      "video": {
+       "src": "media/sub-water-v20pre.mp4",
+       "poster": "img/poster-sub-water-20pre.jpg",
+       "vtt": "media/sub-water-v20pre.th.vtt",
+       "kind": "pre",
+       "label": "วิดีโอก่อนการประชุม",
+       "dur": "1:56",
+       "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+       "ck": "water-20p",
+       "size": 5090643
+      },
+      "videos": [
+       {
+        "src": "media/sub-water-v20pre.mp4",
+        "poster": "img/poster-sub-water-20pre.jpg",
+        "vtt": "media/sub-water-v20pre.th.vtt",
+        "kind": "pre",
+        "label": "วิดีโอก่อนการประชุม",
+        "dur": "1:56",
+        "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+        "ck": "water-20p",
+        "size": 5090643
+       }
+      ]
+     },
+     "chair": "",
+     "chair_role": "",
+     "headline": "ปรับปรุงร่างรายงานการศึกษาเรื่องน้ำนอกเขตชลประทาน ตามข้อคิดเห็นของคณะกรรมาธิการ",
+     "summary": "ระเบียบวาระ: พิจารณาปรับปรุงแก้ไข (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ตามข้อคิดเห็นและข้อเสนอแนะของที่ประชุมคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา เมื่อวันจันทร์ที่ 16 พฤศจิกายน 2569 (วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม)",
+     "items": [
+      [
+       "พิจารณาปรับปรุงแก้ไข (ร่าง) รายงานการพิจารณาศึกษา เรื่อง แนวทางการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทานอย่างมีประสิทธิภาพ มั่นคง และยั่งยืน ตามข้อคิดเห็นและข้อเสนอแนะของที่ประชุมคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา เมื่อวันจันทร์ที่ 16 พฤศจิกายน 2569",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ],
+      [
+       "รับรองบันทึกการประชุม ครั้งที่ 18/2569 (วันพุธที่ 28 ตุลาคม 2569)",
+       "พิจารณาตามระเบียบวาระ",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "นอกเขตชลประทาน"
+     ],
+     "places": [],
+     "agenda_only": true,
+     "upcoming": false
+    }
+   ],
+   "share_v": {
+    "21": "3ffa246c",
+    "20": "284ea24e"
+   },
+   "tl": [],
+   "cal": {}
+  },
+  "sub-network.html": {
+   "json": "sub-network.json",
+   "records": [
+    {
+     "n": 12,
+     "date": "2026-11-04",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 328 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7fMEYz2HqkRmPZgrmDQPGSLAoQ0bTum0hbCAfkiuDG3476SdqeRdyEt2nYc18PJutdU1i2w2PxpMLQkQ_cMmkeehL9P1f1OD7gUU8Vy7a3sREEstM3V4jdpJIwpUwRDDjv0kShg4xH8BmfTsf0R09ryOULdKc3vzieFHfQ==&ref=11279409"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v_08EuvpOWtvK-pemAgeomJPVW8kkHBEybOGT0TovCcUnosxwAKowU8cFth33BAiRSRUsc5o62udd4pNSB3eRXDKRKNXqyOFm1npTJ_0kuI2AsM0GF7KO0hwnqTXeOV9PRFTbBhT2phdnWA8-Jmd32fVCO9B_QD_zBFHhA==&ref=11279412"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4mGryRJG5uujFODRr_o"
+      }
+     ],
+     "media": {},
+     "chair": "นายชูชีพ เอื้อการณ์",
+     "chair_role": "ประธานคณะอนุกรรมาธิการ",
+     "headline": "ปรับร่างรายงานการศึกษา: ความมั่นคงด้านอาหาร กลไก EEC และ BOI และข้อเสนอแนะเชิงนโยบาย 4 ด้าน",
+     "summary": "ที่ประชุมพิจารณาร่างรายงานการพิจารณาศึกษาที่ฝ่ายเลขานุการแก้ไขตามข้อสังเกตของการประชุมเมื่อวันที่ 21 ต.ค. 2569 บทที่ 2 เพิ่มแนวคิดเศรษฐกิจพอเพียง โดยให้ความมั่นคงด้านอาหารเป็นพื้นฐานของการพัฒนาภาคการเกษตร และเพิ่มกฎหมายที่เกี่ยวข้อง ได้แก่ พระราชบัญญัติการผังเมือง พ.ศ. 2562 พระราชบัญญัติเศรษฐกิจการเกษตร พ.ศ. 2522 พระราชบัญญัติเขตพัฒนาพิเศษภาคตะวันออก พ.ศ. 2561 และพระราชบัญญัติองค์การมหาชน พ.ศ. 2542 บทที่ 3 เพิ่มข้อมูลกลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI) เพื่อศึกษาการนำมาตรการส่งเสริมการลงทุนที่มีอยู่มาใช้ร่วมกัน บทที่ 5 มีข้อเสนอแนะเชิงนโยบาย 4 ด้าน คือ กฎหมายและการปรับปรุงกลไกภาครัฐ รูปแบบการบริหารจัดการและความร่วมมือระหว่างภาครัฐและภาคเอกชน การพัฒนาเกษตรกรเศรษฐกิจฐานรากและเขตการผลิตตามศักยภาพพื้นที่ และการวิจัย นวัตกรรม การสร้างมูลค่าเพิ่ม และโครงการนำร่อง ที่ประชุมมีข้อสังเกตว่าข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบและแนวทางดำเนินการให้ชัดเจน เพื่อให้ขับเคลื่อนและติดตามผลได้",
+     "items": [
+      [
+       "บทที่ 2: แนวคิดเศรษฐกิจพอเพียงและความมั่นคงด้านอาหาร และกฎหมายที่เกี่ยวข้อง 4 ฉบับ",
+       "พิจารณา",
+       "law"
+      ],
+      [
+       "บทที่ 3: กลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI)",
+       "พิจารณา",
+       "other"
+      ],
+      [
+       "บทที่ 5: ข้อเสนอแนะเชิงนโยบาย 4 ด้าน และข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบให้ชัดเจน",
+       "พิจารณา",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "ความมั่นคงทางอาหาร",
+      "การลงทุน",
+      "ข้อเสนอเชิงนโยบาย"
+     ],
+     "places": [],
+     "upcoming": false
+    },
+    {
+     "n": 11,
+     "date": "2026-10-21",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 434 ชั้น 4 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bo7oXmDQBn-n4CnH-AzdajfgbzUf5Mv-lGOMsQDCPco_DBYfKtlkOMYTPJKArpiECYHwWJpbt08DRB3jM5eNkqKf_Jgsc0xmkRv-rQ1ak6ryFbstkD6u-GRtieeytRy8w6OIBqeHASOXr3Pf_U_VDpdE0eTA659s9Sg_2Q==&ref=11009492"
+      },
+      {
+       "k": "minutes",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JnoKjd6BlLjmSy8b0yoBPO4_9o7Ct25xhTTqk7ac4YAO_9Eab75NDEU2wA255DzKRpZNePCkxcRFcSaPjMMeG2fuyPfJh01Uanrgmmv6iFrukBTHMUTIAMEUGLXX6bretCh7xPkahXXNM6-FgL7DHaqeZtpjHNXgvMRdMg==&ref=11279369"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=MLy45c4LOzYgMTmT613ABfwm3U17W_dBlmOTR9oPlTNH4h5Qddc6yymIHS94N28c-dWJbvRN9oGoVT65LnjuR_yxGhs9ystnS1e4ylCQslC75nYNOoe3Lo2CZEBP8Ib2cZU9Ov-ht26LbFUaka34jk5CFNzElMCBWED8hg==&ref=11279406"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb1sUbpsR4GS4CfP0dc"
+      }
+     ],
+     "media": {},
+     "chair": "นายชูชีพ เอื้อการณ์",
+     "chair_role": "ประธานคณะอนุกรรมาธิการ",
+     "headline": "ร่างรายงานการศึกษา: เสนอกฎหมายเฉพาะสำหรับเขตอุตสาหกรรมการเกษตร และเพิ่มเรื่องฮาลาลกับคาร์บอนเครดิต",
+     "summary": "ที่ประชุมพิจารณาร่างรายงานผลการพิจารณาศึกษา เรื่อง เครือข่ายระบบเกษตรครบวงจรตามมาตรฐานสากล เพื่อสิ่งแวดล้อมและความยั่งยืน ซึ่งแบ่งเป็น 5 บท และมีข้อสังเกตเพิ่มเติม ได้แก่ ควรจัดทำร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร เพื่อให้บริหารจัดการได้คล่องตัว ควรเพิ่มเนื้อหากฎหมายให้ครอบคลุมเรื่องยาและเวชภัณฑ์ เพื่อให้ครอบคลุมตลอดห่วงโซ่การผลิต และควรเพิ่มเนื้อหาเรื่องมาตรฐานฮาลาลและคาร์บอนเครดิต ส่วนข้อเสนอแนะ ได้แก่ นำหลักปรัชญาของเศรษฐกิจพอเพียงมาประยุกต์ใช้ โดยให้ความสำคัญกับการแก้ไขปัญหาหนี้สินครัวเรือนของเกษตรกร ให้ภาครัฐและภาคเอกชนร่วมลงทุน โดยภาคเอกชนมีบทบาทหลักในการบริหารจัดการ และภาครัฐสนับสนุนโครงสร้างพื้นฐาน เช่น งบประมาณและพื้นที่ และจัดทำแผนการดำเนินงาน (Roadmap) ที่กำหนดเป้าหมาย ขั้นตอน พื้นที่ และสินค้าเกษตรที่เป็นจุดเด่น พร้อมติดตามและประเมินผลหลังดำเนินโครงการ",
+     "items": [
+      [
+       "ร่างรายงานผลการพิจารณาศึกษา (5 บท): ข้อสังเกต 4 ข้อ ได้แก่ ร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร ยาและเวชภัณฑ์ มาตรฐานฮาลาล และคาร์บอนเครดิต",
+       "พิจารณา",
+       "other"
+      ],
+      [
+       "ข้อเสนอแนะ 3 ข้อ: ปรัชญาของเศรษฐกิจพอเพียงกับการแก้หนี้สินครัวเรือนเกษตรกร ความร่วมมือลงทุนระหว่างภาครัฐกับภาคเอกชน และแผนการดำเนินงาน (Roadmap) พร้อมการติดตามประเมินผล",
+       "พิจารณา",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "อุตสาหกรรมการเกษตร",
+      "ฮาลาล",
+      "คาร์บอนเครดิต"
+     ],
+     "places": [],
+     "upcoming": false
+    }
+   ],
+   "json_records": [
+    {
+     "n": 12,
+     "date": "2026-11-04",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 328 ชั้น 3 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7fMEYz2HqkRmPZgrmDQPGSLAoQ0bTum0hbCAfkiuDG3476SdqeRdyEt2nYc18PJutdU1i2w2PxpMLQkQ_cMmkeehL9P1f1OD7gUU8Vy7a3sREEstM3V4jdpJIwpUwRDDjv0kShg4xH8BmfTsf0R09ryOULdKc3vzieFHfQ==&ref=11279409"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v_08EuvpOWtvK-pemAgeomJPVW8kkHBEybOGT0TovCcUnosxwAKowU8cFth33BAiRSRUsc5o62udd4pNSB3eRXDKRKNXqyOFm1npTJ_0kuI2AsM0GF7KO0hwnqTXeOV9PRFTbBhT2phdnWA8-Jmd32fVCO9B_QD_zBFHhA==&ref=11279412"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4mGryRJG5uujFODRr_o"
+      }
+     ],
+     "media": {},
+     "chair": "นายชูชีพ เอื้อการณ์",
+     "chair_role": "ประธานคณะอนุกรรมาธิการ",
+     "headline": "ปรับร่างรายงานการศึกษา: ความมั่นคงด้านอาหาร กลไก EEC และ BOI และข้อเสนอแนะเชิงนโยบาย 4 ด้าน",
+     "summary": "ที่ประชุมพิจารณาร่างรายงานการพิจารณาศึกษาที่ฝ่ายเลขานุการแก้ไขตามข้อสังเกตของการประชุมเมื่อวันที่ 21 ต.ค. 2569 บทที่ 2 เพิ่มแนวคิดเศรษฐกิจพอเพียง โดยให้ความมั่นคงด้านอาหารเป็นพื้นฐานของการพัฒนาภาคการเกษตร และเพิ่มกฎหมายที่เกี่ยวข้อง ได้แก่ พระราชบัญญัติการผังเมือง พ.ศ. 2562 พระราชบัญญัติเศรษฐกิจการเกษตร พ.ศ. 2522 พระราชบัญญัติเขตพัฒนาพิเศษภาคตะวันออก พ.ศ. 2561 และพระราชบัญญัติองค์การมหาชน พ.ศ. 2542 บทที่ 3 เพิ่มข้อมูลกลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI) เพื่อศึกษาการนำมาตรการส่งเสริมการลงทุนที่มีอยู่มาใช้ร่วมกัน บทที่ 5 มีข้อเสนอแนะเชิงนโยบาย 4 ด้าน คือ กฎหมายและการปรับปรุงกลไกภาครัฐ รูปแบบการบริหารจัดการและความร่วมมือระหว่างภาครัฐและภาคเอกชน การพัฒนาเกษตรกรเศรษฐกิจฐานรากและเขตการผลิตตามศักยภาพพื้นที่ และการวิจัย นวัตกรรม การสร้างมูลค่าเพิ่ม และโครงการนำร่อง ที่ประชุมมีข้อสังเกตว่าข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบและแนวทางดำเนินการให้ชัดเจน เพื่อให้ขับเคลื่อนและติดตามผลได้",
+     "items": [
+      [
+       "บทที่ 2: แนวคิดเศรษฐกิจพอเพียงและความมั่นคงด้านอาหาร และกฎหมายที่เกี่ยวข้อง 4 ฉบับ",
+       "พิจารณา",
+       "law"
+      ],
+      [
+       "บทที่ 3: กลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI)",
+       "พิจารณา",
+       "other"
+      ],
+      [
+       "บทที่ 5: ข้อเสนอแนะเชิงนโยบาย 4 ด้าน และข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบให้ชัดเจน",
+       "พิจารณา",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "ความมั่นคงทางอาหาร",
+      "การลงทุน",
+      "ข้อเสนอเชิงนโยบาย"
+     ],
+     "places": [],
+     "upcoming": false
+    },
+    {
+     "n": 11,
+     "date": "2026-10-21",
+     "time": "09.30",
+     "room": "ห้องประชุมกรรมาธิการ CA 434 ชั้น 4 อาคารรัฐสภา",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bo7oXmDQBn-n4CnH-AzdajfgbzUf5Mv-lGOMsQDCPco_DBYfKtlkOMYTPJKArpiECYHwWJpbt08DRB3jM5eNkqKf_Jgsc0xmkRv-rQ1ak6ryFbstkD6u-GRtieeytRy8w6OIBqeHASOXr3Pf_U_VDpdE0eTA659s9Sg_2Q==&ref=11009492"
+      },
+      {
+       "k": "minutes",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JnoKjd6BlLjmSy8b0yoBPO4_9o7Ct25xhTTqk7ac4YAO_9Eab75NDEU2wA255DzKRpZNePCkxcRFcSaPjMMeG2fuyPfJh01Uanrgmmv6iFrukBTHMUTIAMEUGLXX6bretCh7xPkahXXNM6-FgL7DHaqeZtpjHNXgvMRdMg==&ref=11279369"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=MLy45c4LOzYgMTmT613ABfwm3U17W_dBlmOTR9oPlTNH4h5Qddc6yymIHS94N28c-dWJbvRN9oGoVT65LnjuR_yxGhs9ystnS1e4ylCQslC75nYNOoe3Lo2CZEBP8Ib2cZU9Ov-ht26LbFUaka34jk5CFNzElMCBWED8hg==&ref=11279406"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb1sUbpsR4GS4CfP0dc"
+      }
+     ],
+     "media": {},
+     "chair": "นายชูชีพ เอื้อการณ์",
+     "chair_role": "ประธานคณะอนุกรรมาธิการ",
+     "headline": "ร่างรายงานการศึกษา: เสนอกฎหมายเฉพาะสำหรับเขตอุตสาหกรรมการเกษตร และเพิ่มเรื่องฮาลาลกับคาร์บอนเครดิต",
+     "summary": "ที่ประชุมพิจารณาร่างรายงานผลการพิจารณาศึกษา เรื่อง เครือข่ายระบบเกษตรครบวงจรตามมาตรฐานสากล เพื่อสิ่งแวดล้อมและความยั่งยืน ซึ่งแบ่งเป็น 5 บท และมีข้อสังเกตเพิ่มเติม ได้แก่ ควรจัดทำร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร เพื่อให้บริหารจัดการได้คล่องตัว ควรเพิ่มเนื้อหากฎหมายให้ครอบคลุมเรื่องยาและเวชภัณฑ์ เพื่อให้ครอบคลุมตลอดห่วงโซ่การผลิต และควรเพิ่มเนื้อหาเรื่องมาตรฐานฮาลาลและคาร์บอนเครดิต ส่วนข้อเสนอแนะ ได้แก่ นำหลักปรัชญาของเศรษฐกิจพอเพียงมาประยุกต์ใช้ โดยให้ความสำคัญกับการแก้ไขปัญหาหนี้สินครัวเรือนของเกษตรกร ให้ภาครัฐและภาคเอกชนร่วมลงทุน โดยภาคเอกชนมีบทบาทหลักในการบริหารจัดการ และภาครัฐสนับสนุนโครงสร้างพื้นฐาน เช่น งบประมาณและพื้นที่ และจัดทำแผนการดำเนินงาน (Roadmap) ที่กำหนดเป้าหมาย ขั้นตอน พื้นที่ และสินค้าเกษตรที่เป็นจุดเด่น พร้อมติดตามและประเมินผลหลังดำเนินโครงการ",
+     "items": [
+      [
+       "ร่างรายงานผลการพิจารณาศึกษา (5 บท): ข้อสังเกต 4 ข้อ ได้แก่ ร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร ยาและเวชภัณฑ์ มาตรฐานฮาลาล และคาร์บอนเครดิต",
+       "พิจารณา",
+       "other"
+      ],
+      [
+       "ข้อเสนอแนะ 3 ข้อ: ปรัชญาของเศรษฐกิจพอเพียงกับการแก้หนี้สินครัวเรือนเกษตรกร ความร่วมมือลงทุนระหว่างภาครัฐกับภาคเอกชน และแผนการดำเนินงาน (Roadmap) พร้อมการติดตามประเมินผล",
+       "พิจารณา",
+       "other"
+      ]
+     ],
+     "tags": [
+      "รายงานการศึกษา",
+      "อุตสาหกรรมการเกษตร",
+      "ฮาลาล",
+      "คาร์บอนเครดิต"
+     ],
+     "places": [],
+     "upcoming": false
+    }
+   ],
+   "share_v": {
+    "12": "bfc5617f",
+    "11": "5890c8c5"
+   }
+  }
+ },
+ "subs": {
+  "livestock": {
+   "fetched": "2026-11-29",
+   "meetings": [
+    {
+     "n": 22,
+     "date": "2026-12-02",
+     "docs": [
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=mTu-12VxgO4_zHZ3K7s"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "date": "2026-11-25",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eNQ7I_VPNk5zFmQzWtU"
+      }
+     ]
+    }
+   ]
+  },
+  "water": {
+   "fetched": "2026-11-29",
+   "meetings": [
+    {
+     "n": 21,
+     "date": "2026-11-24",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m_mq2D7uvoMU2jjlsflPzE4GKFGrtRFx5fJh5JwxzP07NH71C1xJ_Ri2FairXdAfpTENtZkKOmI4WQFq7Ce5HDkuJP6pTpM5gYaQMyNYps6OBHDNVBsoQDUlRkzUVRJt21SZEEg8a1T0-LjZL8r0Hat4nK3-a2vttrVa0Q==&ref=11216382"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EkTt6I-zVa0aVvmRFhQ"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "date": "2026-11-18",
+     "docs": [
+      {
+       "k": "notice",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ouOgVUl2FV9wzb2dZZIVKEGiaNlSah0cVlrmMaAgT84lPb6voHXw5uFOk5zWWtYP0dD3u38wxFYl2gr_jbYJMbhySsVmAbKjWoCNkTvcgBNMQxdqr1c_H-Ij_2xNnqlREh0u7Tzwf6ipFTTMoQdiyNgNEzhiORF9KHTZ_w==&ref=11165971",
+       "size": 152690
+      },
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VehgUl6SQCdNz51sa8X1rDc2R644PQ5cKHPwm24mRmtHIJCF46btXMrddxkDyqPxwCpniN-b5uLBjtj1ByUtalQ5nchozQqPC_grwB-8GOpl621ODYb6ELtWrBI3tStyEXwy5ifdpnGwJEKi72TLiX4KZFLqe9TgKzjm6A==&ref=11165994"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=CIdaA6JLMkY7g-ie4YU"
+      }
+     ]
+    }
+   ]
+  },
+  "network": {
+   "fetched": "2026-11-29",
+   "meetings": [
+    {
+     "n": 12,
+     "date": "2026-11-04",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7fMEYz2HqkRmPZgrmDQPGSLAoQ0bTum0hbCAfkiuDG3476SdqeRdyEt2nYc18PJutdU1i2w2PxpMLQkQ_cMmkeehL9P1f1OD7gUU8Vy7a3sREEstM3V4jdpJIwpUwRDDjv0kShg4xH8BmfTsf0R09ryOULdKc3vzieFHfQ==&ref=11279409"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v_08EuvpOWtvK-pemAgeomJPVW8kkHBEybOGT0TovCcUnosxwAKowU8cFth33BAiRSRUsc5o62udd4pNSB3eRXDKRKNXqyOFm1npTJ_0kuI2AsM0GF7KO0hwnqTXeOV9PRFTbBhT2phdnWA8-Jmd32fVCO9B_QD_zBFHhA==&ref=11279412"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4mGryRJG5uujFODRr_o"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "date": "2026-10-21",
+     "docs": [
+      {
+       "k": "doc",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bo7oXmDQBn-n4CnH-AzdajfgbzUf5Mv-lGOMsQDCPco_DBYfKtlkOMYTPJKArpiECYHwWJpbt08DRB3jM5eNkqKf_Jgsc0xmkRv-rQ1ak6ryFbstkD6u-GRtieeytRy8w6OIBqeHASOXr3Pf_U_VDpdE0eTA659s9Sg_2Q==&ref=11009492"
+      },
+      {
+       "k": "minutes",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JnoKjd6BlLjmSy8b0yoBPO4_9o7Ct25xhTTqk7ac4YAO_9Eab75NDEU2wA255DzKRpZNePCkxcRFcSaPjMMeG2fuyPfJh01Uanrgmmv6iFrukBTHMUTIAMEUGLXX6bretCh7xPkahXXNM6-FgL7DHaqeZtpjHNXgvMRdMg==&ref=11279369"
+      },
+      {
+       "k": "summary",
+       "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=MLy45c4LOzYgMTmT613ABfwm3U17W_dBlmOTR9oPlTNH4h5Qddc6yymIHS94N28c-dWJbvRN9oGoVT65LnjuR_yxGhs9ystnS1e4ylCQslC75nYNOoe3Lo2CZEBP8Ib2cZU9Ov-ht26LbFUaka34jk5CFNzElMCBWED8hg==&ref=11279406"
+      },
+      {
+       "k": "agenda",
+       "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb1sUbpsR4GS4CfP0dc"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
