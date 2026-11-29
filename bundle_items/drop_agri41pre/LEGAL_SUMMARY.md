@@ -1,0 +1,3 @@
+# Agriculture main 41/2569 PRE-meeting video (Mon 30 Nov 2569, 15.00, CA 331)
+Legal: automatic legal check STOP 0 · WARN 0 (LEGAL_CHECK.md, 29 Nov 2569); full legal review and sources in the submission PDF. Facts only from notice ว๑๐๖๙ (27 Nov 2569, ref 11274532, Rpublic=1) plus the general rule on subcommittees from the Senate Rules of Procedure 2562 ข้อ 89/77 (no prediction of which subcommittees, no names). Neutral, humble wording. kind="pre", 1080x1920, 116 s, Thai narration + English subtitles burned in.
+mp4 stream md5 (matches the submission PDF): video be0ceff380144da04199885d5d0ef091, audio e6364ebe7235ca1fa32f2dfdebc48cc6
