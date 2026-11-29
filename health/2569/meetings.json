@@ -16,7 +16,7 @@
   ],
   "media": {
    "video": {
-    "src": "media/v33pre.mp4",
+    "src": "/video-2/health/2569/media/v33pre.mp4",
     "poster": "img/poster33pre.jpg",
     "vtt": "media/v33pre.th.vtt",
     "kind": "pre",
@@ -28,7 +28,7 @@
    },
    "videos": [
     {
-     "src": "media/v33pre.mp4",
+     "src": "/video-2/health/2569/media/v33pre.mp4",
      "poster": "img/poster33pre.jpg",
      "vtt": "media/v33pre.th.vtt",
      "kind": "pre",
@@ -91,7 +91,7 @@
   ],
   "media": {
    "video": {
-    "src": "media/v32.mp4",
+    "src": "/video-2/health/2569/media/v32.mp4",
     "poster": "img/poster32.jpg",
     "vtt": "media/v32.th.vtt",
     "kind": "post",
@@ -103,7 +103,7 @@
    },
    "videos": [
     {
-     "src": "media/v32.mp4",
+     "src": "/video-2/health/2569/media/v32.mp4",
      "poster": "img/poster32.jpg",
      "vtt": "media/v32.th.vtt",
      "kind": "post",
