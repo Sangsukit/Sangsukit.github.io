@@ -1,108 +1,8 @@
 {
- "updated": "2026-11-23T01:50:18Z",
- "feeds_ok": 11,
+ "updated": "2026-11-29T17:59:09Z",
+ "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 2,
-   "count": 10,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 39,
-    "date": "2026-11-16",
-    "url": "agriculture/2569/#read-39"
-   },
-   "items": [
-    {
-     "title": "รัฐบาล ยัน ผลตรวจข้าวแม่สาย 10 ตัวอย่าง ผ่านมาตรฐานสารหนูสากล คลายกังวลเกษตรกร-ผู้บริโภค",
-     "url": "https://www.matichon.co.th/politics/news_5985961",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-23T01:13:00Z"
-    },
-    {
-     "title": "รัฐบาลประสานโรงสีรับซื้อ ‘ข้าวเชียงราย’ หาช่องทางขายช่วยเกษตรกร",
-     "url": "https://www.prachachat.net/politics/news-2100425",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-22T08:30:52Z"
-    },
-    {
-     "title": "พณ.แจงไทม์ไลน์ถกภาษีมะกัน ยังมีเวลาอีก 1-2 ปี หลังลงนาม ยันมีแผนเยียวยาธุรกิจ-เกษตรกร",
-     "url": "https://www.matichon.co.th/economy/news_5985834",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-22T23:39:24Z"
-    }
-   ]
-  },
-  {
-   "id": "rice",
-   "th": "ข้าวและชาวนา",
-   "en": "Rice and rice farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/rice",
-    "credit": "Eerin25",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
-    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
-    "alt_en": "Green rice paddies with a bamboo walkway"
-   },
-   "outlets": 2,
-   "count": 2,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 36,
-    "date": "2026-10-26",
-    "url": "agriculture/2569/#read-36"
-   },
-   "items": [
-    {
-     "title": "‘ชาวนา’ ผวาสารปนเปื้อน จี้รัฐเร่งเคลียร์หวั่นฉุดราคา",
-     "url": "https://www.prachachat.net/economic/news-2100076",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-22T00:44:00Z"
-    },
-    {
-     "title": "ลั่นดีลภาษีสหรัฐฯ ไม่ยอมเสียท่าใคร อนุทินชี้เก็บประโยชน์ทุกเม็ด ‘ชาวนา’โอดข้าวถูก-จี้รัฐพยุง",
-     "url": "https://www.matichon.co.th/economy/news_5984941",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-21T23:30:48Z"
-    }
-   ]
-  },
   {
    "id": "disaster",
    "th": "น้ำท่วมและภัยพิบัติ",
@@ -118,7 +18,7 @@
     "alt_en": "A flooded street and houses"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 3,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
     "en": "Subcommittee on National Disaster Management",
@@ -136,35 +36,105 @@
    },
    "items": [
     {
-     "title": "เตือน 7 จังหวัดภาคใต้ เฝ้าระวังดินโคลนถล่ม-น้ำป่า 22-24 พ.ย. เฮ้งกำชับกรมธรณีติดตามใกล้ชิด",
-     "url": "https://www.matichon.co.th/local/news_5985873",
+     "title": "ภาคใต้ฝนตกหนัก ฝนสะสมเกิน 150 มม. กรมธรณีเตือนทั้ง 14 จังหวัด ระวังดินถล่ม-น้ำป่า จนถึง 30 พ.ย.",
+     "url": "https://www.matichon.co.th/local/news_5995398",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-22T13:01:26Z"
+     "date": "2026-11-29T13:39:28Z"
+    },
+    {
+     "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
+     "url": "https://www.matichon.co.th/region/news_5995197",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:21:01Z"
+    },
+    {
+     "title": "เตือนภัยสายทาสอย่าชะล่าใจ เลี้ยงระบบปิด ฉีดวัคซีนครบ โดนกัด ก็เสี่ยงติดเชื้อรุนแรง",
+     "url": "https://www.matichon.co.th/local/news_5995180",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:05:57Z"
     }
    ]
   },
   {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
+   },
+   "outlets": 1,
+   "count": 3,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 40,
+    "date": "2026-11-23",
+    "url": "agriculture/2569/#read-40"
+   },
+   "items": [
+    {
+     "title": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’",
+     "url": "https://www.matichon.co.th/local/news_5995147",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T09:42:21Z"
+    },
+    {
+     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
+     "url": "https://www.matichon.co.th/politics/news_5994556",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T02:20:14Z"
+    },
+    {
+     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
+     "url": "https://www.matichon.co.th/economy/news_5993050",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-27T10:10:25Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
    "icon": "cs-security",
    "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
    },
    "outlets": 1,
    "count": 2,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
@@ -172,26 +142,110 @@
     "url": "military/2569/"
    },
    "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "military/2569/sub-holistic.html#read-20"
    },
    "items": [
     {
-     "title": "ไชยชนก ชวนสตาร์ทอัพทั่วโลกลงทุนไทย เปิดประตูสู่อาเซียน 700 ล้านคน จับมือพัฒนานวัตกรรม-คุมภัยไซเบอร์",
-     "url": "https://www.matichon.co.th/economy/news_5984003",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-20T10:58:37Z"
+     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
+     "lang": "en",
+     "outlet_th": "ซีเอ็นเอ",
+     "outlet_en": "CNA",
+     "date": "2026-11-28T13:23:00Z"
     },
     {
-     "title": "ภัยไซเบอร์-ระบบขัดข้อง : ความเสี่ยงทางเศรษฐกิจยุคดิจิทัล",
-     "url": "https://www.matichon.co.th/economy/news_5982338",
+     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
+     "url": "https://www.matichon.co.th/economy/news_5993004",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-20T05:15:37Z"
+     "date": "2026-11-27T09:43:13Z"
+    }
+   ]
+  },
+  {
+   "id": "drought",
+   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
+   "en": "Drought and water for farms",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/drought",
+    "credit": "NASA image created by Jesse Allen",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
+    "alt_en": "Satellite image of drought in Southeast Asia"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
+    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
+    "url": "agriculture/2569/sub-water.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 19,
+    "date": "2026-11-11",
+    "url": "agriculture/2569/sub-water.html#read-19"
+   },
+   "items": [
+    {
+     "title": "ทส.เร่งของบเพิ่ม เจาะบ่อบาดาลอีก 13 บ่อ ดูแลคนแม่สาย หารือเมียนมาพรุ่งนี้ แก้มลพิษข้ามแดน",
+     "url": "https://www.matichon.co.th/local/news_5995380",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T13:18:40Z"
+    }
+   ]
+  },
+  {
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 32,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-military.html#read-32"
+   },
+   "items": [
+    {
+     "title": "สหรัฐฯ ไม่พอใจ ญี่ปุ่นเล็งจัดสรรงบกลาโหม 5 ปี ไม่ถึง 60 ล้านล้านเยน",
+     "url": "https://www.infoquest.co.th/2026/686913",
+     "lang": "th",
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-11-29T08:33:56Z"
     }
    ]
   }
