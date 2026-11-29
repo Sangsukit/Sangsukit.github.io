@@ -5,7 +5,7 @@
 #   livestock subcommittee 22  Wed 2 Dec 2569: new date-only card (no documents yet); meeting 21 (25 Nov) no longer shown as upcoming
 #   water subcommittee 20/21 (18/24 Nov): no longer shown as upcoming; stale up-next line removed
 #   network subcommittee 11 (21 Oct) + 12 (4 Nov): easy-read summaries from the Senate news sheet (ref 11279406 / 11279412)
-# Surgical, like items 160 and 207: copies the share pages, card images, QR codes and calendar files for those meetings; upserts only
+# Surgical, like items 160 and 207 (live "media" of existing meetings is kept): copies the share pages, card images, QR codes and calendar files for those meetings; upserts only
 # those records into DATA + SHARE_V (+ EZ.cal and TL where listed) of index.html / sub-livestock.html / sub-water.html /
 # sub-network.html and into meetings.json / sub-*.json; upserts the same meetings into SUBS on index.html; sets UPDATED;
 # adds new English lines to i18n-en.json. Nothing else on the pages changes. Idempotent; no git, no network. Needs $HUB.
@@ -31,6 +31,13 @@ key = lambda x: (x.get("date", ""), x.get("n", 0))
 def put(lst, e):
     lst = [x for x in lst if not (x.get("n") == e["n"] and x.get("date") == e["date"])]
     lst.append(e); lst.sort(key=key, reverse=True); return lst
+
+def put_rec(lst, e):
+    # keeps the live "media" field of a meeting that is already on the page (its videos are hosted at /video-N/)
+    old = [x for x in lst if x.get("n") == e["n"] and x.get("date") == e["date"]]
+    if old and "media" in old[0]:
+        e = dict(e, media=old[0]["media"])
+    return put(lst, e)
 
 def sub_line(h, name, fn, pat=None):
     m = re.search(pat or (r"^const %s=(.*);$" % name), h, re.M)
@@ -73,7 +80,7 @@ for fn, pg in P["pages"].items():
     hp = os.path.join(L, fn); h = open(hp, encoding="utf-8").read(); h0 = h
     def fd(s):
         D = json.loads(s); D0 = list(D)
-        for r in pg["records"]: D = put(D, r)
+        for r in pg["records"]: D = put_rec(D, r)
         return dump(D) if D != D0 else s
     h = sub_line(h, "DATA", fd)
     h = share(h, pg["share_v"])
@@ -86,7 +93,7 @@ for fn, pg in P["pages"].items():
         open(hp, "w", encoding="utf-8").write(h)
     jp = os.path.join(L, pg["json"]); raw = open(jp, encoding="utf-8").read()
     J = json.loads(raw); J0 = list(J)
-    for r in pg["json_records"]: J = put(J, r)
+    for r in pg["json_records"]: J = put_rec(J, r)
     if J != J0:
         ind = 1 if raw.lstrip().startswith("[\n") else None
         open(jp, "w", encoding="utf-8").write(json.dumps(J, ensure_ascii=False, indent=ind) + ("\n" if raw.endswith("\n") else ""))
