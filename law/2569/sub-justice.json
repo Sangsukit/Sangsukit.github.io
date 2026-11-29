@@ -1,5 +1,45 @@
 [
  {
+  "n": 29,
+  "date": "2026-12-01",
+  "time": "14.00",
+  "room": "ห้องประชุม 401 ชั้น 4 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZgnfsfVd_3MxiI12C2FhgTF-caPFBhEYF7Okm1D12cEU0B-t-xhhDl0MqSXkl4mmXBpk-rwaV-3akWb0PQQ5DkaGYEvLJYjHnflh0MpyclOjYqf4irxlzlQIFEPY2lDvEPAA9fuEj1Fu6pGJ0Vcs6L9Q8_44tXojaFPrOA==&ref=11265312"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EcvPD01NS_avIUiZlCU"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "agenda_only": true,
+  "headline": "พิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
+  "summary": "ระเบียบวาระ: รับรองบันทึกการประชุมครั้งที่ 28/2569 (17 พฤศจิกายน 2569) และพิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการการกฎหมาย และการยุติธรรม วุฒิสภา วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม",
+  "items": [
+   [
+    "เรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
+    "พิจารณาตามระเบียบวาระ",
+    "law"
+   ]
+  ],
+  "tags": [
+   "เรื่องที่ได้รับมอบหมาย"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุม 401 ชั้น 4 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 28,
   "date": "2026-11-17",
   "time": "14.00",
