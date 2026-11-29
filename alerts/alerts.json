@@ -49,6 +49,18 @@
    "published": "2026-11-25T06:11:23Z"
   },
   {
+   "id": "s424-2569-33-video_pre",
+   "topic": "s424",
+   "kind": "video_pre",
+   "n": 33,
+   "year": 2569,
+   "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 08.00 น.",
+   "title": "การดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)",
+   "page": "https://parliamentx.com/health/2569/s/v-33-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TSV6270LyeZaj4Jc8VxAbUnkvcbL8MLlEen7fIFfoo0FEJme4AyDxnZ7SlUYo8lPYOoUpkAjHdzmutCC6xYoB7KZmnwbmuZkPYeXX5C7DGgCbOMvz5O2lo6X5Z90FmqIqQ4JbAovQtOJfwgnfGPowrEI3lgizGz3YXn79Q==&ref=11254123",
+   "published": "2026-11-29T20:07:15Z"
+  },
+  {
    "id": "s424-2569-33-pre",
    "topic": "s424",
    "kind": "pre",
@@ -599,6 +611,18 @@
    "page": "https://parliamentx.com/health/2569/s/v-32-pre.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2blgY_zP6y_EBm50qdIPjEhalBs3P18VcZmwbF-vGeSp_fC0YJjV2wXdg79KrjELuw6L0ECmNLsJ0_x6PYsUrF9htuivgeje9G26Zo3Dj82uNJPOxiFqaAWxKZDxtMIfe27mOD7d0z8hAOOUtq9DTTvN3QgKqsq-_7RrPA==&ref=11165792",
    "published": "2026-11-13T15:59:54Z"
+  },
+  {
+   "id": "s424-2569-32-video_post",
+   "topic": "s424",
+   "kind": "video_post",
+   "n": 32,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 08.00 น.",
+   "title": "เห็นชอบในหลักการตั้งคณะอนุกรรมาธิการด้านสุขภาพผู้สูงอายุและสวัสดิภาพสังคม",
+   "page": "https://parliamentx.com/health/2569/s/v-32.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nxhrmutsTFn7LISjWHPC5jDJpLO5Ak28Qa2Y-VoaMCGjLFM2bqlqrwwgZbMoXv_B884VLO7GT37lS4AzbEflrqKQlBMJEAfquDochq-3eGgts9DTuiL0hry0iKhNzC3GGl_jYm6fgAd-sEkoSGdveJfBViH23K9gvZ3b6A==&ref=11253863",
+   "published": "2026-11-29T20:07:15Z"
   },
   {
    "id": "s424-2569-32-pre",
@@ -5603,18 +5627,6 @@
    "page": "https://parliamentx.com/transport/2569/s/21.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=0stTQR5_BxYEn3tZT0-e7c2CTSv5YKH-t2MOFNH-Iql7mChTyz8tKuyT8v3m692bxVF1IHzR67OVf-spwZ7-FemrIRAQ7PFykW1JDQ2JyNXUD7-Kpw2XwqeWMsYKd2ClOIzWQtkrSfy_xrYjo9vIQmf8Rrskjs1KC5gG5Q==&ref=10921395",
    "published": "2026-09-30T00:00:00Z"
-  },
-  {
-   "id": "s424-2569-26-post",
-   "topic": "s424",
-   "kind": "post",
-   "n": 26,
-   "year": 2569,
-   "date_th": "อังคารที่ 29 กันยายน 2569 เวลา 08.00 น.",
-   "title": "เตรียมเสวนา “เรื่องจริง ร่าง พ.ร.บ. บัตรทอง | กมธ. ว่าไง?” ตอนที่ 2",
-   "page": "https://parliamentx.com/health/2569/s/26.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=W6XnKjMGvTNeFr5DAXDhIg_tVkYXjeI_Z3q-8r5OJqn4MlXnW1yBHRrLYIwryKt1z8eA1_b8DZ-jUazuD8JDWuGD7WELUy4X47sdMU7zGScg4PQvM5_bGJoAm2g5d-Cj0AzOeOzV-58tu_0nACaheGpBUmNKckT48Z9JIQ==&ref=10905979",
-   "published": "2026-09-29T00:00:00Z"
   }
  ],
  "topics_seen": [
