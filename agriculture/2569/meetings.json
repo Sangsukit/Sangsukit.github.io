@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4aQKD_CbGUd9LwGPKj4"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/v41pre.mp4",
+    "poster": "img/poster41pre.jpg",
+    "vtt": "media/v41pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:56",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "41p",
+    "size": 4430616
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/v41pre.mp4",
+     "poster": "img/poster41pre.jpg",
+     "vtt": "media/v41pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:56",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "41p",
+     "size": 4430616
+    }
+   ]
+  },
   "chair": "นายสุนทร เชาว์กิจค้า",
   "chair_role": "ประธานคณะกรรมาธิการ",
   "upcoming": true,
