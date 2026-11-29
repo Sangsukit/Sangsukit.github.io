@@ -1,8 +1,66 @@
 {
- "updated": "2026-11-24T23:57:29Z",
+ "updated": "2026-11-29T17:59:09Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
+  {
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 1,
+   "count": 3,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 11,
+    "date": "2026-11-12",
+    "url": "committee-archive-2569/sub-disaster.html#read-11"
+   },
+   "items": [
+    {
+     "title": "ภาคใต้ฝนตกหนัก ฝนสะสมเกิน 150 มม. กรมธรณีเตือนทั้ง 14 จังหวัด ระวังดินถล่ม-น้ำป่า จนถึง 30 พ.ย.",
+     "url": "https://www.matichon.co.th/local/news_5995398",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T13:39:28Z"
+    },
+    {
+     "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
+     "url": "https://www.matichon.co.th/region/news_5995197",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:21:01Z"
+    },
+    {
+     "title": "เตือนภัยสายทาสอย่าชะล่าใจ เลี้ยงระบบปิด ฉีดวัคซีนครบ โดนกัด ก็เสี่ยงติดเชื้อรุนแรง",
+     "url": "https://www.matichon.co.th/local/news_5995180",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:05:57Z"
+    }
+   ]
+  },
   {
    "id": "crops",
    "th": "ราคาพืชผลและเกษตรกร",
@@ -17,8 +75,8 @@
     "alt_th": "สวนยางพาราเรียงเป็นแถว",
     "alt_en": "Rows of rubber trees in a plantation"
    },
-   "outlets": 3,
-   "count": 6,
+   "outlets": 1,
+   "count": 3,
    "body": {
     "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
     "en": "Committee on Agriculture and Cooperatives",
@@ -32,78 +90,28 @@
    },
    "items": [
     {
-     "title": "ระดมเจ้าหน้าที่-เรือลุยเก็บกระทงตลอดคืน เร่งคัดแยกวัสดุธรรมชาติส่งแปรรูปเป็นปุ๋ย",
-     "url": "https://www.dailynews.co.th/news/6387546/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-11-24T17:15:00Z"
-    },
-    {
-     "title": "สุริยะ สั่งด่วนตั้ง ‘มิสเตอร์ลำไย’ รับมือลำไยนอกฤดู 4.8 แสนตัน เร่งส่งออก-ระบายผลผลิต",
-     "url": "https://www.matichon.co.th/economy/news_5988066",
+     "title": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’",
+     "url": "https://www.matichon.co.th/local/news_5995147",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-24T09:31:02Z"
+     "date": "2026-11-29T09:42:21Z"
     },
     {
-     "title": "“สุริยะ” สั่งรับมือลำไยนอกฤดู 4.8 แสนตัน ตั้งมิสเตอร์ลำไย เร่งส่งออก-ระบายผลผลิต",
-     "url": "https://www.prachachat.net/economic/news-2101518",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-24T08:40:12Z"
-    }
-   ]
-  },
-  {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
-   },
-   "outlets": 2,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
-   },
-   "items": [
-    {
-     "title": "AI cyber-attacks raise security concerns",
-     "url": "https://www.bangkokpost.com/business/general/3360654/ai-cyberattacks-raise-security-concerns",
-     "lang": "en",
-     "outlet_th": "บางกอกโพสต์",
-     "outlet_en": "Bangkok Post",
-     "date": "2026-11-24T22:53:00Z"
-    },
-    {
-     "title": "ภัยไซเบอร์",
-     "url": "https://www.matichon.co.th/bullet-news-today/news_5986618",
+     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
+     "url": "https://www.matichon.co.th/politics/news_5994556",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-24T05:03:11Z"
+     "date": "2026-11-29T02:20:14Z"
+    },
+    {
+     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
+     "url": "https://www.matichon.co.th/economy/news_5993050",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-27T10:10:25Z"
     }
    ]
   },
@@ -140,62 +148,142 @@
    },
    "items": [
     {
-     "title": "‘3ชาติ’ ผนึกแก้สารพิษแม่น้ำ จีนหนุนไทย-เมียนมาสู้ ‘ยศชนัน’ ชงปิดเหมือง 6ด. กห.จ่อห้ามส่งออก ‘เคมี’ ผวา 10 สัตว์น้ำปนเปื้อน",
-     "url": "https://www.matichon.co.th/politics/news_5988624",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-24T23:00:03Z"
+     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
+     "lang": "en",
+     "outlet_th": "ซีเอ็นเอ",
+     "outlet_en": "CNA",
+     "date": "2026-11-28T13:23:00Z"
     },
     {
-     "title": "AIS Sport Academy จับมือ สิงห์ เชียงราย จัด LANNA DREAM ให้เยาวชนชายแดนภาคเหนือ",
-     "url": "https://www.matichon.co.th/sport/footballlocal/news_5988214",
+     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
+     "url": "https://www.matichon.co.th/economy/news_5993004",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-24T15:05:02Z"
+     "date": "2026-11-27T09:43:13Z"
     }
    ]
   },
   {
-   "id": "civilservice",
-   "th": "ระบบราชการและข้าราชการ",
-   "en": "Government services and civil servants",
-   "icon": "cs-admin",
+   "id": "drought",
+   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
+   "en": "Drought and water for farms",
+   "icon": "cs-agri",
    "photo": {
-    "src": "hot/img/civilservice",
-    "credit": "Per Meistrup",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
-    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
-    "alt_en": "Aerial view of Bangkok"
+    "src": "hot/img/drought",
+    "credit": "NASA image created by Jesse Allen",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
+    "alt_en": "Satellite image of drought in Southeast Asia"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
-    "en": "Subcommittee on Public Administration and Civil Service Development",
-    "url": "committee-archive-2569/sub-dev.html"
+    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
+    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
+    "url": "agriculture/2569/sub-water.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
    },
    "meeting": {
-    "n": 15,
-    "date": "2026-10-28",
-    "url": "committee-archive-2569/sub-dev.html#read-15"
+    "n": 19,
+    "date": "2026-11-11",
+    "url": "agriculture/2569/sub-water.html#read-19"
    },
    "items": [
     {
-     "title": "สุชาติฮึ่ม สั่ง ฉก.ควบคุมมลพิษ ลุยตรวจบ่อขยะศรีราชา ปล่อยน้ำเสียลงคลอง-ไร้ใบอนุญาต",
-     "url": "https://www.matichon.co.th/local/news_5988504",
+     "title": "ทส.เร่งของบเพิ่ม เจาะบ่อบาดาลอีก 13 บ่อ ดูแลคนแม่สาย หารือเมียนมาพรุ่งนี้ แก้มลพิษข้ามแดน",
+     "url": "https://www.matichon.co.th/local/news_5995380",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-24T12:10:51Z"
+     "date": "2026-11-29T13:18:40Z"
+    }
+   ]
+  },
+  {
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 32,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-military.html#read-32"
+   },
+   "items": [
+    {
+     "title": "สหรัฐฯ ไม่พอใจ ญี่ปุ่นเล็งจัดสรรงบกลาโหม 5 ปี ไม่ถึง 60 ล้านล้านเยน",
+     "url": "https://www.infoquest.co.th/2026/686913",
+     "lang": "th",
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-11-29T08:33:56Z"
+    }
+   ]
+  },
+  {
+   "id": "rice",
+   "th": "ข้าวและชาวนา",
+   "en": "Rice and rice farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/rice",
+    "credit": "Eerin25",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
+    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
+    "alt_en": "Green rice paddies with a bamboo walkway"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 36,
+    "date": "2026-10-26",
+    "url": "agriculture/2569/#read-36"
+   },
+   "items": [
+    {
+     "title": "ค้าภายใน เปิดตลาดนัดข้าวเปลือกแม่สาย สร้างความมั่นใจไร้สารพิษ ปลื้มราคาทะลุตันละ 1 หมื่น",
+     "url": "https://www.matichon.co.th/economy/news_5994618",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T03:27:50Z"
     }
    ]
   },
@@ -232,54 +320,12 @@
    },
    "items": [
     {
-     "title": "บอร์ดโคนมเคาะนำเข้านมปี’70 กว่า 1.26 แสนตัน เร่งแก้วิกฤตน้ำนมดิบล้นตลาด",
-     "url": "https://www.prachachat.net/economic/news-2101530",
+     "title": "คะตะลิสต์ x ทวีภัณฑ์ภูเก็ต ชูไข่ไก่ไร้กรง-สวัสดิภาพสัตว์ ปั้นเมืองอาหารยั่งยืน",
+     "url": "https://www.prachachat.net/sd/news-2103571",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-11-24T08:42:14Z"
-    }
-   ]
-  },
-  {
-   "id": "jobs",
-   "th": "การหางานและแรงงานต่างชาติ",
-   "en": "Jobs and migrant workers",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/jobs",
-    "credit": "Bigcitydata",
-    "lic": "CC BY 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Park_Silom_-_Bangkok.jpg",
-    "alt_th": "อาคารสำนักงานย่านสีลม กรุงเทพฯ",
-    "alt_en": "Office towers in Silom, Bangkok"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการด้านการจัดหางานและพัฒนาฝีมือแรงงาน",
-    "en": "Subcommittee on Employment and Skills",
-    "url": "labour/2569/sub-employment.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "meeting": {
-    "n": 24,
-    "date": "2026-11-18",
-    "url": "labour/2569/sub-employment.html#read-24"
-   },
-   "items": [
-    {
-     "title": "ภาวะดิสเล็กเซียคืออะไร ? และทำไมบางคนเลือกไม่บอกนายจ้างว่าตนเองมีภาวะนี้",
-     "url": "https://www.bbc.com/thai/articles/c6vg2qle0p3no?at_medium=RSS&at_campaign=rss",
-     "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-11-24T06:53:12Z"
+     "date": "2026-11-29T03:10:00Z"
     }
    ]
   }
