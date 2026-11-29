@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://parliamentx.com/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://parliamentx.com/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-central.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-dev-old.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -295,7 +295,7 @@
   <url><loc>https://parliamentx.com/health/2568/sub-service.html</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://parliamentx.com/health/2568/sub-transfer.html</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://parliamentx.com/health/2568/sub-workforce.html</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-consumer.html</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-hospfin.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-nhso.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -2057,8 +2057,8 @@
   <url><loc>https://parliamentx.com/environment/2569/m/land-2.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://parliamentx.com/environment/2569/m/land-3.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://parliamentx.com/environment/2569/m/land-4.html</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://parliamentx.com/environment/2569/m/land-5.html</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://parliamentx.com/environment/2569/m/land-6.html</loc></url>
+  <url><loc>https://parliamentx.com/environment/2569/m/land-5.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://parliamentx.com/environment/2569/m/land-6.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://parliamentx.com/environment/2569/m/land-first-1.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://parliamentx.com/environment/2569/m/land-first-2.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://parliamentx.com/environment/2569/m/land-first-3.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -2482,13 +2482,15 @@
   <url><loc>https://parliamentx.com/health/2569/m/primary-5.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/primary-6.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/workforce-1.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-27.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-28.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-29.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-30.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-31.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-32-pre.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/s/v-hospfin-11.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-27.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-28.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-29.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-30.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-31.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-32-pre.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-32.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-33-pre.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/s/v-hospfin-11.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://parliamentx.com/labour/2567/m/1.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/labour/2567/m/10.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/labour/2567/m/11.html</loc><lastmod>2026-11-13</lastmod></url>
