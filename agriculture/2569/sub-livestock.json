@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=BeDKCCx45b1C0yUuxwM"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-livestock-v22pre.mp4",
+    "poster": "img/poster-sub-livestock-22pre.jpg",
+    "vtt": "media/sub-livestock-v22pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:07",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "livestock-22p",
+    "size": 5222809
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-livestock-v22pre.mp4",
+     "poster": "img/poster-sub-livestock-22pre.jpg",
+     "vtt": "media/sub-livestock-v22pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:07",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "livestock-22p",
+     "size": 5222809
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
