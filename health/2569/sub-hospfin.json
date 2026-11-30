@@ -16,7 +16,7 @@
   ],
   "media": {
    "video": {
-    "src": "media/sub-hospfin-v12pre.mp4",
+    "src": "/video-2/health/2569/media/sub-hospfin-v12pre.mp4",
     "poster": "img/poster-sub-hospfin-12pre.jpg",
     "vtt": "media/sub-hospfin-v12pre.th.vtt",
     "kind": "pre",
@@ -28,7 +28,7 @@
    },
    "videos": [
     {
-     "src": "media/sub-hospfin-v12pre.mp4",
+     "src": "/video-2/health/2569/media/sub-hospfin-v12pre.mp4",
      "poster": "img/poster-sub-hospfin-12pre.jpg",
      "vtt": "media/sub-hospfin-v12pre.th.vtt",
      "kind": "pre",
