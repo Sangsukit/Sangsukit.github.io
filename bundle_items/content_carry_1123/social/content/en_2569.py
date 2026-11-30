@@ -235,6 +235,11 @@ EN[37] = dict(
         "Study report on ways to respond to population change from low birth rates, and to promote quality birth and growth",
         "Progress on the project to honour the Father of the Land on National Day and National Fathers' Day 2569"])
 
+EN[38] = dict(
+ headline="Meeting on Thursday 3 December 2569",
+ summary="Meeting on Thursday 3 December 2569 at 09.00, Committee Meeting Room CA 330, Parliament House, according to the meeting agenda published by Parliament, which does not yet list the matters to be considered. Agenda details will be added when the meeting notice is available. The summary will be added once the Senate publishes it.",
+ items=[])
+
 RESULTS = {"พิจารณา": "Considered", "พิจารณาศึกษา": "Under study", "มีมติ": "Resolved", "รับทราบ": "Noted",
            "วาระที่ 3.1": "Agenda item 3.1", "วาระที่ 3.2": "Agenda item 3.2", "วาระที่ 3.3": "Agenda item 3.3",
            "วาระที่ 3.4": "Agenda item 3.4", "อนุมัติ": "Approved", "อนุมัติในหลักการ": "Approved in principle",

@@ -1,0 +1,5 @@
+{
+"ห้องประชุม {0} ชั้น {1} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Meeting Room {0}, Floor {1}, Parliament House, and online",
+"วันอังคารที่ {0} ธันวาคม {1} เวลา {2} น. · ห้องประชุม {3} ชั้น {4} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Tuesday {0} December {1|ce} at {2} hrs · Meeting Room {3}, Floor {4}, Parliament House, and online",
+"{0} วาระ ตามหนังสือนัดประชุม: งานคณะอนุกรรมาธิการ {1}": "{0} agenda items in the meeting notice: subcommittee work {1}"
+}
