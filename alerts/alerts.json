@@ -1,16 +1,16 @@
 {
  "items": [
   {
-   "id": "s424-hospfin-2569-12-pre",
-   "topic": "s424-hospfin",
+   "id": "s413-sdg-2569-32-pre",
+   "topic": "s413-sdg",
    "kind": "pre",
-   "n": 12,
+   "n": 32,
    "year": 2569,
-   "date_th": "อังคารที่ 8 ธันวาคม 2569 เวลา 13.00 น.",
-   "title": "พิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
-   "page": "https://parliamentx.com/health/2569/s/hospfin-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xu9-wMHYN9y3mi9v8x1pKQh4Aw5RUlhR-dShM2SNbNXFGBH42-zEAV9xc9BAksNKZyye8J0ncRiJ2N8FjzFE7fBrI5Zpjqo5RC42LEmTrPBL6yXCeeV2fv54XAO9LgKyBkDDwin1sJkb8tBX80hDlFdB74ze_LiLnVW5mQ==&ref=11283810",
-   "published": "2026-11-30T09:04:30Z"
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
+   "page": "https://parliamentx.com/foreign/2569/s/sdg-32.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qAS_-mQyRwsqG5wvX0R7lH6cQQ3ciLV3V-1nxcTsXqvvBqiO3EBwlQSDvVxTYzKOhpuasINUDKFzV2QQvn-1mW3AzxyU8EJwsb-rg73Gie3psY79KGnQq1GSU48PWHdr3uACuj7YKYU83mBH8GZvEQAc6MTMMZAg9SZE6g==&ref=11284504",
+   "published": "2026-11-30T12:17:13Z"
   },
   {
    "id": "s423-2569-32-video_pre",
@@ -59,6 +59,18 @@
    "page": "https://parliamentx.com/transport/2569/s/isantransit-5.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=oZizdBmx2LgE-rO8j8KLvHh3yX_uqLm-nI7S4IWJXuGrJVcL7LaRA2lTZFW1Ho9aZsZBN01u4QCSKHlTDaIbxaSakVgIBNxxoS5EFU6t8MVRI9Js5EdnegC0Tvkd6G6acGbKpk_ypbbu5uiwaRKEGNORKIFv0AnpDJg1vg==&ref=11236134",
    "published": "2026-11-23T12:21:24Z"
+  },
+  {
+   "id": "s421-andamanport-2569-7-pre",
+   "topic": "s421-andamanport",
+   "kind": "pre",
+   "n": 7,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-7.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "published": "2026-11-30T12:17:13Z"
   },
   {
    "id": "s417-climate-2569-5-video_pre",
@@ -441,7 +453,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-6-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=b_en-_wOE_LHqaeKR-jAxekkhLSSaNak137xJmFQKkxfhGH_a087dBBb9eQhGvxxI1dj3nhQJS8VJBffqX0ZyJQ6iE8jzdX53iB90bjusjUIObNTn0lpE5Su5FSf-wRDOtpQnTrOQWyMONrpAd4LcFXJD96fE_vM32qyUg==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -453,7 +465,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-6.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=b_en-_wOE_LHqaeKR-jAxekkhLSSaNak137xJmFQKkxfhGH_a087dBBb9eQhGvxxI1dj3nhQJS8VJBffqX0ZyJQ6iE8jzdX53iB90bjusjUIObNTn0lpE5Su5FSf-wRDOtpQnTrOQWyMONrpAd4LcFXJD96fE_vM32qyUg==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
    "published": "2026-11-22T20:46:32Z"
   },
   {
@@ -861,7 +873,7 @@
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 10.00 น.",
    "title": "ติดตามการให้สัตยาบันอนุสัญญา ILO ฉบับที่ 87 และ 98: รับฟังภาคเอกชนและฝ่ายนายจ้าง",
    "page": "https://parliamentx.com/foreign/2569/s/v-sdg-31-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rwN9vFyjNVvzABOLtpB13i0Zah883h0GeobhrGazN4YtSmV6z6kgzFZoAHF_dKuxRrPQ6Wtih1YkKqFFlM5PB_bQc_U-uIYJ_qNQceu6J3SM871zizACentBZUJACo0J4UgF_CS3TKkeph_9FQw87Ekn7Ya-Bn7ZbjVMFQ==&ref=11226568",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=npRKByunMFRH7vCfnTnPNXqQigf3ZZqO5Gr3UyB3WtZTWNEOKVYliUauPnpobey-swT0GSNO12mX9rpK8F4Y3sS8AOXvBif-tpXqvSxBXt-_LnQbJ1PTM3a3UR3khznxstNiUp8-vX78aHPztE9iYJtcB9fTWkOONcQ7Yg==&ref=11226568",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -873,7 +885,7 @@
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 10.00 น.",
    "title": "ติดตามการให้สัตยาบันอนุสัญญา ILO ฉบับที่ 87 และ 98: รับฟังภาคเอกชนและฝ่ายนายจ้าง",
    "page": "https://parliamentx.com/foreign/2569/s/sdg-31.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rwN9vFyjNVvzABOLtpB13i0Zah883h0GeobhrGazN4YtSmV6z6kgzFZoAHF_dKuxRrPQ6Wtih1YkKqFFlM5PB_bQc_U-uIYJ_qNQceu6J3SM871zizACentBZUJACo0J4UgF_CS3TKkeph_9FQw87Ekn7Ya-Bn7ZbjVMFQ==&ref=11226568",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=npRKByunMFRH7vCfnTnPNXqQigf3ZZqO5Gr3UyB3WtZTWNEOKVYliUauPnpobey-swT0GSNO12mX9rpK8F4Y3sS8AOXvBif-tpXqvSxBXt-_LnQbJ1PTM3a3UR3khznxstNiUp8-vX78aHPztE9iYJtcB9fTWkOONcQ7Yg==&ref=11226568",
    "published": "2026-11-22T20:46:32Z"
   },
   {
