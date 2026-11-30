@@ -1,5 +1,26 @@
 [
  {
+  "n": 53,
+  "date": "2026-12-01",
+  "time": "",
+  "room": "",
+  "docs": [
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=8a-SkFKjabveLvjGVtA"
+   }
+  ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "การประชุมครั้งที่ 53/2569",
+  "summary": "เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด",
+  "items": [],
+  "tags": [],
+  "places": [],
+  "pending": true,
+  "upcoming": true
+ },
+ {
   "n": 52,
   "date": "2026-11-24",
   "time": "15.30",
@@ -7,38 +28,41 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=quRDYf_Qtk7eqf3J0GkC9kqbJeGhtoWBL6nn22CvI4WO1vxr-9xgEtSX6t7u1sWhXUUbLenIKWptUkONyCPS-9uzZvWTEB785yblcsemMDpCInb9b536-UMczWTglcOp1yaFkKyiTV3ZIaGeBuozLCwP4szqHBvYdKd5NQ==&ref=11236375"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ClKRXZbTZ0C3-jz1gF2KyGOJXNJCKew36ExNdFeS_cM9MCIvOzycnnllRHchuQ0g08Ps88fozMRd9MpjV_flm8ovSDDTmg2ABL3CzSMbtIpShoxLSsNpPMyDJOW5-NfK2d0fMMfvGyKRlsXr8oK8WytPQ0U7MfA3CVk6DA==&ref=11236375"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YWW8r5bi-TZ7B2F6DXFjsPBPrJz5ZFPaHN0UA_0opl84pQYVAhq84x0BGaSlqoAcaGbjP7Seep2SlkcrOXkRH1cK8aUk7yJ-G6GNMbYg3Dxfio-4Ey3XkxVcxzBKtpMHpZVYDApHC0lyO0Jtlo075BYhqBFJgyNryvLYKQ==&ref=11275017"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=imsna_a7qUZXQO9WTsY"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=_5L4hofOv7sygnoFiS0"
    }
   ],
   "chair": "นายพรเพิ่ม ทองศรี",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
   "headline": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
-  "summary": "การประชุมวันอังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30–17.30 น. ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระคือการพิจารณาความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "summary": "ประชุมวันอังคารที่ 24 พฤศจิกายน 2569 ตามระเบียบวาระการประชุม วาระคือการพิจารณาความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการ 3 คณะ (ด้านกฎหมายพลังงานทางเลือกแบบใหม่ ด้านโครงสร้างราคาและโครงสร้างกิจการไฟฟ้า และด้านโรงไฟฟ้าขยะชุมชน) และคณะทำงานด้านการปลูกไผ่เป็นพืชพลังงาน รวมทั้งสรุปผลการเดินทางศึกษาดูงานโรงไฟฟ้าขยะเทศบาลนครภูเก็ต วันที่ 19–21 พฤศจิกายน 2569 สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
   "items": [
    [
     "ความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
     "วาระที่ 3",
     "sub"
+   ],
+   [
+    "สรุปผลการศึกษาดูงานโรงไฟฟ้าขยะเทศบาลนครภูเก็ต (19–21 พฤศจิกายน 2569)",
+    "วาระที่ 4",
+    "visit"
    ]
   ],
   "tags": [
    "คณะอนุกรรมาธิการ",
+   "โรงไฟฟ้าขยะ",
    "วาระการประชุม"
   ],
   "places": [
-   "อาคารรัฐสภา"
+   "ภูเก็ต"
   ],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา"
-  },
   "media": {
    "video": {
     "src": "/video-2/energy/2569/media/v52pre.mp4",
@@ -64,7 +88,8 @@
      "size": 5638290
     }
    ]
-  }
+  },
+  "agenda_only": true
  },
  {
   "n": 51,
@@ -74,16 +99,24 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sMHKC0bAPCE1xcVwkn82tGQERKDYjVGOssknzuFcgLjxPn1b-sV8jmRmGUEFU3lCCrtHH6m9x22wsZNZfEUDlvt-BMZpDCur_4Zn93P7tmov4fZT6cWZxd5hzv8cbIBfGbaWy7yZvY6R3Q80CNEKJfbW39zXO0IN0RG8VA==&ref=11194929",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sY9UZFfv5KuZ8K89ZtklbI4O5WxchLAo-wWjPjBnKlgkto0faGed-lS92ZvUEnssjezhp9Zmd_uLiW6gmVfCsm_kkhKRF24v8qMWE4g8b7L1R31Rb9WS2bXxzM42TzGwKkE11UNseRx29fiIODzI0LdJOjm1Bwf2AiiTsA==&ref=11194929",
     "size": 204344
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wMOBNlAwLswhxd_m0QLQhPGqK_dQzS8IWovTsBbDSpbZo5nGCqwAoSjqCxGAMTQsXYv4jA9BhYitURSXsQpyQTNGKlgnMDZ4Qgzrx4MOA0msdgGl6zRgVtA-A9VvG7Nc9fC8DyxdsHv1vSM86boxvw1dnXflan7JOtLiKg==&ref=11204400"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j1_OZbsoSAVXgGyOqf6MhdNy3me0jN-z-ICBL96-pQLmDwfgmVFOLxbFx3zg1NC2EZNCEYhRsbp_ehBnp1gZ6VVItyc1j1ZEP7fVXGOMGKDso2trC01lWcd0KaR1VQdV-A-J2omladm0k-lU_W7rUIpzuks-HPcImlRc3Q==&ref=11204400"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=aNda8hHN_QFtf0xgbpwLF28BkzwisWL1l8P95S0gldqIWx2nkoERV_00CtZAkN-yidcpedMf09EYmKwcw7ORaPM2n_Rwr8Dunk6KfD-Rxq5DXl7X3nXivZnUBW0e9NchdMJTMlALLGiInRXOpvPBc4-l3aUwqKrXuULl3g==&ref=11254543"
+   },
+   {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ljLbwFxxb8pmBq9cuqiudIbQM0fL69Dm1lBJGRpY_GODbQUQTPNVk9s1c_cMMM9Wcwg4gIznydJWvRzVQzynfe1wqIZx9AfjtIIwk77bOORYLGic-pmdZL5mRtnqSf_D-wSZEZq03lj3nq_p9tkcZQmjo3mB72-uTPFjAg==&ref=11265092"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=k-kwFg1a4y2s_Um8EiU"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=rAGJMVPCgRyKzd3Iz7U"
    }
   ],
   "media": {
@@ -114,29 +147,40 @@
   },
   "chair": "นายพรเพิ่ม ทองศรี",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
-  "headline": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
-  "summary": "การประชุมวันอังคารที่ 17 พฤศจิกายน 2569 เวลา 14.00 น. ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระคือการพิจารณาความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "headline": "ความคืบหน้า: SMR จากญี่ปุ่น อัตรารับซื้อไฟฟ้าจากขยะชุมชน และรายงานการปลูกไผ่เป็นพืชพลังงาน",
+  "summary": "คณะกรรมาธิการรับฟังความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน คณะอนุกรรมาธิการด้านกฎหมายพลังงานทางเลือกแบบใหม่รับฟังข้อมูลจากบริษัทด้านเทคโนโลยีนิวเคลียร์จากประเทศญี่ปุ่น เรื่องเครื่องปฏิกรณ์นิวเคลียร์ขนาดเล็ก (SMR) แบบ BWRX-300 ซึ่งออกแบบโดยเน้นความปลอดภัย ความเรียบง่ายของระบบ ความสะดวกในการก่อสร้าง และความยืดหยุ่นในการเดินเครื่อง โครงการลักษณะนี้คาดว่าใช้เวลาเตรียมการและก่อสร้างประมาณ 10–15 ปี แบ่งเป็น 5 ระยะ ตั้งแต่ก่อนพัฒนาโครงการจนถึงเดินเครื่องเชิงพาณิชย์ คณะอนุกรรมาธิการด้านโครงสร้างราคาและโครงสร้างกิจการไฟฟ้ากำหนดประชุมวันที่ 23 พฤศจิกายน 2569 เพื่อพิจารณารายงานการศึกษา ก่อนเสนอคณะกรรมาธิการ คณะอนุกรรมาธิการด้านโรงไฟฟ้าขยะชุมชนรายงานว่า ได้ปรับปรุงร่างรายงานข้อเสนอนโยบายการกำจัดขยะล้นเมืองด้วยโรงไฟฟ้าขยะชุมชน และพบจากแบบจำลองว่า หากตรึงค่ากำจัดขยะ (Tipping Fee) ไว้ที่ 500 บาทต่อตัน อัตรารับซื้อไฟฟ้าที่เหมาะสมอยู่ที่ประมาณ 4.58 บาทต่อหน่วย และได้รับข้อมูลจากสำนักงานคณะกรรมการกำกับกิจการพลังงาน (สำนักงาน กกพ.) ว่ามีโครงการโรงไฟฟ้าขยะชุมชนที่ได้รับอัตรารับซื้อไฟฟ้าแบบ Feed-in Tariff จำนวน 34 โครงการ รวมไม่เกิน 282.98 เมกะวัตต์ จากเป้าหมาย 400 เมกะวัตต์ โดยมีข้อสังเกตว่า ควรเสนอแนวทางแก้ไขอุปสรรคต่อคณะกรรมการนโยบายพลังงานแห่งชาติ และพิจารณาขยายกรอบเวลาจ่ายไฟฟ้าเข้าระบบให้โครงการที่มีเหตุสุดวิสัย คณะทำงานด้านการปลูกไผ่เป็นพืชพลังงานนำเสนอรายงานการศึกษาที่จัดทำเสร็จแล้ว และที่ประชุมให้ความเห็น เช่น ควรคำนึงถึงความมั่นคงของแหล่งวัตถุดิบ ใช้ไผ่เป็นเชื้อเพลิงเสริมร่วมกับชีวมวลประเภทอื่น เช่น ในจังหวัดสุรินทร์ และนำรูปแบบเกษตรพันธสัญญาแบบอุตสาหกรรมอ้อยและน้ำตาลมาปรับใช้",
   "items": [
    [
-    "ความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
-    "วาระที่ 3",
+    "เทคโนโลยีเครื่องปฏิกรณ์นิวเคลียร์ขนาดเล็ก BWRX-300 (คณะอนุกรรมาธิการด้านกฎหมายพลังงานทางเลือกแบบใหม่)",
+    "รับทราบ",
+    "sub"
+   ],
+   [
+    "กำหนดพิจารณารายงานการศึกษาโครงสร้างราคาและโครงสร้างกิจการไฟฟ้าสำหรับอนาคต",
+    "รับทราบ",
+    "sub"
+   ],
+   [
+    "ร่างรายงานข้อเสนอนโยบายโรงไฟฟ้าขยะชุมชน และข้อมูลโครงการรับซื้อไฟฟ้าจากขยะชุมชน (สำนักงาน กกพ.)",
+    "รับทราบ",
+    "sub"
+   ],
+   [
+    "รายงานการศึกษาแนวทางส่งเสริมการปลูกไผ่เป็นพืชพลังงาน",
+    "ให้ความเห็น",
     "sub"
    ]
   ],
   "tags": [
-   "คณะอนุกรรมาธิการ",
-   "วาระการประชุม"
+   "SMR",
+   "โรงไฟฟ้าขยะ",
+   "ไผ่",
+   "ชีวมวล"
   ],
   "places": [
-   "อาคารรัฐสภา"
-  ],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา"
-  }
+   "ญี่ปุ่น",
+   "สุรินทร์"
+  ]
  },
  {
   "n": 50,

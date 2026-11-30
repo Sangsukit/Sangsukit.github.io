@@ -7,12 +7,12 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=U3j86FBpTwaqD5lMivL7YNUlE7AL-16f19pd50hx3z2RmQtsJFkCJofYnZsB7Q5vD7rqbwfc2KKdFcPAjFRNlKI72Wy55fUPyD_NKeeTJnMkCsHM6ciw5D_F51X7b7pQ8KfaewJ8prbG3VlUzQBT-ku8oQUiPcw0LgCgJA==&ref=11225932",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Zh6_MNQk-kE0Bf1egVpJ1gS0pKOKpp7JBpMmCIklaJr05rkTfpTUfXZN-ct8IR1cgr7txQkxWk96VPu6RXi0fXiUl6x1lgnmDdP7ih75K1d9cvvKAuaRZ4SaJCneWMlOKmKv6-BuZ-APHIbsMEKeWNuMoGFzXTBsHFpsRQ==&ref=11225932",
     "size": 185496
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=TbT1-3nYAMTYwbDa0Q0"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=od8hmKp3Crg2nVa5T0w"
    }
   ],
   "media": {
@@ -64,13 +64,7 @@
    "ร่างกฎหมาย"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 20,
@@ -80,12 +74,12 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_jplV-vPOTHwWDQmhuESu1j1YJWVVrPb1y4PjYEO_90t_nxl-t0Qb-9UNZnS0KTdGG4O0bjWqm8Y5LZaH4rRJJ11cJbqqmiNh5Hare1bXwKOb4NdHwOMGJo9af45IaiUTSsb2_U5xg0zKnTO0-JkvEFw82ks-N_ailn3cQ==&ref=11225919",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ewnAac_6TjutgsKtdiZpql5aLTDj02DbCzeTowqeLWwps_GrIXmEGbiQeWGDTMJBSzhcvaKSzuApP_9nTjEmhUxBR85GA2K0Dl9fch9OsB_WVOeckYOWjPF3PwzsN3imEWArfo8R8GzunalGf9nMumOmtkOd2xNRLuFgrg==&ref=11225919",
     "size": 131374
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=d17VutMtM0T-URbL0h4"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=lReULGQLMtIU1nW2_xk"
    }
   ],
   "media": {
@@ -138,13 +132,7 @@
    "กักขังแทนค่าปรับ"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 327 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 20,
