@@ -7,17 +7,17 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=InFIZl0eTmZsAz3hQ4YoRi3URHTkWxZ37bOU_x4R79ajebW9VUJQO6zpo48FW804a-Bg1U4gRUj4YEh3k_csq2xAmsKC0m1WbHRYQpptiCJsE_fHZQHfTXvkwjzubNVAeI0Kr9ssUibhJL593sZQmaB-lamIjorbWF-KBA==&ref=11236547"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dC-SQYNoqSjPiebJZvx51jR5WMtDYm4gXs8TRCO5cITTOzeTxzuO5tfSeF6hU7Nmi90VptRaFooPzJJn5AGxNhOCeYZwmJjc-ynePYUPI5dX9wWOATsyZeQmTE5Ho6YbdPVvGQktnCPHxT7Oh7fypH3BGhx2htHFccCsZA==&ref=11236547"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=J1ff8_fYuxT3tFlL-HE"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=jaqPyj5BN64LRGycKdo"
    }
   ],
   "chair": "",
   "chair_role": "",
   "headline": "การลักลอบทิ้งกากของเสียอุตสาหกรรม และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย",
-  "summary": "นัดประชุมวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น. ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา และประชุมผ่านสื่ออิเล็กทรอนิกส์ด้วย วาระคือการพิจารณาศึกษาปัญหาและแนวทางการป้องกันและแก้ไขปัญหาการลักลอบทิ้งกากของเสียอุตสาหกรรม ของเสียอันตราย และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "summary": "ประชุมวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น. ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือการพิจารณาศึกษาปัญหาและแนวทางการป้องกันและแก้ไขปัญหาการลักลอบทิ้งกากของเสียอุตสาหกรรม ของเสียอันตราย และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
   "items": [
    [
     "ปัญหาและแนวทางการป้องกันและแก้ไขปัญหาการลักลอบทิ้งกากของเสียอุตสาหกรรม ของเสียอันตราย และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย",
@@ -32,13 +32,7 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 331 ชั้น 3 อาคารรัฐสภา"
-  },
+  "upcoming": false,
   "media": {
    "video": {
     "src": "/video-2/environment/2569/media/sub-water-v5pre.mp4",
@@ -64,7 +58,9 @@
      "size": 4537819
     }
    ]
-  }
+  },
+  "agenda_only": true,
+  "pending": true
  },
  {
   "n": 4,

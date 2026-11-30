@@ -1,5 +1,26 @@
 [
  {
+  "n": 9,
+  "date": "2026-11-25",
+  "time": "",
+  "room": "",
+  "docs": [
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=aVEkMzRFTocboqk7n0A"
+   }
+  ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "การประชุมครั้งที่ 9/2569",
+  "summary": "เว็บไซต์วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ เปิดอ่านหนังสือนัดประชุมและระเบียบวาระได้จากหน้ารายละเอียด",
+  "items": [],
+  "tags": [],
+  "places": [],
+  "pending": true,
+  "upcoming": false
+ },
+ {
   "n": 8,
   "date": "2026-11-16",
   "time": "",
@@ -7,19 +28,19 @@
   "docs": [
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=SB-4Lm4xnbUurMW574I"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=3coPeGVRnRcJUZBtE8o"
    }
   ],
   "media": {},
   "chair": "",
   "chair_role": "",
   "headline": "การประชุมครั้งที่ 8/2569",
-  "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "summary": "เว็บไซต์วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ เปิดอ่านหนังสือนัดประชุมและระเบียบวาระได้จากหน้ารายละเอียด",
   "items": [],
   "tags": [],
   "places": [],
-  "pending": false,
-  "upcoming": true
+  "pending": true,
+  "upcoming": false
  },
  {
   "n": 7,

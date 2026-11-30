@@ -7,11 +7,11 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JcTDvQTUG_wRH4I4Bxeb89idfcwTcHr8HJxOO5CLsfBmjlJ4BCqmnaBBm18XlqzxaKx1SVvFx_QtPx6c1ojbezWDoJ34mi7EarIjLjmUSI9ykj4WFq9bXStbflJmB0t1_DcvFWAXzaf3KfddW1NbLY2iPLyL-QA8K6PBEw==&ref=11216382"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m_mq2D7uvoMU2jjlsflPzE4GKFGrtRFx5fJh5JwxzP07NH71C1xJ_Ri2FairXdAfpTENtZkKOmI4WQFq7Ce5HDkuJP6pTpM5gYaQMyNYps6OBHDNVBsoQDUlRkzUVRJt21SZEEg8a1T0-LjZL8r0Hat4nK3-a2vttrVa0Q==&ref=11216382"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=uQ8T6gsC4cwVuwHI9Jg"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EkTt6I-zVa0aVvmRFhQ"
    }
   ],
   "media": {
@@ -57,13 +57,7 @@
   ],
   "places": [],
   "agenda_only": true,
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 20,
@@ -73,16 +67,16 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=mlhU_BRtlFdaVnalk3Rob-pm1kyJBlHkB49EcVJK8R6OAbtCtmvbPn3P9MVaQTCDL18rVamjFW2145g433phwjxP91LqZa1hUhjhxJPM-yfkdwq9L5nSUYWMIEe-zhk3uHf_RHdSciXzTjANRiS9e9ZL4xlLgCv1zfQyuA==&ref=11165971",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ouOgVUl2FV9wzb2dZZIVKEGiaNlSah0cVlrmMaAgT84lPb6voHXw5uFOk5zWWtYP0dD3u38wxFYl2gr_jbYJMbhySsVmAbKjWoCNkTvcgBNMQxdqr1c_H-Ij_2xNnqlREh0u7Tzwf6ipFTTMoQdiyNgNEzhiORF9KHTZ_w==&ref=11165971",
     "size": 152690
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YA6ZgurQSRLcywFSCf31XJAeZCKI2A0RF44x5-aW0fr4ckZtujk_F3BFs7Ko_vw-LDqXCnIAfDmXDQ2by7R2aVj0Yu_2cV-QERFXs6rezaYPq3cnfBTBWKUKaBq3fVWl9Z1IaZaEcU2VRdlGgf6Ko7Aa6btIHKoQyOfcmg==&ref=11165994"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VehgUl6SQCdNz51sa8X1rDc2R644PQ5cKHPwm24mRmtHIJCF46btXMrddxkDyqPxwCpniN-b5uLBjtj1ByUtalQ5nchozQqPC_grwB-8GOpl621ODYb6ELtWrBI3tStyEXwy5ifdpnGwJEKi72TLiX4KZFLqe9TgKzjm6A==&ref=11165994"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=xOMzJyr6KKvOtsKYH9w"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=CIdaA6JLMkY7g-ie4YU"
    }
   ],
   "media": {
@@ -133,13 +127,7 @@
   ],
   "places": [],
   "agenda_only": true,
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 329 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 19,
