@@ -1,5 +1,27 @@
 [
  {
+  "n": 22,
+  "date": "2026-12-02",
+  "time": "",
+  "room": "",
+  "docs": [
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=mTu-12VxgO4_zHZ3K7s"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "การประชุมครั้งที่ 22/2569",
+  "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [],
+  "tags": [],
+  "places": [],
+  "pending": false,
+  "upcoming": true
+ },
+ {
   "n": 21,
   "date": "2026-11-25",
   "time": "14.00",
@@ -7,11 +29,11 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pFswvjfy-JopEVQg52SjZSU-oi9JK4z282x2xMNx4DxUs4ihGTb_9s6DDvLMYUxP18F5B-iecCoPSiH68aicUdX1vjIwg8Bqp0N0TUe8CQx4GOPKbcvCk444UudYHeaBbgbfC9DVZ5CjqOq1n4Jc7zccnxKw9s9Cu72Scw==&ref=11216523"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=QlOPMT5Pf5aZW4igTdY"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eNQ7I_VPNk5zFmQzWtU"
    }
   ],
   "media": {
@@ -67,13 +89,7 @@
   ],
   "places": [],
   "agenda_only": true,
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 319 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 20,

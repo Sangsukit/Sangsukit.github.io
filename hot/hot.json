@@ -1,100 +1,8 @@
 {
- "updated": "2026-11-24T02:21:43Z",
+ "updated": "2026-11-30T00:28:46Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 3,
-   "count": 6,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
-   },
-   "items": [
-    {
-     "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: สินค้าเกษตรปิดบวกทั้งกระดาน รับดีมานด์กากถั่วเหลือง-หวั่นอุปทานข้าวสาลีสะดุด",
-     "url": "https://www.infoquest.co.th/2026/684303",
-     "lang": "th",
-     "outlet_th": "อินโฟเควสท์",
-     "outlet_en": "InfoQuest",
-     "date": "2026-11-24T01:53:45Z"
-    },
-    {
-     "title": "ทุเรียนไทยส่งออกจีนพุ่ง 30% ทะลุ 4.6 พันล้านดอลลาร์ พิธีสารใหม่ลดเสี่ยงถูกกักด่าน",
-     "url": "https://www.prachachat.net/economic/news-2100838",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-23T08:57:13Z"
-    },
-    {
-     "title": "สอน.เร่งปั้น “แปลงต้นแบบอ้อยสีเขียว” ใช้นวัตกรรมฟื้นดิน ลดต้นทุน เพิ่มกำไรชาวไร่",
-     "url": "https://www.matichon.co.th/economy/news_5986285",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-23T01:46:06Z"
-    }
-   ]
-  },
-  {
-   "id": "labour",
-   "th": "แรงงาน",
-   "en": "Labour",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/labour",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-    "lic": "CC BY 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
-    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
-    "alt_en": "A car assembly line"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 31,
-    "date": "2026-11-19",
-    "url": "labour/2569/#read-31"
-   },
-   "items": [
-    {
-     "title": "ทักษะแรงงานไทย 2027-2030 จะเปลี่ยนทันไหม",
-     "url": "https://www.prachachat.net/columns/opinion-column-11/news-2097703",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-23T12:20:12Z"
-    }
-   ]
-  },
   {
    "id": "border",
    "th": "ชายแดนและความมั่นคง",
@@ -109,8 +17,8 @@
     "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
     "alt_en": "A border checkpoint building"
    },
-   "outlets": 1,
-   "count": 1,
+   "outlets": 2,
+   "count": 3,
    "body": {
     "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
     "en": "Subcommittee on Holistic Security",
@@ -128,31 +36,97 @@
    },
    "items": [
     {
-     "title": "ชื่นมื่น 2 สมาคมไทย-เมียนมา ประชุมส่งเสริมสัมพันธ์และความร่วมมือ",
-     "url": "https://www.prachachat.net/politics/news-2100819",
+     "title": "Myanmar to share river data",
+     "url": "https://www.bangkokpost.com/thailand/general/3363281/myanmar-to-share-river-data",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-11-29T21:24:00Z"
+    },
+    {
+     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
+     "lang": "en",
+     "outlet_th": "ซีเอ็นเอ",
+     "outlet_en": "CNA",
+     "date": "2026-11-28T13:23:00Z"
+    },
+    {
+     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
+     "url": "https://www.matichon.co.th/economy/news_5993004",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-23T08:25:57Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-27T09:43:13Z"
     }
    ]
   },
   {
-   "id": "rice",
-   "th": "ข้าวและชาวนา",
-   "en": "Rice and rice farmers",
-   "icon": "cs-agri",
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
    "photo": {
-    "src": "hot/img/rice",
-    "credit": "Eerin25",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
-    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
-    "alt_en": "Green rice paddies with a bamboo walkway"
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 11,
+    "date": "2026-11-12",
+    "url": "committee-archive-2569/sub-disaster.html#read-11"
+   },
+   "items": [
+    {
+     "title": "ภาคใต้ฝนตกหนัก ฝนสะสมเกิน 150 มม. กรมธรณีเตือนทั้ง 14 จังหวัด ระวังดินถล่ม-น้ำป่า จนถึง 30 พ.ย.",
+     "url": "https://www.matichon.co.th/local/news_5995398",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T13:39:28Z"
+    },
+    {
+     "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
+     "url": "https://www.matichon.co.th/region/news_5995197",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T10:21:01Z"
+    }
+   ]
+  },
+  {
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
+   },
+   "outlets": 1,
+   "count": 2,
    "body": {
     "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
     "en": "Committee on Agriculture and Cooperatives",
@@ -160,18 +134,110 @@
    },
    "parent": null,
    "meeting": {
-    "n": 36,
-    "date": "2026-10-26",
-    "url": "agriculture/2569/#read-36"
+    "n": 40,
+    "date": "2026-11-23",
+    "url": "agriculture/2569/#read-40"
    },
    "items": [
     {
-     "title": "ลั่นดีลภาษีสหรัฐฯ ไม่ยอมเสียท่าใคร อนุทินชี้เก็บประโยชน์ทุกเม็ด ‘ชาวนา’โอดข้าวถูก-จี้รัฐพยุง",
-     "url": "https://www.matichon.co.th/economy/news_5984941",
+     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
+     "url": "https://www.matichon.co.th/politics/news_5994556",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-21T23:30:48Z"
+     "date": "2026-11-29T02:20:14Z"
+    },
+    {
+     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
+     "url": "https://www.matichon.co.th/economy/news_5993050",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-27T10:10:25Z"
+    }
+   ]
+  },
+  {
+   "id": "wage",
+   "th": "ค่าแรงและการคุ้มครองแรงงาน",
+   "en": "Wages and worker protection",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/wage",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "lic": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice,_Poland.jpg",
+    "alt_th": "สายการผลิตในโรงงาน",
+    "alt_en": "A factory production line"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านการสวัสดิการและคุ้มครองแรงงาน",
+    "en": "Subcommittee on Labour Welfare and Protection",
+    "url": "labour/2569/sub-welfare.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "meeting": {
+    "n": 25,
+    "date": "2026-11-18",
+    "url": "labour/2569/sub-welfare.html#read-25"
+   },
+   "items": [
+    {
+     "title": "สอน.หนุนฟิล์มคลุมดินชีวภาพ ลดใช้สารเคมี-ประหยัดค่าแรง ชูผลผลิตเพิ่ม 30–50% รับฤดูเปิดหีบอ้อยปี 69/70",
+     "url": "https://www.matichon.co.th/economy/news_5995458",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T23:19:34Z"
+    }
+   ]
+  },
+  {
+   "id": "drought",
+   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
+   "en": "Drought and water for farms",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/drought",
+    "credit": "NASA image created by Jesse Allen",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
+    "alt_en": "Satellite image of drought in Southeast Asia"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
+    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
+    "url": "agriculture/2569/sub-water.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 19,
+    "date": "2026-11-11",
+    "url": "agriculture/2569/sub-water.html#read-19"
+   },
+   "items": [
+    {
+     "title": "ทส.เร่งของบเพิ่ม เจาะบ่อบาดาลอีก 13 บ่อ ดูแลคนแม่สาย หารือเมียนมาพรุ่งนี้ แก้มลพิษข้ามแดน",
+     "url": "https://www.matichon.co.th/local/news_5995380",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-11-29T13:18:40Z"
     }
    ]
   }
