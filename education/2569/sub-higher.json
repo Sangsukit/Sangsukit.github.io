@@ -1,5 +1,26 @@
 [
  {
+  "n": 42,
+  "date": "2026-11-30",
+  "time": "",
+  "room": "",
+  "docs": [
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=rygsij39w9jQrV3AJZw"
+   }
+  ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "การประชุมครั้งที่ 42/2569",
+  "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [],
+  "tags": [],
+  "places": [],
+  "pending": false,
+  "upcoming": true
+ },
+ {
   "n": 41,
   "date": "2026-11-23",
   "time": "10.30",
@@ -7,23 +28,23 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xrdgO4JxaJl8jLhtKFgofg4hBOsWti-er7_crUXndlO5vMxBu-spO8EF_nvfGJUMGF_x9TretQxXj-k38f8qXoS3J5ViS4L1tFFtkKbq-6IiOTR7Z9J6qzE6FzyY4oeK1FPBi-KwZUmPIXyIUiMhWlLsJ3AFn239F-FxsA==&ref=11205183",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_ch3yllWNpsjAqVBogaaMCv-j383dB6mEEd_iySaOipzlqoWSUxq5sZx9AGGJruIBofnYeEqLCbkQCKxEz69Aj0_qkb6c00VIyyiCZKJ3eHJBolhJdH-YYokJbe8RDDdBGtiF5Yr0oqjhpo5RNshDXRbx_l4BEXQg-EgoA==&ref=11205183",
     "size": 79298
    },
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=aeUB4D0EDvxVVOfeLQpWiYLl1WtxZ6oOQQutHTv9WhQNdYQGst-5h2ePchq5xHods3nblLxKMWFKLUCWoOQkS9br3A0ooPAojptDFYw_s7vRd8N39EJMUrUp7QL2tkdPblCMWIThDqennS43RtBDPylfCUTePwdmw68EBg==&ref=11216527",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SP5Nhj7vikGw5h-eTUTW9BtfqaH74VrY8ePe6RJP-WIr-IMQmHFUwWl0-Zf4opsd-rwkg_TtQCLuaIqcLHj9Os8IMV_XYFfxRMZjb9101DKdwrZOq5yw9-ndCs7QXDbS_5IJDyTYmlhjFeORIkJ3XGgvcx4EEMQGgVm3Sg==&ref=11216527",
     "size": 79301
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=-N80LEDSM85OXDgStdE"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=X2K0Ynl-_iwqzVqqsak"
    }
   ],
   "chair": "",
   "chair_role": "",
   "headline": "ผลกระทบของปัญญาประดิษฐ์ (AI) ต่อการอุดมศึกษา",
-  "summary": "นัดประชุมวันจันทร์ที่ 23 พฤศจิกายน 2569 เวลา 10.30 น. ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือการพิจารณาศึกษาเรื่อง “ผลกระทบของปัญญาประดิษฐ์ (AI) ต่อการอุดมศึกษา” โดยเชิญผู้แทนสำนักงานปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (สป.อว.) สำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ (สวทช.) และสถาบันอุดมศึกษาเข้าร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "summary": "ประชุมวันจันทร์ที่ 23 พฤศจิกายน 2569 เวลา 10.30 น. ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือการพิจารณาศึกษาเรื่อง “ผลกระทบของปัญญาประดิษฐ์ (AI) ต่อการอุดมศึกษา” โดยเชิญผู้แทนสำนักงานปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (สป.อว.) สำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ (สวทช.) และสถาบันอุดมศึกษาเข้าร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
   "items": [
    [
     "พิจารณาศึกษาเรื่อง ผลกระทบของปัญญาประดิษฐ์ (AI) ต่อการอุดมศึกษา (สป.อว. สวทช. และสถาบันอุดมศึกษา)",
@@ -37,13 +58,7 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา"
-  },
+  "upcoming": false,
   "media": {
    "video": {
     "src": "/video-2/education/2569/media/sub-higher-v41pre.mp4",
@@ -69,7 +84,9 @@
      "size": 6015619
     }
    ]
-  }
+  },
+  "agenda_only": true,
+  "pending": true
  },
  {
   "n": 40,
