@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "s424-hospfin-2569-12-video_pre",
-   "topic": "s424-hospfin",
-   "kind": "video_pre",
-   "n": 12,
-   "year": 2569,
-   "date_th": "อังคารที่ 8 ธันวาคม 2569 เวลา 13.00 น.",
-   "title": "พิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
-   "page": "https://parliamentx.com/health/2569/s/v-hospfin-12-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xu9-wMHYN9y3mi9v8x1pKQh4Aw5RUlhR-dShM2SNbNXFGBH42-zEAV9xc9BAksNKZyye8J0ncRiJ2N8FjzFE7fBrI5Zpjqo5RC42LEmTrPBL6yXCeeV2fv54XAO9LgKyBkDDwin1sJkb8tBX80hDlFdB74ze_LiLnVW5mQ==&ref=11283810",
-   "published": "2026-11-30T09:04:30Z"
-  },
-  {
    "id": "s424-hospfin-2569-12-pre",
    "topic": "s424-hospfin",
    "kind": "pre",
