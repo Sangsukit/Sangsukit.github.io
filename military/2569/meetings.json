@@ -95,16 +95,21 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
     "size": 179531
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=y2pbT80OYmZyWQqsPWKEthAfWGHH9b0qbPaQpRTDTTS8VP02gWzgIggXriZRg1zmx7CrC8AwTnxbpwfuZquzy2STfpNZgOOfTHfq2MZ-FO71ABPVqqPCSkj3mFlibbkp8l-M-beDSnx67VrUxd411wzkicLpETWX5jShcg==&ref=11236468"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=M7X5MOLoF8wv0ce5_Mf2H2R_4PUGwgRfvRDlmr7get6LWLaVF2Q__emtDI5SFjQcffXE_T9QKMSP6YkkdmwnfCXpS0yyQz5vSIbgXmWu6nZLtQP709tH0D8Qxw5v2TkejpHr_Pr8gPyV_IS0nEoWb0pA--1oqOYtiGL9nQ==&ref=11236468"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4FDvIHkkTHng3RUN0XKnOb8HD8W3c_NCTYiwq0v6xnUGr0UToTRy2ZJgnTEgEBh53MCMWkToHLFqIldaBu1LU_saL8rbyEHMh-AkvFz7SKWnDPJzzpidEASVgHzmE2lKza8_LiGp29tlcg0CGw8ghN-rNS8bkbfOAVLP9g==&ref=11295422",
+    "size": 1674011
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ECVaCSxkx4a5IWY7VpA"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=OB50eVdqPXx-IlXmQfk"
    }
   ],
   "media": {
@@ -135,43 +140,82 @@
   },
   "chair": "นายสมบูรณ์ หนูนวล",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
-  "headline": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
-  "summary": "การประชุม (นัดเป็นเรื่องด่วน) วันอังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น. ห้องประชุม 301 ชั้น 3 (ฝั่งวุฒิสภา) อาคารรัฐสภา ตามหนังสือนัดประชุม วาระสำคัญคือกรอบแนวทางการพิจารณาศึกษาการแก้ไขปัญหาความไม่สงบในพื้นที่จังหวัดชายแดนภาคใต้ เพื่อยกระดับการพัฒนาคุณภาพในทุกมิติแบบองค์รวม นอกจากนี้มีการติดตามงานของคณะอนุกรรมาธิการ รายงานผลการศึกษาดูงานจังหวัดสงขลาและจังหวัดปัตตานี (30–31 ต.ค. 2569) ร่างรายงานสรุปผลการดำเนินงานประจำปีงบประมาณ 2569 และการแต่งตั้งที่ปรึกษากิตติมศักดิ์ ประจำปีงบประมาณ 2570 (เพิ่มเติม)",
+  "headline": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
+  "summary": "ที่ประชุมพิจารณากรอบการศึกษาการแก้ไขปัญหาความไม่สงบในจังหวัดชายแดนภาคใต้แบบองค์รวม โดยรับทราบผลการศึกษาเบื้องต้นของคณะอนุกรรมาธิการด้านกิจการทหาร และเห็นชอบส่งข้อเสนอแนวทางฟื้นฟู เยียวยา และสร้างสันติสุขแก่ผู้ได้รับผลกระทบ ให้ผู้อำนวยการรักษาความมั่นคงภายในราชอาณาจักร (ผอ.รมน.) พิจารณา รับทราบผลและยุติเรื่องข้อเสนอการสร้างรั้วชายแดนไทย–มาเลเซีย โดยมีข้อเสนอให้รัฐบาลเร่งก่อสร้างรั้วชายแดนถาวรตลอดแนวแม่น้ำโก-ลก รับทราบข้อเสนอแนะเรื่องกฎหมายด้านความมั่นคงในพื้นที่และเห็นควรยุติเรื่อง และมอบคณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวมรวบรวมข้อมูลให้ครบถ้วนเพื่อเสนอที่ประชุมต่อไป เช่น การเสนอญัตติหรือการจัดทำรายงาน นอกจากนี้ ที่ประชุมเห็นชอบในหลักการให้เชิญผู้บัญชาการทหารเรือมาร่วมประชุมเรื่องการจัดหาเรือฟริเกตของกองทัพเรือในเดือนธันวาคม 2569 รับทราบว่ารายงานเรื่องระบบบริหารจัดการด้านการรักษาความมั่นคงภายในของประเทศคาดว่าจะเข้าวาระการประชุมวุฒิสภาวันอังคารที่ 1 ธันวาคม 2569 รับทราบรายงานการศึกษาดูงานที่จังหวัดสงขลาและปัตตานี และที่กองบัญชาการกองทัพไทย เห็นชอบร่างรายงานสรุปผลการดำเนินงานประจำปีงบประมาณ 2569 เพื่อเสนอที่ประชุมวุฒิสภาทราบ และแต่งตั้งที่ปรึกษากิตติมศักดิ์เพิ่มเติม 3 คน",
   "items": [
    [
     "กรอบแนวทางการพิจารณาศึกษาการแก้ไขปัญหาความไม่สงบในจังหวัดชายแดนภาคใต้ เพื่อยกระดับการพัฒนาคุณภาพในทุกมิติแบบองค์รวม",
-    "วาระที่ 3.1",
+    "มอบคณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวมรวบรวมข้อมูลให้ครบถ้วน แล้วเสนอที่ประชุมพิจารณา เช่น เสนอญัตติหรือจัดทำรายงาน",
     "other"
    ],
    [
-    "ติดตามงาน รายงานผล และขออนุมัติการดำเนินงานของคณะอนุกรรมาธิการทั้ง 3 คณะ",
-    "วาระที่ 3.2",
+    "ข้อเสนอแนวทางฟื้นฟู เยียวยา และสร้างสันติสุขอย่างยั่งยืนแก่ผู้ได้รับผลกระทบจากสถานการณ์ในจังหวัดชายแดนภาคใต้ (คณะอนุกรรมาธิการด้านกิจการทหารศึกษาเบื้องต้น)",
+    "รับทราบ เห็นชอบส่งเรื่องให้ ผอ.รมน. พิจารณา",
+    "complaint"
+   ],
+   [
+    "ข้อเสนอการสร้างรั้วชายแดนไทย–มาเลเซีย",
+    "รับทราบผลและยุติเรื่อง โดยมีข้อเสนอให้รัฐบาลเร่งก่อสร้างรั้วชายแดนถาวรตลอดแนวแม่น้ำโก-ลก",
+    "complaint"
+   ],
+   [
+    "ข้อเสนอแนะเรื่องการแก้ไขกฎหมายด้านความมั่นคงในจังหวัดชายแดนภาคใต้ จากโครงการสมาชิกวุฒิสภาพบประชาชน กลุ่มภาคใต้ (ตอนล่าง)",
+    "รับทราบ เห็นควรยุติเรื่อง",
+    "complaint"
+   ],
+   [
+    "คณะอนุกรรมาธิการ: ดูงานจังหวัดลพบุรีและสระบุรี (25–26 พ.ย. 2569) เชิญกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราดมาให้ข้อมูลเรื่องความมั่นคงชายแดน (25 พ.ย. 2569) และเชิญหน่วยงานด้านความมั่นคงและพลังงานเรื่องการเตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก (2–3 ธ.ค. 2569)",
+    "รับทราบ",
     "sub"
    ],
    [
-    "รายงานผลการศึกษาดูงานเรื่องการฟื้นฟูเยียวยาในจังหวัดชายแดนภาคใต้ (สงขลา ปัตตานี 30–31 ต.ค. 2569)",
-    "วาระที่ 3.3",
+    "เชิญผู้บัญชาการทหารเรือมาร่วมประชุมเรื่องการจัดหาเรือฟริเกตของกองทัพเรือและระบบอาวุธประจำเรือ (ธ.ค. 2569)",
+    "เห็นชอบในหลักการ",
+    "sub"
+   ],
+   [
+    "คณะทำงานศึกษาการรักษาผลประโยชน์ของชาติทางอากาศและอวกาศ: เชิญผู้แทนกระทรวงกลาโหมและสำนักงานสภาความมั่นคงแห่งชาติ",
+    "เห็นควรเชิญมาประชุมในคณะอนุกรรมาธิการ",
+    "sub"
+   ],
+   [
+    "รายงานการศึกษายุทธศาสตร์การพัฒนาระบบบริหารจัดการด้านการรักษาความมั่นคงภายในของประเทศ (คาดว่าเข้าวาระการประชุมวุฒิสภา อังคารที่ 1 ธ.ค. 2569)",
+    "รับทราบ ขอให้กรรมาธิการร่วมเสนอรายงาน",
+    "sub"
+   ],
+   [
+    "รายงานผลการศึกษาดูงานเรื่องการฟื้นฟู เยียวยา และบรรเทาผลกระทบในจังหวัดชายแดนภาคใต้ (สงขลา ปัตตานี 30–31 ต.ค. 2569)",
+    "รับทราบและเห็นชอบ",
     "visit"
    ],
    [
-    "ร่างรายงานสรุปผลการดำเนินงานของคณะกรรมาธิการ ปีงบประมาณ 2569",
-    "วาระที่ 3.4",
+    "รายงานผลการศึกษาดูงานและหารือข้อราชการเรื่องการขับเคลื่อนนโยบายและแนวทางการปฏิบัติงานของกองทัพไทย ณ กองบัญชาการกองทัพไทย (18 พ.ย. 2569)",
+    "รับทราบ ให้กรรมาธิการเสนอความเห็นเพิ่มเติมในการประชุมครั้งถัดไป",
+    "visit"
+   ],
+   [
+    "ร่างรายงานสรุปผลการดำเนินงานของคณะกรรมาธิการ ปีงบประมาณ 2569 (ต.ค. 2568–ก.ย. 2569)",
+    "เห็นชอบ เสนอที่ประชุมวุฒิสภาเพื่อทราบ",
     "other"
    ],
    [
-    "แต่งตั้งที่ปรึกษากิตติมศักดิ์คณะกรรมาธิการ ปีงบประมาณ 2570 (เพิ่มเติม)",
-    "วาระที่ 3.5",
+    "แต่งตั้งที่ปรึกษากิตติมศักดิ์คณะกรรมาธิการ ปีงบประมาณ 2570 (เพิ่มเติม) 3 คน",
+    "เห็นชอบ",
     "appoint"
    ]
   ],
   "tags": [
    "ชายแดนใต้",
-   "ความมั่นคงแบบองค์รวม",
-   "รายงานประจำปี",
-   "วาระการประชุม"
+   "รั้วชายแดน",
+   "เรือฟริเกต",
+   "รายงานประจำปี"
   ],
-  "places": []
+  "places": [
+   "สงขลา",
+   "ปัตตานี",
+   "ลพบุรี",
+   "สระบุรี"
+  ]
  },
  {
   "n": 31,
@@ -295,21 +339,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
     "size": 130675
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GgvNe65rz4sw8mToL_v7YJ8ClA-vUAK4-B1hgBV9mkXKKYhWbF0sKaK8v-cph_Jh4x6RFpZ4n8-A48WfgQ4n8s42oEjiyPrwI9DoKBHEVVvsyJSHk7kqngS65hCUB-ZnvCDbHkQmDvAuk75BrXDesqgJsjgyGmtc0fJtZg==&ref=11156088"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=3Mgy1P2_wtYI4O1ZH8LfZ8PmzWFxc1kRc5vyeCWEhbw48Q03zKVBrVpXjnTv7cSDdPH8O9gQuukd7cnkjXNQN6U-2NxjLVKVj8x2NKgeTBXSyU8Sn3JMGIyXkFfdo-BBZy2Zd_I_Yf7DlJEitVfRY8ej_LzhTaa9af9hJA==&ref=11156088"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
     "size": 1205235
    },
    {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=G0DsSX9c6GKANN2Lu0JpVHuzKZljJ8vBFtoPDhG3u4j-kLEmEBk_1ljKNPhhknUMKYMF30iqGuIU4lwEngnWFXUZtUthyUHLEcdj28DMNF0YRXsANNfEWKbwmD0nRBVtIgBdqlQIUOOm6JjAYohV-ydrpnhDzG8tQDgQMw==&ref=11295402"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=kLKnuIxCl1Y3P96PCC8"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=UaQLnD-kMtaT1cJa4UU"
    }
   ],
   "media": {
