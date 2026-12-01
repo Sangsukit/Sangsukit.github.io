@@ -26,7 +26,7 @@
   ],
   "media": {
    "video": {
-    "src": "media/v35.mp4",
+    "src": "/video-2/commerce/2569/media/v35.mp4",
     "poster": "img/poster35.jpg",
     "vtt": "media/v35.th.vtt",
     "kind": "post",
@@ -38,7 +38,7 @@
    },
    "videos": [
     {
-     "src": "media/v35.mp4",
+     "src": "/video-2/commerce/2569/media/v35.mp4",
      "poster": "img/poster35.jpg",
      "vtt": "media/v35.th.vtt",
      "kind": "post",
