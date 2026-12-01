@@ -15,7 +15,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=Ph-lDtRNd_Ai0l7INd8"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "media/v36pre.mp4",
+    "poster": "img/poster36pre.jpg",
+    "vtt": "media/v36pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:37",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "36p",
+    "size": 6230130
+   },
+   "videos": [
+    {
+     "src": "media/v36pre.mp4",
+     "poster": "img/poster36pre.jpg",
+     "vtt": "media/v36pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:37",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "36p",
+     "size": 6230130
+    }
+   ]
+  },
   "chair": "นายวิวรรธน์ ไกรพิสิทธิ์กุล",
   "chair_role": "ประธานคณะกรรมาธิการ",
   "upcoming": true,
