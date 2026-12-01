@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=2kx4NDu4ePolCl99Owg"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/transport/2569/media/sub-ridehail-v5pre.mp4",
+    "poster": "img/poster-sub-ridehail-5pre.jpg",
+    "vtt": "media/sub-ridehail-v5pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:59",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "ridehail-5p",
+    "size": 4742782
+   },
+   "videos": [
+    {
+     "src": "/video-2/transport/2569/media/sub-ridehail-v5pre.mp4",
+     "poster": "img/poster-sub-ridehail-5pre.jpg",
+     "vtt": "media/sub-ridehail-v5pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:59",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "ridehail-5p",
+     "size": 4742782
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "แผนงานพัฒนา ควบคุม และติดตามบริการรถรับจ้างผ่านแอปพลิเคชัน",

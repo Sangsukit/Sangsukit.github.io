@@ -25,10 +25,10 @@
     "vtt": "media/sub-andamanport-v7pre.th.vtt",
     "kind": "pre",
     "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:29",
+    "dur": "2:45",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
     "ck": "andamanport-7p",
-    "size": 5904422
+    "size": 6527200
    },
    "videos": [
     {
@@ -37,10 +37,10 @@
      "vtt": "media/sub-andamanport-v7pre.th.vtt",
      "kind": "pre",
      "label": "วิดีโอก่อนการประชุม",
-     "dur": "2:29",
+     "dur": "2:45",
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-7p",
-     "size": 5904422
+     "size": 6527200
     }
    ]
   },
