@@ -18,7 +18,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4mGryRJG5uujFODRr_o"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-network-v12.mp4",
+    "poster": "img/poster-sub-network-12.jpg",
+    "vtt": "media/sub-network-v12.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:46",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "network-12",
+    "size": 6740918
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-network-v12.mp4",
+     "poster": "img/poster-sub-network-12.jpg",
+     "vtt": "media/sub-network-v12.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:46",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "network-12",
+     "size": 6740918
+    }
+   ]
+  },
   "chair": "นายชูชีพ เอื้อการณ์",
   "chair_role": "ประธานคณะอนุกรรมาธิการ",
   "headline": "ปรับร่างรายงานการศึกษา: ความมั่นคงด้านอาหาร กลไก EEC และ BOI และข้อเสนอแนะเชิงนโยบาย 4 ด้าน",
@@ -72,7 +97,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb1sUbpsR4GS4CfP0dc"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-network-v11.mp4",
+    "poster": "img/poster-sub-network-11.jpg",
+    "vtt": "media/sub-network-v11.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:36",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "network-11",
+    "size": 6319560
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-network-v11.mp4",
+     "poster": "img/poster-sub-network-11.jpg",
+     "vtt": "media/sub-network-v11.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:36",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "network-11",
+     "size": 6319560
+    }
+   ]
+  },
   "chair": "นายชูชีพ เอื้อการณ์",
   "chair_role": "ประธานคณะอนุกรรมาธิการ",
   "headline": "ร่างรายงานการศึกษา: เสนอกฎหมายเฉพาะสำหรับเขตอุตสาหกรรมการเกษตร และเพิ่มเรื่องฮาลาลกับคาร์บอนเครดิต",
