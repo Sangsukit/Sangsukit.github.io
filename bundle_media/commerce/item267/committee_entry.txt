@@ -1,0 +1,5 @@
+# Bundle item 267: Commerce main 36 PRE video (meeting Tue 8 Dec 2569, 10.00, CA 330), 2:37
+# Source: notice ที่ สว (กมธ ๑) ๐๐๐๙/ว๑๐๗๘ ลว. 30 พ.ย. 2569 (ref 11293497, Rpublic=1) + summary 35/2569 for the review scene. Legal check: STOP 0, WARN 0.
+# Copy: v36pre.mp4 + v36pre.th.vtt -> committees/commerce/media/ ; poster36pre.jpg -> committees/commerce/img/
+# Add to committee.py VIDEOS:
+    36: dict(src="media/v36pre.mp4", poster="img/poster36pre.jpg", vtt="media/v36pre.th.vtt", kind="pre", label="วิดีโอก่อนการประชุม", dur="2:37", cc=_CC),   # 8 ธ.ค. 2569 (หนังสือนัด ว๑๐๗๘, 11293497)
