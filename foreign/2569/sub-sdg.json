@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=xoOpsRmBSdoDC5PpsdI"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/foreign/2569/media/sub-sdg-v32pre.mp4",
+    "poster": "img/poster-sub-sdg-32pre.jpg",
+    "vtt": "media/sub-sdg-v32pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:37",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "sdg-32p",
+    "size": 6055965
+   },
+   "videos": [
+    {
+     "src": "/video-2/foreign/2569/media/sub-sdg-v32pre.mp4",
+     "poster": "img/poster-sub-sdg-32pre.jpg",
+     "vtt": "media/sub-sdg-v32pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:37",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "sdg-32p",
+     "size": 6055965
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
