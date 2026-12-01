@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=tbysz4ZOPDPk2_ph9Eo"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/transport/2569/media/sub-andamanport-v7pre.mp4",
+    "poster": "img/poster-sub-andamanport-7pre.jpg",
+    "vtt": "media/sub-andamanport-v7pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:29",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "andamanport-7p",
+    "size": 5904422
+   },
+   "videos": [
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v7pre.mp4",
+     "poster": "img/poster-sub-andamanport-7pre.jpg",
+     "vtt": "media/sub-andamanport-v7pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:29",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-7p",
+     "size": 5904422
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
