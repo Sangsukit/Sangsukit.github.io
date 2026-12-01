@@ -73,6 +73,30 @@
    "published": "2026-11-30T09:04:30Z"
   },
   {
+   "id": "s421-ridehail-2569-5-video_pre",
+   "topic": "s421-ridehail",
+   "kind": "video_pre",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "แผนงานพัฒนา ควบคุม และติดตามบริการรถรับจ้างผ่านแอปพลิเคชัน",
+   "page": "https://parliamentx.com/transport/2569/s/v-ridehail-5-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jowQfRFD43eMs5PZA3HcTPJb10fxUW305hwyhEHC0oiV168SNLczOqH2J2a_hqi68DF5y8utx-IISY-ow3AqqCcO6WdhHu3rPeVWAnw547cUSHh_fkgvbLjFXo3bo07h1QNoXatB4D3aAaI06BmEy3jx1jFFyJppq9-uWw==&ref=11295671",
+   "published": "2026-12-01T12:34:15Z"
+  },
+  {
+   "id": "s421-ridehail-2569-5-pre",
+   "topic": "s421-ridehail",
+   "kind": "pre",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "แผนงานพัฒนา ควบคุม และติดตามบริการรถรับจ้างผ่านแอปพลิเคชัน",
+   "page": "https://parliamentx.com/transport/2569/s/ridehail-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jowQfRFD43eMs5PZA3HcTPJb10fxUW305hwyhEHC0oiV168SNLczOqH2J2a_hqi68DF5y8utx-IISY-ow3AqqCcO6WdhHu3rPeVWAnw547cUSHh_fkgvbLjFXo3bo07h1QNoXatB4D3aAaI06BmEy3jx1jFFyJppq9-uWw==&ref=11295671",
+   "published": "2026-12-01T12:34:15Z"
+  },
+  {
    "id": "s421-isantransit-2569-5-video_pre",
    "topic": "s421-isantransit",
    "kind": "video_pre",
@@ -105,7 +129,7 @@
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
    "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-7-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ALbW7Kn08lb53sjZ8TC_signVvtK-_abUzciuEutFkEK1DjzGJIMLwfTFWsiO48FDuQVhI1IecykyG7CDUbfTqsyu1OWFsUj-Vg1iTg1NWeMcfmyKZsGcb3cl1DMa1FSnFA-jsi16NEtI8CMkGivy8yl3IyDShZ52n9cQw==&ref=11284271",
    "published": "2026-12-01T00:12:32Z"
   },
   {
@@ -117,7 +141,7 @@
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
    "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-7.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ALbW7Kn08lb53sjZ8TC_signVvtK-_abUzciuEutFkEK1DjzGJIMLwfTFWsiO48FDuQVhI1IecykyG7CDUbfTqsyu1OWFsUj-Vg1iTg1NWeMcfmyKZsGcb3cl1DMa1FSnFA-jsi16NEtI8CMkGivy8yl3IyDShZ52n9cQw==&ref=11284271",
    "published": "2026-11-30T12:17:13Z"
   },
   {
@@ -511,10 +535,22 @@
    "n": 6,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-6-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fBHZnvBEbovcLEO3lF7IjyPJwzyJ8ZjElzbX7bkPCF9AVEFTkJEUL0x_XIk7BUAWONGEXkUav8PPs4NGYEVsQZ_JzRVWjvkpBDTXDsLcZkok_do-i7c2wzqaXPIK8L-NFJbZ6bOyHLBC3BWJHQEiMLBbFc17yeWBnTDIVg==&ref=11225635",
    "published": "2026-11-22T23:36:23Z"
+  },
+  {
+   "id": "s421-andamanport-2569-6-video_post",
+   "topic": "s421-andamanport",
+   "kind": "video_post",
+   "n": 6,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
+   "page": "https://parliamentx.com/transport/2569/s/v-andamanport-6.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XeydfqmxpSHGDrENKJB5XSGqlOoTEkFAIzdfJr9lWI2SbhfFSJjfFa5r94poc3Th7Z4hIX3yCJeh7_KBATldIYKf-ZRxcMaN5lwjZrQjQVwphcAzjTnaKW4pP4vTMjXEmKXM2cjk542wuUODDZy3KUc02pUOKH-6W2RCEQ==&ref=11299825",
+   "published": "2026-12-01T12:34:15Z"
   },
   {
    "id": "s421-andamanport-2569-6-pre",
@@ -523,10 +559,22 @@
    "n": 6,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-6.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fBHZnvBEbovcLEO3lF7IjyPJwzyJ8ZjElzbX7bkPCF9AVEFTkJEUL0x_XIk7BUAWONGEXkUav8PPs4NGYEVsQZ_JzRVWjvkpBDTXDsLcZkok_do-i7c2wzqaXPIK8L-NFJbZ6bOyHLBC3BWJHQEiMLBbFc17yeWBnTDIVg==&ref=11225635",
    "published": "2026-11-22T20:46:32Z"
+  },
+  {
+   "id": "s421-andamanport-2569-6-post",
+   "topic": "s421-andamanport",
+   "kind": "post",
+   "n": 6,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-6.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XeydfqmxpSHGDrENKJB5XSGqlOoTEkFAIzdfJr9lWI2SbhfFSJjfFa5r94poc3Th7Z4hIX3yCJeh7_KBATldIYKf-ZRxcMaN5lwjZrQjQVwphcAzjTnaKW4pP4vTMjXEmKXM2cjk542wuUODDZy3KUc02pUOKH-6W2RCEQ==&ref=11299825",
+   "published": "2026-12-01T12:34:15Z"
   },
   {
    "id": "s417-water-2569-5-video_pre",
@@ -1231,9 +1279,9 @@
    "n": 52,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
-   "title": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
    "page": "https://parliamentx.com/energy/2569/s/v-52-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ClKRXZbTZ0C3-jz1gF2KyGOJXNJCKew36ExNdFeS_cM9MCIvOzycnnllRHchuQ0g08Ps88fozMRd9MpjV_flm8ovSDDTmg2ABL3CzSMbtIpShoxLSsNpPMyDJOW5-NfK2d0fMMfvGyKRlsXr8oK8WytPQ0U7MfA3CVk6DA==&ref=11236375",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1243,9 +1291,9 @@
    "n": 52,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
-   "title": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
    "page": "https://parliamentx.com/energy/2569/s/52.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ClKRXZbTZ0C3-jz1gF2KyGOJXNJCKew36ExNdFeS_cM9MCIvOzycnnllRHchuQ0g08Ps88fozMRd9MpjV_flm8ovSDDTmg2ABL3CzSMbtIpShoxLSsNpPMyDJOW5-NfK2d0fMMfvGyKRlsXr8oK8WytPQ0U7MfA3CVk6DA==&ref=11236375",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1519,10 +1567,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "โครงข่ายขนส่งและโลจิสติกส์เชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-5-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1-9C0dNRoW3rdIdC7FXTt7eTs6j43VUh62FMoSTiIkJp05dKGKzTv00wAcmNTazKFi2Q1dYj9JpNDA8pfM8yBYHz3LFnaUejiNR98j8gEI8k-IOjOFxYzwTU_DKrQls_Js03RtsKhYe3yACfqdYOA5rYqhqqOEkjBkVkZw==&ref=11175784",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q-o08OSQmj-tGxsX5joZkZYTxN9UhD4E98oMDONGKnK-bRWxjhEEREAa4343TEa2phJo6U8skSig6u_d93JFB_qzk9SZKnHnwfdJYD-QQjP8IBX2l7tmc0jnYQoqKBVsKKQxlH_2dqyEXGQkOA6hPHnt4rIxeIF__fPE8w==&ref=11175784",
    "published": "2026-11-15T20:08:27Z"
+  },
+  {
+   "id": "s421-andamanport-2569-5-video_post",
+   "topic": "s421-andamanport",
+   "kind": "video_post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "page": "https://parliamentx.com/transport/2569/s/v-andamanport-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=d5dAG2jEbSuWAkUyNJxMCDk8JyBWwcTgS4b15XU9L-Bm01e3r4XWFenEuBuM8QPGD431cXkYQ8yR4uDjoOScLbaEbRBsmy3a2NoqJLD_CVu-vBRaYYxQxg9Mg1mlpsPA31gO42BWW7uv0u_MtJQXKcU138rmtE7iAfECQA==&ref=11299805",
+   "published": "2026-12-01T12:34:15Z"
   },
   {
    "id": "s421-andamanport-2569-5-pre",
@@ -1531,10 +1591,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "โครงข่ายขนส่งและโลจิสติกส์เชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-5.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1-9C0dNRoW3rdIdC7FXTt7eTs6j43VUh62FMoSTiIkJp05dKGKzTv00wAcmNTazKFi2Q1dYj9JpNDA8pfM8yBYHz3LFnaUejiNR98j8gEI8k-IOjOFxYzwTU_DKrQls_Js03RtsKhYe3yACfqdYOA5rYqhqqOEkjBkVkZw==&ref=11175784",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q-o08OSQmj-tGxsX5joZkZYTxN9UhD4E98oMDONGKnK-bRWxjhEEREAa4343TEa2phJo6U8skSig6u_d93JFB_qzk9SZKnHnwfdJYD-QQjP8IBX2l7tmc0jnYQoqKBVsKKQxlH_2dqyEXGQkOA6hPHnt4rIxeIF__fPE8w==&ref=11175784",
    "published": "2026-11-15T20:08:27Z"
+  },
+  {
+   "id": "s421-andamanport-2569-5-post",
+   "topic": "s421-andamanport",
+   "kind": "post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=d5dAG2jEbSuWAkUyNJxMCDk8JyBWwcTgS4b15XU9L-Bm01e3r4XWFenEuBuM8QPGD431cXkYQ8yR4uDjoOScLbaEbRBsmy3a2NoqJLD_CVu-vBRaYYxQxg9Mg1mlpsPA31gO42BWW7uv0u_MtJQXKcU138rmtE7iAfECQA==&ref=11299805",
+   "published": "2026-12-01T12:34:15Z"
   },
   {
    "id": "s417-climate-2569-4-video_pre",
