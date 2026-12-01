@@ -877,6 +877,18 @@
    "published": "2026-11-22T23:36:23Z"
   },
   {
+   "id": "s414-dev-2569-17-video_post",
+   "topic": "s414-dev",
+   "kind": "video_post",
+   "n": 17,
+   "year": 2569,
+   "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "สรุปผลสัมมนา มีผู้เข้าร่วม 320 คน และสอบถามความพร้อมของการประปานครหลวงและการไฟฟ้าส่วนภูมิภาค",
+   "page": "https://parliamentx.com/committee-archive-2569/s/v-dev-17.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=de0F9rhpn7AQYQFPvlscKAL5e8mH-gVNP4X5Uu5goVAjXPtrHLfTDgzoyN9OT5o2qTG4hNm_LLAz8oa2CRunpNwaeU3KKZTQQJCVkbTMfrUwSpDYM9HKR_ak-WEwD1OFAl_RfSicrBCBnOXHUVniItYYYY69S5Ljr4I3oQ==&ref=11265484",
+   "published": "2026-12-01T02:45:42Z"
+  },
+  {
    "id": "s414-dev-2569-17-pre",
    "topic": "s414-dev",
    "kind": "pre",
@@ -935,6 +947,18 @@
    "page": "https://parliamentx.com/committee-archive-2569/s/v-38-pre.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2tvsqaGECEpjImEy6URCQM7rwWb0VgjTXOrJ1DyFJSLgtnrcOxB3Y9BgVMont6DnOsUiFmhwyFHHCuZXppkP7hDa3DmwiN6oEFeU-nexPWPB68EZ5YYdVV7doMe8JaH6rQQ0dx3S2lheBRdgWoJR7VntlPDdiV7zdSQ-Ww==&ref=11216112",
    "published": "2026-11-22T23:36:23Z"
+  },
+  {
+   "id": "s414-2569-38-video_post",
+   "topic": "s414",
+   "kind": "video_post",
+   "n": 38,
+   "year": 2569,
+   "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 13.00 น.",
+   "title": "ร่าง พ.ร.บ.ความรุนแรงในครอบครัว: ข้อคิดเห็นหมวด 3–5 บทกำหนดโทษ และผลงานคณะอนุกรรมาธิการ 3 คณะ",
+   "page": "https://parliamentx.com/committee-archive-2569/s/v-38.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=q8yR9mH3xwipogb2C_Yk1GnvWZZB4eVCf8v_n1JTGz-nWX5k1PKamg2Ttr4J-PWk10Bp57cjvffpwRYJAANMLHq3P8YDb_cwcxj3Coo6bD3SQ6EyvpTqj7vj_uY0sTg-GieVjfCuEMM4NyKIm5gPC2AA908-yH6x0-B0cg==&ref=11273800",
+   "published": "2026-12-01T02:45:42Z"
   },
   {
    "id": "s414-2569-38-pre",
@@ -3107,6 +3131,18 @@
    "page": "https://parliamentx.com/committee-archive-2569/s/v-dev-16-pre.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=kd3ErudHOJLwGE084xmoy7HbT4L8h_ZvkK2zDB0n3rIRG8H1PKnqEDMBzvN16vH-6TQB5wFjU7HM2GrkafJscKU88A74_pP3BxNFSiV_2_GktYn2jQffo96s72XWar_G-GODwnw9BojTx24OoJTJ-D3ByUH_ZihsDDsgKg==&ref=11108829",
    "published": "2026-11-11T19:21:52Z"
+  },
+  {
+   "id": "s414-dev-2569-16-video_post",
+   "topic": "s414-dev",
+   "kind": "video_post",
+   "n": 16,
+   "year": 2569,
+   "date_th": "พุธที่ 11 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "เตรียมสัมมนา 20 พฤศจิกายน 2569: ปาฐกถา อภิปราย และกลุ่มย่อย 4 กลุ่ม",
+   "page": "https://parliamentx.com/committee-archive-2569/s/v-dev-16.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=-62nHwCEHS-GNwGO6VhWF_6tDIzCbiQyH4ldvqVb9Rwv3Uef2GaOQF53zCrGTNhLjkE2z0doBFAq9Y6zXMZO0Rw7RlmzI4k-IgdB4pDcYeM69NnA-fxmK_cXAxcHgzdz7w_nGasTbx6cZZGHRDpEuuZxQpnnjywIdldSNg==&ref=11265030",
+   "published": "2026-12-01T02:45:42Z"
   },
   {
    "id": "s414-dev-2569-16-pre",
