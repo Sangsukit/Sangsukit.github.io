@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "s413-sdg-2569-32-video_pre",
+   "topic": "s413-sdg",
+   "kind": "video_pre",
+   "n": 32,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
+   "page": "https://parliamentx.com/foreign/2569/s/v-sdg-32-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qAS_-mQyRwsqG5wvX0R7lH6cQQ3ciLV3V-1nxcTsXqvvBqiO3EBwlQSDvVxTYzKOhpuasINUDKFzV2QQvn-1mW3AzxyU8EJwsb-rg73Gie3psY79KGnQq1GSU48PWHdr3uACuj7YKYU83mBH8GZvEQAc6MTMMZAg9SZE6g==&ref=11284504",
+   "published": "2026-12-01T00:12:32Z"
+  },
+  {
    "id": "s413-sdg-2569-32-pre",
    "topic": "s413-sdg",
    "kind": "pre",
@@ -59,6 +71,18 @@
    "page": "https://parliamentx.com/transport/2569/s/isantransit-5.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=oZizdBmx2LgE-rO8j8KLvHh3yX_uqLm-nI7S4IWJXuGrJVcL7LaRA2lTZFW1Ho9aZsZBN01u4QCSKHlTDaIbxaSakVgIBNxxoS5EFU6t8MVRI9Js5EdnegC0Tvkd6G6acGbKpk_ypbbu5uiwaRKEGNORKIFv0AnpDJg1vg==&ref=11236134",
    "published": "2026-11-23T12:21:24Z"
+  },
+  {
+   "id": "s421-andamanport-2569-7-video_pre",
+   "topic": "s421-andamanport",
+   "kind": "video_pre",
+   "n": 7,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
+   "page": "https://parliamentx.com/transport/2569/s/v-andamanport-7-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "published": "2026-12-01T00:12:32Z"
   },
   {
    "id": "s421-andamanport-2569-7-pre",
@@ -263,6 +287,18 @@
    "page": "https://parliamentx.com/committee-archive-2569/s/dev-18.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=02F63JsRD4iNFbLh4El4ixEkTHUxY0X_gF9poQx7qzoijMMqn94YQHZ1fW-izovtPiv2xASd38DqwEKyzV5HlGDK9HDzXpDehpsw5k4hiOcmwdSMasyvNSUS6OzaPe-T8Mf2n349kQFaqpG5mzrFJn3euLAfxo1b_IxBrg==&ref=11265364",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s410-military-2569-33-video_pre",
+   "topic": "s410-military",
+   "kind": "video_pre",
+   "n": 33,
+   "year": 2569,
+   "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 09.00 น.",
+   "title": "เตรียมประชุมเรื่องภัยพิบัติจากภาวะโลกร้อนและภัยแล้ง (9 ธ.ค.) เตรียมสัมมนากำลังสำรองยุคใหม่ และติดตามงานชายแดนใต้",
+   "page": "https://parliamentx.com/military/2569/s/v-military-33-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NAvo63zm7cRiqThTEZ40PmxzrQuego6NLAgK2DdPYkQRlvyphliKiNuL5LXjXxKbxjSkYo3tn1u2Ndrn5d4P43z6RecQiBJkn_-soylFMP_Y-IM_cje45BQkEBE8kmcYQ5bVlVFBUBFy1Bv3Ggh-jgIe-MvJrrGjSrtrUw==&ref=11285455",
+   "published": "2026-12-01T00:12:32Z"
   },
   {
    "id": "s410-military-2569-33-pre",
