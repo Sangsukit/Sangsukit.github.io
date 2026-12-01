@@ -116,6 +116,17 @@
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-6p",
      "size": 6375947
+    },
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v6.mp4",
+     "poster": "img/poster-sub-andamanport-6.jpg",
+     "vtt": "media/sub-andamanport-v6.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "4:19",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-6",
+     "size": 10046085
     }
    ]
   },
@@ -204,6 +215,17 @@
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-5p",
      "size": 5418584
+    },
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v5.mp4",
+     "poster": "img/poster-sub-andamanport-5.jpg",
+     "vtt": "media/sub-andamanport-v5.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "3:25",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-5",
+     "size": 8029223
     }
    ]
   },
