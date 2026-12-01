@@ -1285,6 +1285,18 @@
    "published": "2026-11-22T23:36:23Z"
   },
   {
+   "id": "s420-2569-52-video_post",
+   "topic": "s420",
+   "kind": "video_post",
+   "n": 52,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
+   "page": "https://parliamentx.com/energy/2569/s/v-52.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
+   "published": "2026-12-01T12:45:20Z"
+  },
+  {
    "id": "s420-2569-52-pre",
    "topic": "s420",
    "kind": "pre",
@@ -1375,9 +1387,9 @@
    "n": 32,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
-   "title": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
    "page": "https://parliamentx.com/military/2569/s/v-32-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
    "published": "2026-11-23T01:48:35Z"
   },
   {
@@ -1387,10 +1399,22 @@
    "n": 32,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
-   "title": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
    "page": "https://parliamentx.com/military/2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
    "published": "2026-11-22T20:29:48Z"
+  },
+  {
+   "id": "s410-2569-32-post",
+   "topic": "s410",
+   "kind": "post",
+   "n": 32,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
+   "page": "https://parliamentx.com/military/2569/s/32.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4FDvIHkkTHng3RUN0XKnOb8HD8W3c_NCTYiwq0v6xnUGr0UToTRy2ZJgnTEgEBh53MCMWkToHLFqIldaBu1LU_saL8rbyEHMh-AkvFz7SKWnDPJzzpidEASVgHzmE2lKza8_LiGp29tlcg0CGw8ghN-rNS8bkbfOAVLP9g==&ref=11295422",
+   "published": "2026-12-01T12:45:20Z"
   },
   {
    "id": "s428-2569-40-video_pre",
@@ -2973,7 +2997,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/v-30-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -2985,7 +3009,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/v-30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
    "published": "2026-11-24T08:34:17Z"
   },
   {
@@ -2997,7 +3021,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -3009,7 +3033,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
    "published": "2026-11-24T06:17:14Z"
   },
   {
