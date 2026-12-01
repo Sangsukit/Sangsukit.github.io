@@ -116,17 +116,28 @@
   "places": [],
   "media": {
    "video": {
-    "src": "/video-2/education/2569/media/v47pre.mp4",
-    "poster": "img/poster47pre.jpg",
-    "vtt": "media/v47pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:35",
+    "src": "/video-2/education/2569/media/v47.mp4",
+    "poster": "img/poster47.jpg",
+    "vtt": "media/v47.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "3:06",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "47p",
-    "size": 6158973
+    "ck": "47",
+    "size": 7001708
    },
    "videos": [
+    {
+     "src": "/video-2/education/2569/media/v47.mp4",
+     "poster": "img/poster47.jpg",
+     "vtt": "media/v47.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "3:06",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "47",
+     "size": 7001708
+    },
     {
      "src": "/video-2/education/2569/media/v47pre.mp4",
      "poster": "img/poster47pre.jpg",

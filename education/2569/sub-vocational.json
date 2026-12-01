@@ -44,17 +44,28 @@
   "upcoming": false,
   "media": {
    "video": {
-    "src": "/video-2/education/2569/media/sub-vocational-v35pre.mp4",
-    "poster": "img/poster-sub-vocational-35pre.jpg",
-    "vtt": "media/sub-vocational-v35pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:06",
+    "src": "/video-2/education/2569/media/sub-vocational-v35.mp4",
+    "poster": "img/poster-sub-vocational-35.jpg",
+    "vtt": "media/sub-vocational-v35.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "1:30",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "vocational-35p",
-    "size": 4939835
+    "ck": "vocational-35",
+    "size": 3696195
    },
    "videos": [
+    {
+     "src": "/video-2/education/2569/media/sub-vocational-v35.mp4",
+     "poster": "img/poster-sub-vocational-35.jpg",
+     "vtt": "media/sub-vocational-v35.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "1:30",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "vocational-35",
+     "size": 3696195
+    },
     {
      "src": "/video-2/education/2569/media/sub-vocational-v35pre.mp4",
      "poster": "img/poster-sub-vocational-35pre.jpg",
