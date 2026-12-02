@@ -7,11 +7,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ALbW7Kn08lb53sjZ8TC_signVvtK-_abUzciuEutFkEK1DjzGJIMLwfTFWsiO48FDuQVhI1IecykyG7CDUbfTqsyu1OWFsUj-Vg1iTg1NWeMcfmyKZsGcb3cl1DMa1FSnFA-jsi16NEtI8CMkGivy8yl3IyDShZ52n9cQw==&ref=11284271"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6nu4VUToWQHpMg9Xy0t9ZlR7uggYz5cb70Y8SRHLpWLAkNO2JF8TcOVOulSwQX7SFW3_afhXXvmkQ_6-SlfSOZqAknSg5vFks7Pd7irVXpptsJXz0Zytk6zWeK5P72YMp-gNyA04lCv8DtgS9Lv97q7CeBTQVZu6c2a-MQ==&ref=11299855"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=tbysz4ZOPDPk2_ph9Eo"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=G-hOxCmA9wtiQEY7vUE"
    }
   ],
   "media": {
@@ -21,10 +25,10 @@
     "vtt": "media/sub-andamanport-v7pre.th.vtt",
     "kind": "pre",
     "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:29",
+    "dur": "2:45",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
     "ck": "andamanport-7p",
-    "size": 5904422
+    "size": 6527200
    },
    "videos": [
     {
@@ -33,10 +37,10 @@
      "vtt": "media/sub-andamanport-v7pre.th.vtt",
      "kind": "pre",
      "label": "วิดีโอก่อนการประชุม",
-     "dur": "2:29",
+     "dur": "2:45",
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-7p",
-     "size": 5904422
+     "size": 6527200
     }
    ]
   },
@@ -74,11 +78,19 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fBHZnvBEbovcLEO3lF7IjyPJwzyJ8ZjElzbX7bkPCF9AVEFTkJEUL0x_XIk7BUAWONGEXkUav8PPs4NGYEVsQZ_JzRVWjvkpBDTXDsLcZkok_do-i7c2wzqaXPIK8L-NFJbZ6bOyHLBC3BWJHQEiMLBbFc17yeWBnTDIVg==&ref=11225635"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XeydfqmxpSHGDrENKJB5XSGqlOoTEkFAIzdfJr9lWI2SbhfFSJjfFa5r94poc3Th7Z4hIX3yCJeh7_KBATldIYKf-ZRxcMaN5lwjZrQjQVwphcAzjTnaKW4pP4vTMjXEmKXM2cjk542wuUODDZy3KUc02pUOKH-6W2RCEQ==&ref=11299825"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Voe0wHaiufamjCCI3i_9bwcHpXxpgakGXkcJ1d_2xoYhVs05MRwAZK5frIunBYiQ95EV-YjGdky_zOB4TfhdpMkkefX4EeKCyua9NpbNDsHCHMjpMi8c8GGykgzx3kfQDRt6wrNJqOEy_w7WiXyyu-GInwih1Ciki2dajQ==&ref=11299851"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=SpMzLshlQ2CdrXmhxH4"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=v4Glel2jUJBgstDyifg"
    }
   ],
   "media": {
@@ -104,27 +116,56 @@
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-6p",
      "size": 6375947
+    },
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v6.mp4",
+     "poster": "img/poster-sub-andamanport-6.jpg",
+     "vtt": "media/sub-andamanport-v6.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "4:19",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-6",
+     "size": 10046085
     }
    ]
   },
-  "chair": "",
-  "chair_role": "",
-  "headline": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
-  "summary": "นัดประชุมวันพฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น. ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา วาระคือการพิจารณาศักยภาพและความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม โดยเฉพาะปริมาณ ประเภท และแหล่งที่มาของสินค้าที่อาจใช้บริการท่าเรือฝั่งทะเลอันดามัน และความต้องการของภาคอุตสาหกรรมต่อท่าเรืออัจฉริยะ (Smart Port) ที่ใช้เทคโนโลยีดิจิทัล ระบบอัตโนมัติ และการเชื่อมโยงข้อมูล เพื่อเพิ่มประสิทธิภาพและลดต้นทุนโลจิสติกส์ โดยเชิญผู้แทนกรมส่งเสริมอุตสาหกรรม และภาคเอกชนที่เกี่ยวข้องด้านการค้าและการขนส่งสินค้า ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "chair": "นางสาวนิชาภา สุวรรณนาค",
+  "chair_key": "nichapa",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
+  "summary": "ที่ประชุมพิจารณาศึกษาศักยภาพและความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม เพื่อรองรับการพัฒนาท่าเรือน้ำลึกฝั่งทะเลอันดามันสู่ท่าเรืออัจฉริยะ (Smart Port) โดยเชิญกรมส่งเสริมอุตสาหกรรม และผู้แทนภาคเอกชนด้านการค้า การขนส่งสินค้า และการเดินเรือ กรมส่งเสริมอุตสาหกรรมให้ข้อมูลแนวทางเพิ่มประสิทธิภาพโลจิสติกส์ของผู้ประกอบการ โดยใช้ต้นทุน ระยะเวลา และความน่าเชื่อถือเป็นตัวชี้วัด และสนับสนุนเทคโนโลยีดิจิทัล ระบบขนส่งและจัดเก็บแบบควบคุมอุณหภูมิ (Cold Chain) และโลจิสติกส์ที่ลดผลกระทบต่อสิ่งแวดล้อม ผู้แทนภาคเอกชนให้ข้อมูลว่า ความจำเป็นของท่าเรือขึ้นกับปริมาณสินค้า ภาคใต้ตอนบนยังขาดฐานสินค้าหลังท่า สินค้าบางส่วนไปใช้ท่าเรือปีนังเพราะค่าระวางถูกกว่า และผู้ประกอบการให้ความสำคัญกับความสะดวกในการขนส่ง ควรมีผู้ประสานการขนส่งต่อเนื่องระหว่างรถไฟกับรถบรรทุกสู่ท่าเรือระนอง โดยพิจารณาสินค้าทั้งขาไปและขากลับ และกำหนดมาตรฐานร่วมสำหรับระบบดิจิทัลของท่าเรือ ผู้ประกอบการด้านการเดินเรือสนใจใช้ท่าเรือระนองเพื่อเชื่อมตลาดเอเชียใต้ เช่น อินเดีย บังกลาเทศ และศรีลังกา แต่ยังมีข้อจำกัดด้านพื้นที่พักตู้สินค้า ลานตู้เปล่า คลังสินค้าในเขตปลอดอากร ความพร้อมของหน้าท่าและอุปกรณ์ยกขน และต้นทุนขนส่งภายในประเทศ ที่ประชุมยังพิจารณาแนวทางใช้ระบบ LCB Platform แก้ปัญหาจราจรในท่าเรือแหลมฉบัง ด้วยระบบจัดคิวรถบรรทุกอัจฉริยะ (Smart Truck Queue) การชำระค่าธรรมเนียมทางอิเล็กทรอนิกส์ (E-Payment) และพื้นที่พักรถก่อนเข้าท่า คณะอนุกรรมาธิการเสนอให้ประเมินปริมาณสินค้าก่อนกำหนดขนาดการลงทุนท่าเรือ ประเมินความพร้อมของโครงสร้างพื้นฐานในท่าเรือระนองและประสานการขนส่งทางราง ทางถนน และทางเรือ รวมถึงขั้นตอนศุลกากร และให้ระบบจัดคิวรถบรรทุกมีมาตรฐานร่วม มีระยะเปลี่ยนผ่าน มีช่องทางสำหรับผู้ที่ยังไม่พร้อมใช้ระบบดิจิทัล และมีแผนรองรับกรณีระบบขัดข้อง ที่ประชุมกำหนดประชุมครั้งต่อไปเรื่องพื้นที่อนุรักษ์ทางทะเลและชายฝั่งและมาตรการด้านสิ่งแวดล้อม",
   "items": [
    [
     "ศักยภาพและความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และความต้องการต่อท่าเรืออัจฉริยะ (Smart Port)",
-    "วาระที่ 3",
+    "พิจารณา",
+    "sub"
+   ],
+   [
+    "ข้อมูลจากกรมส่งเสริมอุตสาหกรรมและภาคเอกชน: ปริมาณสินค้า การขนส่งต่อเนื่องรถไฟกับรถบรรทุก และข้อจำกัดของท่าเรือระนอง",
+    "รับฟังข้อมูล",
+    "sub"
+   ],
+   [
+    "แนวทางระบบ LCB Platform และระบบจัดคิวรถบรรทุกอัจฉริยะ (Smart Truck Queue) ในท่าเรือแหลมฉบัง",
+    "พิจารณา",
+    "sub"
+   ],
+   [
+    "ประเมินปริมาณสินค้าก่อนลงทุน ประเมินความพร้อมของท่าเรือระนอง และกำหนดมาตรฐานร่วมของระบบจัดคิวรถบรรทุก",
+    "ข้อสังเกต",
     "sub"
    ]
   ],
   "tags": [
-   "ท่าเรือน้ำลึก",
-   "โลจิสติกส์",
    "ท่าเรืออัจฉริยะ",
-   "วาระการประชุม"
+   "ท่าเรือระนอง",
+   "ท่าเรือแหลมฉบัง"
   ],
-  "places": [],
+  "places": [
+   "ระนอง",
+   "ชลบุรี"
+  ],
   "upcoming": false
  },
  {
@@ -135,12 +176,20 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1-9C0dNRoW3rdIdC7FXTt7eTs6j43VUh62FMoSTiIkJp05dKGKzTv00wAcmNTazKFi2Q1dYj9JpNDA8pfM8yBYHz3LFnaUejiNR98j8gEI8k-IOjOFxYzwTU_DKrQls_Js03RtsKhYe3yACfqdYOA5rYqhqqOEkjBkVkZw==&ref=11175784",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q-o08OSQmj-tGxsX5joZkZYTxN9UhD4E98oMDONGKnK-bRWxjhEEREAa4343TEa2phJo6U8skSig6u_d93JFB_qzk9SZKnHnwfdJYD-QQjP8IBX2l7tmc0jnYQoqKBVsKKQxlH_2dqyEXGQkOA6hPHnt4rIxeIF__fPE8w==&ref=11175784",
     "size": 148850
    },
    {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=d5dAG2jEbSuWAkUyNJxMCDk8JyBWwcTgS4b15XU9L-Bm01e3r4XWFenEuBuM8QPGD431cXkYQ8yR4uDjoOScLbaEbRBsmy3a2NoqJLD_CVu-vBRaYYxQxg9Mg1mlpsPA31gO42BWW7uv0u_MtJQXKcU138rmtE7iAfECQA==&ref=11299805"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=0sOieaqBfbFuLEhMvsrJHkXthr0v3dFJsxPXFiQDjuGbwJBHUJ3FISs9hAy89MIS9gggHjoVYVEcL_WTaYiRTq_34rSgqnZnQBYdxIBfs8usgS9ERPK4cjSTx3vKZ8Hbc9qeEwttUyMbE6_iQq80lSD2F3xiSnJ2qUO5Qw==&ref=11299870"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=9KMxLvHrfafqvutBLAE"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=5XtiZSgEKHLQ1SmqDMI"
    }
   ],
   "media": {
@@ -166,27 +215,61 @@
      "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
      "ck": "andamanport-5p",
      "size": 5418584
+    },
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v5.mp4",
+     "poster": "img/poster-sub-andamanport-5.jpg",
+     "vtt": "media/sub-andamanport-v5.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "3:25",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-5",
+     "size": 8029223
     }
    ]
   },
-  "chair": "",
-  "chair_role": "",
-  "headline": "โครงข่ายขนส่งและโลจิสติกส์เชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
-  "summary": "นัดประชุมวันพฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น. ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา วาระคือการพิจารณาศึกษานโยบาย แผนงาน และแนวทางการพัฒนาโครงข่ายระบบขนส่งและโลจิสติกส์ที่เชื่อมโยงท่าเรือน้ำลึกฝั่งทะเลอันดามันกับพื้นที่เศรษฐกิจและโครงข่ายการขนส่งของประเทศ โดยเชิญผู้แทนกรมการขนส่งทางราง การรถไฟแห่งประเทศไทย กรมทางหลวง และกรมทางหลวงชนบท มาให้ข้อมูลและความคิดเห็น ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "chair": "นางสาวนิชาภา สุวรรณนาค",
+  "chair_key": "nichapa",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+  "summary": "ที่ประชุมพิจารณาศึกษานโยบาย แผนงาน และแนวทางพัฒนาโครงข่ายขนส่งทางรางและทางถนนที่เชื่อมโยงท่าเรือน้ำลึกฝั่งอันดามันกับระบบโลจิสติกส์ของประเทศ โดยเชิญกรมการขนส่งทางราง การรถไฟแห่งประเทศไทย กรมทางหลวง และกรมทางหลวงชนบท กรมการขนส่งทางรางชี้แจงแนวทางพัฒนาโครงข่ายรถไฟเชื่อมการขนส่งสินค้าจากจีนตอนใต้ ผ่าน สปป.ลาว และประเทศไทย สู่ท่าเรือฝั่งอันดามัน เพื่อผลักดันจังหวัดระนองเป็นประตูการค้าทางทะเลฝั่งตะวันตก (Ranong Gateway) การรถไฟแห่งประเทศไทยชี้แจงโครงการรถไฟสายชุมพร–ระนอง ระยะทางประมาณ 109 กิโลเมตร วงเงินลงทุนเบื้องต้นประมาณ 29,000 ล้านบาท ตามข้อมูลของหน่วยงาน โดยมีแผนขอรับงบประมาณปี 2571 เพื่อทบทวนผลการศึกษา ออกแบบรายละเอียด และจัดทำรายงานผลกระทบสิ่งแวดล้อม (EIA) กรมทางหลวงและกรมทางหลวงชนบทชี้แจงแผนพัฒนาถนนเชื่อมท่าเรือฝั่งอันดามันและอ่าวไทย เช่น ทางหลวงสายชุมพร–ระนอง และทางหลวงหมายเลข 44 สุราษฎร์ธานี–กระบี่ คณะอนุกรรมาธิการเสนอให้ทบทวนความเหมาะสมและความคุ้มค่าของโครงการรถไฟชุมพร–ระนอง โดยเปรียบเทียบปริมาณสินค้าและต้นทุนขนส่งระหว่างทางรางกับทางถนน พัฒนาสถานีรถไฟสวี จังหวัดชุมพร เป็นศูนย์รวบรวมและกระจายสินค้า (Container Yard) ในระยะสั้น ศึกษาการขยายถนนสาย รน. 4010 เป็นสี่ช่องจราจร ปรับปรุงทางหลวงหมายเลข 4006 และความปลอดภัยของถนนบนภูเขาและทางลาดชัน และบูรณาการแผนงานและงบประมาณด้านถนน รถไฟ และท่าเรือให้สอดคล้องกัน ที่ประชุมรับทราบข้อมูลเพื่อประกอบการศึกษาและจัดทำข้อเสนอแนะเชิงนโยบาย",
   "items": [
    [
-    "นโยบาย แผนงาน และแนวทางการพัฒนาโครงข่ายขนส่งและโลจิสติกส์เชื่อมโยงท่าเรือน้ำลึกฝั่งทะเลอันดามันกับพื้นที่เศรษฐกิจและโครงข่ายการขนส่งของประเทศ",
-    "วาระที่ 3",
+    "นโยบาย แผนงาน และแนวทางพัฒนาโครงข่ายรถไฟและถนนเชื่อมโยงท่าเรือน้ำลึกฝั่งอันดามันกับระบบโลจิสติกส์ของประเทศ",
+    "พิจารณา",
+    "sub"
+   ],
+   [
+    "แนวทางรถไฟเชื่อมจีนตอนใต้ สปป.ลาว และไทย สู่ระนอง (Ranong Gateway) และโครงการรถไฟสายชุมพร–ระนอง",
+    "รับฟังข้อมูล",
+    "sub"
+   ],
+   [
+    "แผนพัฒนาทางหลวงและทางหลวงชนบทเชื่อมท่าเรือฝั่งอันดามันและอ่าวไทย",
+    "รับฟังข้อมูล",
+    "sub"
+   ],
+   [
+    "ทบทวนความคุ้มค่าของรถไฟชุมพร–ระนอง พัฒนาสถานีสวีเป็นศูนย์รวบรวมตู้สินค้า และปรับปรุงถนนสายหลักในพื้นที่",
+    "ข้อสังเกต",
+    "sub"
+   ],
+   [
+    "รับทราบข้อมูลเพื่อประกอบการศึกษาและจัดทำข้อเสนอแนะเชิงนโยบาย",
+    "รับทราบ",
     "sub"
    ]
   ],
   "tags": [
-   "ท่าเรือน้ำลึก",
-   "อันดามัน",
-   "โลจิสติกส์",
-   "วาระการประชุม"
+   "รถไฟชุมพร–ระนอง",
+   "ท่าเรือระนอง",
+   "โลจิสติกส์"
   ],
-  "places": [],
+  "places": [
+   "ระนอง",
+   "ชุมพร"
+  ],
   "upcoming": false
  },
  {

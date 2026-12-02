@@ -1,5 +1,71 @@
 [
  {
+  "n": 5,
+  "date": "2026-12-03",
+  "time": "10.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jowQfRFD43eMs5PZA3HcTPJb10fxUW305hwyhEHC0oiV168SNLczOqH2J2a_hqi68DF5y8utx-IISY-ow3AqqCcO6WdhHu3rPeVWAnw547cUSHh_fkgvbLjFXo3bo07h1QNoXatB4D3aAaI06BmEy3jx1jFFyJppq9-uWw==&ref=11295671"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=2kx4NDu4ePolCl99Owg"
+   }
+  ],
+  "media": {
+   "video": {
+    "src": "/video-2/transport/2569/media/sub-ridehail-v5pre.mp4",
+    "poster": "img/poster-sub-ridehail-5pre.jpg",
+    "vtt": "media/sub-ridehail-v5pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:59",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "ridehail-5p",
+    "size": 4742782
+   },
+   "videos": [
+    {
+     "src": "/video-2/transport/2569/media/sub-ridehail-v5pre.mp4",
+     "poster": "img/poster-sub-ridehail-5pre.jpg",
+     "vtt": "media/sub-ridehail-v5pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:59",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "ridehail-5p",
+     "size": 4742782
+    }
+   ]
+  },
+  "chair": "",
+  "chair_role": "",
+  "headline": "แผนงานพัฒนา ควบคุม และติดตามบริการรถรับจ้างผ่านแอปพลิเคชัน",
+  "summary": "นัดประชุมวันพฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 10.00 น. ห้องประชุมกรรมาธิการ CA 320 อาคารรัฐสภา วาระคือการพิจารณาแผนงานการพัฒนา การควบคุม และการติดตามการให้บริการรถรับจ้างสาธารณะผ่านระบบแอปพลิเคชัน โดยเชิญกรมสุขภาพจิต สำนักงานคณะกรรมการคุ้มครองผู้บริโภค และสำนักงานคณะกรรมการการแข่งขันทางการค้า มาร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "แผนงานการพัฒนา การควบคุม และการติดตามการให้บริการรถรับจ้างสาธารณะผ่านระบบแอปพลิเคชัน (เชิญกรมสุขภาพจิต สคบ. และสำนักงานคณะกรรมการการแข่งขันทางการค้า)",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "รถรับจ้างผ่านแอป",
+   "คุ้มครองผู้โดยสาร",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 4,
   "date": "2026-11-25",
   "time": "10.00",
