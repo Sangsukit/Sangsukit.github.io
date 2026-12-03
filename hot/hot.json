@@ -1,8 +1,46 @@
 {
- "updated": "2026-12-02T03:05:27Z",
+ "updated": "2026-12-03T02:41:03Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
+  {
+   "id": "rice",
+   "th": "ข้าวและชาวนา",
+   "en": "Rice and rice farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/rice",
+    "credit": "Eerin25",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
+    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
+    "alt_en": "Green rice paddies with a bamboo walkway"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 36,
+    "date": "2026-10-26",
+    "url": "agriculture/2569/#read-36"
+   },
+   "items": [
+    {
+     "title": "คณะกรรมการสมาคมผู้ส่งออกข้าวไทย เข้าร่วมงาน 3rd SS Rice News Convention 2026",
+     "url": "https://www.dailynews.co.th/news/6409772/",
+     "lang": "th",
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-03T02:30:27Z"
+    }
+   ]
+  },
   {
    "id": "disaster",
    "th": "น้ำท่วมและภัยพิบัติ",
@@ -17,8 +55,8 @@
     "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
     "alt_en": "A flooded street and houses"
    },
-   "outlets": 3,
-   "count": 5,
+   "outlets": 1,
+   "count": 1,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
     "en": "Subcommittee on National Disaster Management",
@@ -36,89 +74,35 @@
    },
    "items": [
     {
-     "title": "พายุถล่มแคลิฟอร์เนียใต้น้ำท่วมหนัก ต้องใช้ฮ.ช่วยคน-สุนัขติดกลางน้ำท่วม",
-     "url": "https://www.thairath.co.th/news/foreign/2975826",
-     "lang": "th",
-     "outlet_th": "ไทยรัฐ",
-     "outlet_en": "Thairath",
-     "date": "2026-12-02T02:57:29Z"
-    },
-    {
-     "title": "มูลนิธิอาสาเพื่อนพึ่ง (ภาฯ) ลงพื้นที่น่าน ติดตามเครือข่ายเตือนภัย 3 จังหวัดภาคเหนือ",
-     "url": "https://www.matichon.co.th/region/news_5998781",
+     "title": "กรมอุตุฯ เตือน ภาคใต้ฝนตกหนัก ส่วนไทยตอนบน ช่วงเช้าหนาว แต่มีฝนบางแห่ง ฝุ่นPM2.5 ค่อนข้างมาก",
+     "url": "https://www.matichon.co.th/local/quality-life/news_6000501",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-02T02:47:18Z"
-    },
-    {
-     "title": "เกษตรฯ ผนึก 8 จังหวัดภาคเหนือ เปิด 3 แนวทางลดเผา สกัดฝุ่น PM2.5 ดันพืชมูลค่าสูง",
-     "url": "https://www.prachachat.net/economic/news-2105600",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-02T02:31:13Z"
+     "date": "2026-12-03T00:28:11Z"
     }
    ]
   },
   {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
-   },
-   "items": [
-    {
-     "title": "สศก.ผนึก 15 หน่วยงาน ขับเคลื่อนกองทุน FTA ถึงปี’74 หนุนเกษตรกรรับมือเปิดเสรีการค้า",
-     "url": "https://www.prachachat.net/economic/news-2105604",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-02T02:33:23Z"
-    }
-   ]
-  },
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
    "icon": "cs-security",
    "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
@@ -126,18 +110,98 @@
     "url": "military/2569/"
    },
    "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "military/2569/sub-holistic.html#read-20"
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
    },
    "items": [
     {
-     "title": "เกษตรหวั่นถูกเหมารวมปนเปื้อน เร่งรัฐเข้มสารพิษแม่น้ำชายแดน",
-     "url": "https://www.prachachat.net/no1/news-2105471",
+     "title": "ภัยไซเบอร์ยุค AI ระลอกใหม่ เร่งองค์กรไทยยกระดับระบบป้องกันภัยคุกคาม",
+     "url": "https://www.matichon.co.th/lifestyle/tech/news_5999605",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-01T23:45:00Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-02T16:03:18Z"
+    }
+   ]
+  },
+  {
+   "id": "localgov",
+   "th": "จังหวัด อำเภอ และการกระจายอำนาจ",
+   "en": "Provinces, districts and decentralisation",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/localgov",
+    "credit": "Ahoerstemeier",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Surat_Thani_provincial_hall.jpg",
+    "alt_th": "ศาลากลางจังหวัด",
+    "alt_en": "A provincial hall"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการส่วนกลางและส่วนภูมิภาค",
+    "en": "Subcommittee on Central and Regional Administration",
+    "url": "committee-archive-2569/sub-central.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": null,
+   "items": [
+    {
+     "title": "มหาดไทย เผยข่าวดี ซาอุฯ เพิ่มโควต้าฮัจย์ไทยครบ 8,224 คน ปรับพื้นที่พักแรม-เคาะค่าลงทะเบียนงวด 2",
+     "url": "https://www.matichon.co.th/politics/news_6000397",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-02T13:49:28Z"
+    }
+   ]
+  },
+  {
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 32,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-military.html#read-32"
+   },
+   "items": [
+    {
+     "title": "กลาโหมไทย-ญี่ปุ่น เสริมสร้างความร่วมมือด้านความมั่นคง เตรียมฉลองครบรอบ 140 ปีสองชาติ",
+     "url": "https://www.matichon.co.th/politics/news_6000313",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-02T12:36:52Z"
     }
    ]
   }
