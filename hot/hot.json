@@ -1,62 +1,8 @@
 {
- "updated": "2026-12-04T15:04:44Z",
+ "updated": "2026-12-04T22:37:48Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 3,
-   "count": 3,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
-   },
-   "items": [
-    {
-     "title": "นายกฯ กดปุ่ม 3 โครงการ “ช่วยไทยพลัส” ชู E20-B20 หนุนพลังงานชีวภาพ ตั้งเป้าดันรายได้เกษตรกร 1.15 แสนล้าน/ปี",
-     "url": "https://www.infoquest.co.th/2026/690282",
-     "lang": "th",
-     "outlet_th": "อินโฟเควสท์",
-     "outlet_en": "InfoQuest",
-     "date": "2026-12-04T11:54:03Z"
-    },
-    {
-     "title": "อุดรธานี ตั้งศูนย์ AFC แก้ปมสินค้าเกษตรล้นตลาด-ราคาตกต่ำ",
-     "url": "https://www.prachachat.net/economic/local-economy/news-2107014",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-04T08:28:10Z"
-    },
-    {
-     "title": "พณ.ร่วม 15 หน่วยงานรัฐ เอกชน และสถาบันเกษตรกร หนุนเกษตรกรไทยปรับตัวรุกตลาดการค้าเสรี",
-     "url": "https://www.matichon.co.th/economy/news_6001055",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-03T06:58:01Z"
-    }
-   ]
-  },
   {
    "id": "socialsec",
    "th": "ประกันสังคม",
@@ -158,6 +104,86 @@
    ]
   },
   {
+   "id": "labour",
+   "th": "แรงงาน",
+   "en": "Labour",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/labour",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "lic": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
+    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
+    "alt_en": "A car assembly line"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 31,
+    "date": "2026-11-19",
+    "url": "labour/2569/#read-31"
+   },
+   "items": [
+    {
+     "title": "อุตฯ ปลดล็อกศักยภาพชิ้นส่วนยานยนต์ไทย 80% ป้อนห่วงโซ่ EV ดันมูลค่าเพิ่ม มอบ ‘ดีพร้อม’ ปั้นแรงงานทักษะสูง",
+     "url": "https://www.matichon.co.th/economy/news_6003486",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-04T19:45:51Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "military/2569/sub-holistic.html#read-20"
+   },
+   "items": [
+    {
+     "title": "เปิดผลเจรจาไทย-เมียนมา ปมแม่น้ำกก ตั้งจุดตรวจน้ำ 6 แห่ง เมียนมาปัดปิดเหมือง",
+     "url": "https://www.prachachat.net/news/news-2107316",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-04T15:39:54Z"
+    }
+   ]
+  },
+  {
    "id": "civilservice",
    "th": "ระบบราชการและข้าราชการ",
    "en": "Government services and civil servants",
@@ -196,48 +222,6 @@
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
      "date": "2026-12-04T14:12:10Z"
-    }
-   ]
-  },
-  {
-   "id": "drought",
-   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
-   "en": "Drought and water for farms",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/drought",
-    "credit": "NASA image created by Jesse Allen",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
-    "alt_en": "Satellite image of drought in Southeast Asia"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
-    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
-    "url": "agriculture/2569/sub-water.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "meeting": {
-    "n": 21,
-    "date": "2026-11-24",
-    "url": "agriculture/2569/sub-water.html#read-21"
-   },
-   "items": [
-    {
-     "title": "ราคาน้ำมันโลกร่วงกว่า 2% คลายกังวลภาวะขาดแคลนน้ำมัน หลังสหรัฐเผยสต็อกเพิ่มขึ้น",
-     "url": "https://www.infoquest.co.th/2026/690327",
-     "lang": "th",
-     "outlet_th": "อินโฟเควสท์",
-     "outlet_en": "InfoQuest",
-     "date": "2026-12-04T13:36:38Z"
     }
    ]
   }
