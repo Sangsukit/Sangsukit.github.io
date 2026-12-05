@@ -1,8 +1,112 @@
 {
- "updated": "2026-12-04T22:37:48Z",
+ "updated": "2026-12-05T08:03:50Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
+  {
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
+   },
+   "outlets": 2,
+   "count": 5,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 40,
+    "date": "2026-11-23",
+    "url": "agriculture/2569/#read-40"
+   },
+   "items": [
+    {
+     "title": "‘อนุทิน’ คุย ‘นายกฯจีน’ ฟื้นเชื่อมั่นท่องเที่ยว-ขยายตลาดทุเรียน ดันลงทุนธุรกิจไฮเทคในไทย",
+     "url": "https://www.prachachat.net/politics/news-2107410",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T03:14:20Z"
+    },
+    {
+     "title": "วราวุธ รับหนังสือ 4 องค์กรชาวไร่อ้อย ย้ำจ่ายเงินอ้อยสดครบ 120 บาท/ตัน เร่งก้อนแรก 51 บาท/ตัน ภายในสิ้นปี",
+     "url": "https://www.matichon.co.th/economy/news_6003820",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-04T08:33:42Z"
+    },
+    {
+     "title": "พาณิชย์ตรวจคลังปุ๋ย 2 รายใหญ่ ยันไม่ขาดแคลน จับตาต้นทุนแม่ปุ๋ยโลก",
+     "url": "https://www.prachachat.net/economic/news-2107411",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T03:11:53Z"
+    }
+   ]
+  },
+  {
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 2,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 11,
+    "date": "2026-11-12",
+    "url": "committee-archive-2569/sub-disaster.html#read-11"
+   },
+   "items": [
+    {
+     "title": "‘ปภ.’ แจ้ง 6 จว.ภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง ช่วงวันที่ 8-17 ธ.ค. นี้",
+     "url": "https://www.dailynews.co.th/news/6416550/",
+     "lang": "th",
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-05T07:43:44Z"
+    },
+    {
+     "title": "คพ.เผยมาตรการรับมือไฟป่า หมอกควัน PM2.5 ปี 2570 มุ่งลดพื้นที่เผาไหม้ คุมเข้มแหล่งกำเนิดมลพิษ",
+     "url": "https://www.matichon.co.th/local/news_6003795",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-05T06:40:02Z"
+    }
+   ]
+  },
   {
    "id": "socialsec",
    "th": "ประกันสังคม",
@@ -36,20 +140,66 @@
    },
    "items": [
     {
-     "title": "‘จุลพันธ์’ เซ็นแต่งตั้งบอร์ดประกันสังคม14 คน มีผลทันที ถกนัดแรก8 ธ.ค. กกต.ยกคำร้องค้าน‘จตุรงค์’",
-     "url": "https://www.matichon.co.th/politics/news_6003394",
+     "title": "ประกาศแล้ว กฎกระทรวงฉบับใหม่ บำนาญชราภาพสูตร CARE มีผล 1 ก.ย.70",
+     "url": "https://www.matichon.co.th/politics/news_6003850",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-04T14:33:01Z"
+     "date": "2026-12-05T07:10:23Z"
     },
     {
-     "title": "เช็กนโยบาย “7 วันแรก” จากทีมประกันสังคมก้าวหน้า ก่อนการนัดประชุมบอร์ด 8 ธ.ค.นี้",
-     "url": "https://www.prachachat.net/politics/news-2107172",
+     "title": "เสนอปฏิรูป ‘ประกันสังคม’ มีอิสระการบริหารงานบุคลากร-การเงิน-ลงทุนภายใต้กรอบกฎหมาย",
+     "url": "https://www.dailynews.co.th/news/6416407/",
+     "lang": "th",
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-05T07:10:21Z"
+    }
+   ]
+  },
+  {
+   "id": "rice",
+   "th": "ข้าวและชาวนา",
+   "en": "Rice and rice farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/rice",
+    "credit": "Eerin25",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
+    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
+    "alt_en": "Green rice paddies with a bamboo walkway"
+   },
+   "outlets": 2,
+   "count": 2,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 36,
+    "date": "2026-10-26",
+    "url": "agriculture/2569/#read-36"
+   },
+   "items": [
+    {
+     "title": "สนค. แนะปรับแผนรายกลุ่ม ตามราคาข้าว รับนโยบาย New Rice Economy",
+     "url": "https://www.matichon.co.th/economy/news_6003798",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-05T06:40:01Z"
+    },
+    {
+     "title": "สนค.ผ่าราคาข้าวไทย 5 กลุ่ม ชูหอมมะลิแกร่งสุด แนะปรับกลยุทธ์รับ New Rice Economy",
+     "url": "https://www.prachachat.net/economic/news-2107401",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-04T10:38:19Z"
+     "date": "2026-12-05T02:58:26Z"
     }
    ]
   },
@@ -86,12 +236,12 @@
    },
    "items": [
     {
-     "title": "กันจอมพลัง งัดหนังสือราชการ สวนกลับ ‘กองทัพบก’ หลังโฆษกบอกไม่เคยขอจัดซื้อกล้องให้",
-     "url": "https://www.matichon.co.th/politics/news_6003271",
+     "title": "กองทัพอากาศผนึกกำลังชมรม พสบ.ทอ.จัดกิจกรรมเครือข่ายประชาสัมพันธ์โครงการสร้างพระมหาธาตุเจดีย์ องค์ที่ 3",
+     "url": "https://www.matichon.co.th/publicize/news_6003721",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-04T12:07:45Z"
+     "date": "2026-12-05T05:23:45Z"
     },
     {
      "title": "BTS' Jin thanks fans in heartfelt letter as ARMYs celebrate his 34th birthday in Bangkok",
@@ -100,128 +250,6 @@
      "outlet_th": "ซีเอ็นเอ",
      "outlet_en": "CNA",
      "date": "2026-12-04T05:06:00Z"
-    }
-   ]
-  },
-  {
-   "id": "labour",
-   "th": "แรงงาน",
-   "en": "Labour",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/labour",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-    "lic": "CC BY 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
-    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
-    "alt_en": "A car assembly line"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 31,
-    "date": "2026-11-19",
-    "url": "labour/2569/#read-31"
-   },
-   "items": [
-    {
-     "title": "อุตฯ ปลดล็อกศักยภาพชิ้นส่วนยานยนต์ไทย 80% ป้อนห่วงโซ่ EV ดันมูลค่าเพิ่ม มอบ ‘ดีพร้อม’ ปั้นแรงงานทักษะสูง",
-     "url": "https://www.matichon.co.th/economy/news_6003486",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-04T19:45:51Z"
-    }
-   ]
-  },
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "military/2569/sub-holistic.html#read-20"
-   },
-   "items": [
-    {
-     "title": "เปิดผลเจรจาไทย-เมียนมา ปมแม่น้ำกก ตั้งจุดตรวจน้ำ 6 แห่ง เมียนมาปัดปิดเหมือง",
-     "url": "https://www.prachachat.net/news/news-2107316",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-04T15:39:54Z"
-    }
-   ]
-  },
-  {
-   "id": "civilservice",
-   "th": "ระบบราชการและข้าราชการ",
-   "en": "Government services and civil servants",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/civilservice",
-    "credit": "Per Meistrup",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
-    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
-    "alt_en": "Aerial view of Bangkok"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
-    "en": "Subcommittee on Public Administration and Civil Service Development",
-    "url": "committee-archive-2569/sub-dev.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": {
-    "n": 17,
-    "date": "2026-11-25",
-    "url": "committee-archive-2569/sub-dev.html#read-17"
-   },
-   "items": [
-    {
-     "title": "อ้างรีบไปประชุมกับนายอำเภอ ข้าราชการเกษียณซิ่ง Mustang GT เร็ว 163 กม./ชม. แหกด่านที่หัวหิน",
-     "url": "https://www.matichon.co.th/region/news_6003387",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-04T14:12:10Z"
     }
    ]
   }
