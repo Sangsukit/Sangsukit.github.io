@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=HcdkerTjPFHtgcwP_Jk"
    }
   ],
-  "media": {},
+  "media": {
+   "videos": [
+    {
+     "src": "media/sub-elderly-v27pre.mp4",
+     "poster": "img/poster-sub-elderly-27pre.jpg",
+     "vtt": "media/sub-elderly-v27pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:06",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "elderly-27p",
+     "size": 5085784
+    }
+   ],
+   "video": {
+    "src": "media/sub-elderly-v27pre.mp4",
+    "poster": "img/poster-sub-elderly-27pre.jpg",
+    "vtt": "media/sub-elderly-v27pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:06",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "elderly-27p",
+    "size": 5085784
+   }
+  },
   "chair": "",
   "chair_role": "",
   "headline": "กองทุนผู้สูงอายุ ร่างรายงานการศึกษา และคนไร้บ้านและคนขอทาน",
