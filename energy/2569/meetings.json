@@ -1,5 +1,46 @@
 [
  {
+  "n": 54,
+  "date": "2026-12-15",
+  "time": "15.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=w9Enfdh0PfRtp6Ard700x_JXCXCz5LT7C_YEiEAL9AZpqfoIQG5i_zGvGnBXj1rIbK2SpwdWEDB68Dj-9LPxO_uoqB_zWSTZJmNGlQ_aXb-Lu6SV7CToRQFc93mu6QPb3GWIjcSJMEGyq7stfXiySR5bh8K5PtstyAB6GA==&ref=11309804"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=7goxvk6Zva_Y8dpgT5w"
+   }
+  ],
+  "chair": "นายพรเพิ่ม ทองศรี",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "upcoming": true,
+  "headline": "ความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน",
+  "summary": "การประชุมวันอังคารที่ 15 ธันวาคม 2569 เวลา 15.00–17.00 น. ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา วาระคือพิจารณาความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน ตามหนังสือนัดประชุม สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "ความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "คณะอนุกรรมาธิการ",
+   "วาระการประชุม"
+  ],
+  "places": [
+   "อาคารรัฐสภา"
+  ],
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 53,
   "date": "2026-12-01",
   "time": "15.00",
