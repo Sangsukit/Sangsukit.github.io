@@ -1,5 +1,47 @@
 [
  {
+  "n": 8,
+  "date": "2026-12-09",
+  "time": "09.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 328 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5LzpCB9mQMI7RQ6baraJ-OpG0qUyWt2Y9xowEJ0YGczsVXv7rJDUvVxgVRUACCjHmRXl7obNjPWEaCCuo2x8rxLn8JvKFH8OOuQBdOpf9W1jR2YvIS74xccEKz1brCez9oTQjMONa52CttSHbgnmO_EHjVo_7U86T912CA==&ref=11328433"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ZBwfxKWS-kV0rz7cRK8"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "โอกาสทางเศรษฐกิจ การจ้างงาน และวิถีชีวิตชุมชนชายฝั่งอันดามัน กับการพัฒนาท่าเรืออัจฉริยะ",
+  "summary": "นัดประชุมวันพุธที่ 9 ธันวาคม 2569 เวลา 09.30 น. ห้องประชุมกรรมาธิการ CA 328 อาคารรัฐสภา วาระคือการพิจารณาศึกษาโอกาสทางเศรษฐกิจและการจ้างงานของคนในพื้นที่ ผลกระทบต่อการประกอบอาชีพและวิถีชีวิตของชุมชนชายฝั่งอันดามันจากการพัฒนาท่าเรือน้ำลึกเชิงพาณิชย์สู่ท่าเรืออัจฉริยะ (Smart Port) และการเชื่อมโยงระบบขนส่งและโลจิสติกส์ รวมทั้งแนวทางส่งเสริมการมีส่วนร่วมของประชาชนและผู้ประกอบการท้องถิ่นให้ได้รับประโยชน์จากการพัฒนา โดยเชิญผู้แทนสมาคมและมูลนิธิที่เกี่ยวข้องในพื้นที่ภาคใต้และด้านทะเล มาร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "โอกาสทางเศรษฐกิจและการจ้างงานของคนในพื้นที่ ผลกระทบต่ออาชีพและวิถีชีวิตชุมชนชายฝั่งอันดามัน และการมีส่วนร่วมของประชาชนและผู้ประกอบการท้องถิ่น",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "ท่าเรือน้ำลึก",
+   "อันดามัน",
+   "ชุมชนชายฝั่ง",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 328 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 7,
   "date": "2026-12-03",
   "time": "09.30",
@@ -7,15 +49,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ALbW7Kn08lb53sjZ8TC_signVvtK-_abUzciuEutFkEK1DjzGJIMLwfTFWsiO48FDuQVhI1IecykyG7CDUbfTqsyu1OWFsUj-Vg1iTg1NWeMcfmyKZsGcb3cl1DMa1FSnFA-jsi16NEtI8CMkGivy8yl3IyDShZ52n9cQw==&ref=11284271"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5jpwk3neOE9QgdNNLpE5qpvdSMUW7BL2Yirx9WMyf-YlzRzbE18b_2hoZ2An9qn9DhwpVdqHFbeGJnQQy0jXmoPOTIZZ8XVgBfEevvmUe4-yonVWM1nJNLlQGJlHozVXYXaPLhgKvNW7sYS4jO5njqtZqx5g_QC1UYgTAw==&ref=11284271"
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6nu4VUToWQHpMg9Xy0t9ZlR7uggYz5cb70Y8SRHLpWLAkNO2JF8TcOVOulSwQX7SFW3_afhXXvmkQ_6-SlfSOZqAknSg5vFks7Pd7irVXpptsJXz0Zytk6zWeK5P72YMp-gNyA04lCv8DtgS9Lv97q7CeBTQVZu6c2a-MQ==&ref=11299855"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=UaqUkP9yPtSiH_4QyWX-mTJwzh3At19S4yK8IS_03xn0I1Mc_4dgZERTBup3Px3kno43bMosq8HhcLGq6N4d5J2Gyo3wmvLWBGjjhHSn-VKEt7P5EDkQ6ao4EiR3xi9Hz40ln_ne93vabI_2-k5KbJZI8TQdCzUh183xdQ==&ref=11299855"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=G-hOxCmA9wtiQEY7vUE"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=k8dckuTfeuyhDUgFImI"
    }
   ],
   "media": {
@@ -62,13 +104,7 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 427 ชั้น 4 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 6,

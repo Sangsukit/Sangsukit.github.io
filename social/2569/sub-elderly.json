@@ -1,5 +1,57 @@
 [
  {
+  "n": 27,
+  "date": "2026-12-09",
+  "time": "10.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 335 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j3rjIZbAdJEf8mjFAuf7tkJgecMx-25bB9osp6itE19yvuD_rLZRIRivhDucsySt7aWIhRaMc4nvnJCQDMWjCHdO8xZZK6J2RJguk0dFem2sDWkpFBy_Vpb3uyLMQM_EEJQ5aEmzEAb2PtM8YW2_S7WJrHw47q4Ag9Wn8g==&ref=11315982"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=HcdkerTjPFHtgcwP_Jk"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "กองทุนผู้สูงอายุ ร่างรายงานการศึกษา และคนไร้บ้านและคนขอทาน",
+  "summary": "นัดประชุมวันพุธที่ 9 ธันวาคม 2569 เวลา 10.00 น. ห้องประชุมกรรมาธิการ CA 335 อาคารรัฐสภา วาระคือการพิจารณาญัตติของสมาชิกวุฒิสภาเรื่องแนวทางการปฏิรูปการบริหารและระบบการเงินของกองทุนผู้สูงอายุ ร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ และการดำเนินงานเกี่ยวกับคนไร้บ้านและคนขอทาน โดยเชิญผู้แทนสำนักงานกองทุนสนับสนุนการสร้างเสริมสุขภาพ มาร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "ญัตติเรื่องแนวทางการปฏิรูปการบริหารและระบบการเงินของกองทุนผู้สูงอายุ",
+    "วาระที่ 3",
+    "sub"
+   ],
+   [
+    "ร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3",
+    "sub"
+   ],
+   [
+    "การดำเนินงานเกี่ยวกับคนไร้บ้านและคนขอทาน",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "ผู้สูงอายุ",
+   "กองทุนผู้สูงอายุ",
+   "คนไร้บ้าน",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 335 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 26,
   "date": "2026-11-25",
   "time": "10.00",
@@ -7,12 +59,11 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=cEVPSyf8b3WrP2JJcN9WPVysxy8OGLQg8JuaicZU1bQ_zNfdO2fziMW4X1TIo7jCUX2_biAq74bj-62wV7jsQb_KqAzxsFsuNkjotkC8BBprx_G61sTJXtRIAaQ1_aip77x9SQ8OPvllASDoiTyTikafIFkwAGzamUbhDw==&ref=11226520",
-    "size": 107074
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5ClYk-qsszP_R74_RAuYsApOm_u6IH7NbfrPJKzxWsF0DPbaDxcruO549duAmebZ9S0oio15XQqJShkuBDFIY_qZA7EEFcjpQuLR7bCMSFlkP_xl7Y5WfPm83D8oad5BBU4AHS6l8fDnirEsWxgtfjtA1mcQC1ZHb3ME6A==&ref=11226520"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=X5y4FfZQxXsTZEwVybY"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=tOXhqhO3cfcYTIhd43c"
    }
   ],
   "media": {
@@ -69,13 +120,7 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุม 302 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 25,

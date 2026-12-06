@@ -1,5 +1,49 @@
 [
  {
+  "n": 39,
+  "date": "2026-12-17",
+  "time": "09.00",
+  "room": "",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ikp5xzw_zkxuuy2BcZXb95muXl8a4I-ISxexpgmhuq1mBk5YL-yzXkqHGeQidCNbInvZWlLB-lnTtyjqilrSsEY282Q0BILZTUDlDdd8Fy4rZUiQ4FquoC8rtOyv6bSFzu3RIYH2Z9tUClxJW1551yXJ4L6qRHhbujMbaQ==&ref=11324841"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=zQ40uzJI-on-K4n0RYs"
+   }
+  ],
+  "media": {},
+  "chair": "นายป.ไท มนตรี",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "upcoming": true,
+  "headline": "สรุปโครงการเทิดพระเกียรติพ่อของแผ่นดิน และเตรียมลงพื้นที่เชียงใหม่ ลำปาง และลำพูน",
+  "summary": "การประชุมวันพฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 09.00 น. ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ ตามหนังสือนัดประชุม วาระคือการพิจารณาสรุปผลการจัดโครงการเทิดพระเกียรติพ่อของแผ่นดิน เนื่องในวันชาติและวันพ่อแห่งชาติ ประจำปี 2569 และการเตรียมการลงพื้นที่ติดตามการขับเคลื่อนการพัฒนาสังคมและคุณภาพชีวิตประชาชนอย่างยั่งยืน ในจังหวัดเชียงใหม่ ลำปาง และลำพูน ระหว่างวันที่ 14–16 มกราคม 2570 การประชุมครั้งนี้มีการประชุมผ่านสื่ออิเล็กทรอนิกส์อีกทางหนึ่งด้วย เพื่อลดการเดินทาง ตามมาตรการด้านพลังงาน บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "สรุปผลการจัดโครงการเทิดพระเกียรติพ่อของแผ่นดิน เนื่องในวันชาติและวันพ่อแห่งชาติ ประจำปี 2569",
+    "วาระที่ 3.1",
+    "other"
+   ],
+   [
+    "เตรียมการลงพื้นที่ติดตามการขับเคลื่อนการพัฒนาสังคมและคุณภาพชีวิตประชาชนอย่างยั่งยืน จังหวัดเชียงใหม่ ลำปาง และลำพูน",
+    "วาระที่ 3.2",
+    "visit"
+   ]
+  ],
+  "tags": [
+   "วันพ่อ",
+   "ลงพื้นที่",
+   "วาระการประชุม"
+  ],
+  "places": [
+   "เชียงใหม่",
+   "ลำปาง",
+   "ลำพูน"
+  ]
+ },
+ {
   "n": 38,
   "date": "2026-12-03",
   "time": "09.00",
@@ -36,12 +80,11 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GyUcZXz2xjlafyk_yK1eAfsuy4g-Y0tjkHqKkG2V_au5MZfq2mp6Acxk7rqwagXPXqfJ3UXKDU3mMl7OVlkep2mrnvUZ0GQEPmgXDhIz-CXP2XWl0kgCpzpFBgnvoPx9Xx0--qoex93FKCjEkp-JvVBS8MpUO4_lwaNkjQ==&ref=11225916",
-    "size": 128408
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=f78phRtY6TF-W_G3RTWHPrvsbNFyK2c1476rVXB6cWsfje0O8xFtcpoU2HlCIWd3APIACvlfilJ_pQjJ8OpVOCpOeV0rhXxcSDUYmNIqFzb6Zod4xOpmUhyHjfIKLWd8RZ50OF_3npQ2Wy9zPg8GppZVp3hIqiuU3nntjg==&ref=11225916"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=BndybG7stqfQiSurUiI"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=skmqxUGfUkIUOEWSI4M"
    }
   ],
   "media": {
