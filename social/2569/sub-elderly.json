@@ -17,7 +17,7 @@
   "media": {
    "videos": [
     {
-     "src": "media/sub-elderly-v27pre.mp4",
+     "src": "/video-2/social/2569/media/sub-elderly-v27pre.mp4",
      "poster": "img/poster-sub-elderly-27pre.jpg",
      "vtt": "media/sub-elderly-v27pre.th.vtt",
      "kind": "pre",
@@ -29,7 +29,7 @@
     }
    ],
    "video": {
-    "src": "media/sub-elderly-v27pre.mp4",
+    "src": "/video-2/social/2569/media/sub-elderly-v27pre.mp4",
     "poster": "img/poster-sub-elderly-27pre.jpg",
     "vtt": "media/sub-elderly-v27pre.th.vtt",
     "kind": "pre",
