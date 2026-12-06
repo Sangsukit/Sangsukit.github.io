@@ -1,5 +1,22 @@
 [
  {
+  "n": 12,
+  "date": "2026-12-08",
+  "cancelled": true,
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XDY7DDjkgvD63FRz8fhAXvfj1wCSlDc4rEGlKNbKFfY-CEBdQB40x1eUGIh9bV8YS6dHOPuSAKCaVhYliiFQ3Rk92Drod6tD_QGWjkLIJ6RkshVcsE6uWN7UTiCSWDgPeavF4-mqxZa2CiKObY2610DPL_V2BhZRDjxubw==&ref=11283810"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=toDWnZ_Z_aA-MzBSCc3arxMbas8jOtUW99C51VCTdOu8zyOcjGdDzOqmJ9Rm0Si-XjJ9kvrE0wisw-L2cOWe2zX2YitZPXqa9StEu7XdRjHJcAAd0Ah5eQ-PxCMkPWvTfj7pwDL7G8yLAke3HgOtX3nSRERrI3uBjxJz0Q==&ref=11284701"
+   }
+  ],
+  "time": "",
+  "room": ""
+ },
+ {
   "n": 11,
   "date": "2026-11-03",
   "time": "13.00",

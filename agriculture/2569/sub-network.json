@@ -2,49 +2,150 @@
  {
   "n": 12,
   "date": "2026-11-04",
-  "time": "",
-  "room": "",
+  "time": "09.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 328 ชั้น 3 อาคารรัฐสภา",
   "docs": [
    {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7fMEYz2HqkRmPZgrmDQPGSLAoQ0bTum0hbCAfkiuDG3476SdqeRdyEt2nYc18PJutdU1i2w2PxpMLQkQ_cMmkeehL9P1f1OD7gUU8Vy7a3sREEstM3V4jdpJIwpUwRDDjv0kShg4xH8BmfTsf0R09ryOULdKc3vzieFHfQ==&ref=11279409"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v_08EuvpOWtvK-pemAgeomJPVW8kkHBEybOGT0TovCcUnosxwAKowU8cFth33BAiRSRUsc5o62udd4pNSB3eRXDKRKNXqyOFm1npTJ_0kuI2AsM0GF7KO0hwnqTXeOV9PRFTbBhT2phdnWA8-Jmd32fVCO9B_QD_zBFHhA==&ref=11279412"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=1tOoNbNTwMjBaWnsYwM"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4mGryRJG5uujFODRr_o"
    }
   ],
-  "media": {},
-  "chair": "",
-  "chair_role": "",
-  "headline": "การประชุมครั้งที่ 12/2569",
-  "summary": "เว็บไซต์วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ เปิดอ่านหนังสือนัดประชุมและระเบียบวาระได้จากหน้ารายละเอียด",
-  "items": [],
-  "tags": [],
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-network-v12.mp4",
+    "poster": "img/poster-sub-network-12.jpg",
+    "vtt": "media/sub-network-v12.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:46",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "network-12",
+    "size": 6740918
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-network-v12.mp4",
+     "poster": "img/poster-sub-network-12.jpg",
+     "vtt": "media/sub-network-v12.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:46",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "network-12",
+     "size": 6740918
+    }
+   ]
+  },
+  "chair": "นายชูชีพ เอื้อการณ์",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "ปรับร่างรายงานการศึกษา: ความมั่นคงด้านอาหาร กลไก EEC และ BOI และข้อเสนอแนะเชิงนโยบาย 4 ด้าน",
+  "summary": "ที่ประชุมพิจารณาร่างรายงานการพิจารณาศึกษาที่ฝ่ายเลขานุการแก้ไขตามข้อสังเกตของการประชุมเมื่อวันที่ 21 ต.ค. 2569 บทที่ 2 เพิ่มแนวคิดเศรษฐกิจพอเพียง โดยให้ความมั่นคงด้านอาหารเป็นพื้นฐานของการพัฒนาภาคการเกษตร และเพิ่มกฎหมายที่เกี่ยวข้อง ได้แก่ พระราชบัญญัติการผังเมือง พ.ศ. 2562 พระราชบัญญัติเศรษฐกิจการเกษตร พ.ศ. 2522 พระราชบัญญัติเขตพัฒนาพิเศษภาคตะวันออก พ.ศ. 2561 และพระราชบัญญัติองค์การมหาชน พ.ศ. 2542 บทที่ 3 เพิ่มข้อมูลกลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI) เพื่อศึกษาการนำมาตรการส่งเสริมการลงทุนที่มีอยู่มาใช้ร่วมกัน บทที่ 5 มีข้อเสนอแนะเชิงนโยบาย 4 ด้าน คือ กฎหมายและการปรับปรุงกลไกภาครัฐ รูปแบบการบริหารจัดการและความร่วมมือระหว่างภาครัฐและภาคเอกชน การพัฒนาเกษตรกรเศรษฐกิจฐานรากและเขตการผลิตตามศักยภาพพื้นที่ และการวิจัย นวัตกรรม การสร้างมูลค่าเพิ่ม และโครงการนำร่อง ที่ประชุมมีข้อสังเกตว่าข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบและแนวทางดำเนินการให้ชัดเจน เพื่อให้ขับเคลื่อนและติดตามผลได้",
+  "items": [
+   [
+    "บทที่ 2: แนวคิดเศรษฐกิจพอเพียงและความมั่นคงด้านอาหาร และกฎหมายที่เกี่ยวข้อง 4 ฉบับ",
+    "พิจารณา",
+    "law"
+   ],
+   [
+    "บทที่ 3: กลไกการบริหารงานของเขตพัฒนาพิเศษภาคตะวันออก (EEC) และสำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI)",
+    "พิจารณา",
+    "other"
+   ],
+   [
+    "บทที่ 5: ข้อเสนอแนะเชิงนโยบาย 4 ด้าน และข้อเสนอต่อคณะรัฐมนตรีควรระบุหน่วยงานผู้รับผิดชอบให้ชัดเจน",
+    "พิจารณา",
+    "other"
+   ]
+  ],
+  "tags": [
+   "รายงานการศึกษา",
+   "ความมั่นคงทางอาหาร",
+   "การลงทุน",
+   "ข้อเสนอเชิงนโยบาย"
+  ],
   "places": [],
-  "pending": true,
   "upcoming": false
  },
  {
   "n": 11,
   "date": "2026-10-21",
-  "time": "",
-  "room": "",
+  "time": "09.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 434 ชั้น 4 อาคารรัฐสภา",
   "docs": [
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=12J-cdIAvjSGQRi90KjM2osGo-oAn_3nNw6A9nm5istnYKkWMzKvhTp8k_saaRUAvDymSygtYhGDFnpo1u30gtg6kIGdnrmCJb_WTMt8d0WUwk0VT7VdefNkry0W-s_b-XfsS-_JHLTJUOKZ_8h_WnCnA6AgtQnQStf6hA==&ref=11009492"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bo7oXmDQBn-n4CnH-AzdajfgbzUf5Mv-lGOMsQDCPco_DBYfKtlkOMYTPJKArpiECYHwWJpbt08DRB3jM5eNkqKf_Jgsc0xmkRv-rQ1ak6ryFbstkD6u-GRtieeytRy8w6OIBqeHASOXr3Pf_U_VDpdE0eTA659s9Sg_2Q==&ref=11009492"
+   },
+   {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JnoKjd6BlLjmSy8b0yoBPO4_9o7Ct25xhTTqk7ac4YAO_9Eab75NDEU2wA255DzKRpZNePCkxcRFcSaPjMMeG2fuyPfJh01Uanrgmmv6iFrukBTHMUTIAMEUGLXX6bretCh7xPkahXXNM6-FgL7DHaqeZtpjHNXgvMRdMg==&ref=11279369"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=MLy45c4LOzYgMTmT613ABfwm3U17W_dBlmOTR9oPlTNH4h5Qddc6yymIHS94N28c-dWJbvRN9oGoVT65LnjuR_yxGhs9ystnS1e4ylCQslC75nYNOoe3Lo2CZEBP8Ib2cZU9Ov-ht26LbFUaka34jk5CFNzElMCBWED8hg==&ref=11279406"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=lTebugCdgsBNF0slSpc"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb1sUbpsR4GS4CfP0dc"
    }
   ],
-  "media": {},
-  "chair": "",
-  "chair_role": "",
-  "headline": "การประชุมครั้งที่ 11/2569",
-  "summary": "เว็บไซต์วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ เปิดอ่านหนังสือนัดประชุมและระเบียบวาระได้จากหน้ารายละเอียด",
-  "items": [],
-  "tags": [],
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-network-v11.mp4",
+    "poster": "img/poster-sub-network-11.jpg",
+    "vtt": "media/sub-network-v11.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:36",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "network-11",
+    "size": 6319560
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-network-v11.mp4",
+     "poster": "img/poster-sub-network-11.jpg",
+     "vtt": "media/sub-network-v11.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:36",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "network-11",
+     "size": 6319560
+    }
+   ]
+  },
+  "chair": "นายชูชีพ เอื้อการณ์",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "ร่างรายงานการศึกษา: เสนอกฎหมายเฉพาะสำหรับเขตอุตสาหกรรมการเกษตร และเพิ่มเรื่องฮาลาลกับคาร์บอนเครดิต",
+  "summary": "ที่ประชุมพิจารณาร่างรายงานผลการพิจารณาศึกษา เรื่อง เครือข่ายระบบเกษตรครบวงจรตามมาตรฐานสากล เพื่อสิ่งแวดล้อมและความยั่งยืน ซึ่งแบ่งเป็น 5 บท และมีข้อสังเกตเพิ่มเติม ได้แก่ ควรจัดทำร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร เพื่อให้บริหารจัดการได้คล่องตัว ควรเพิ่มเนื้อหากฎหมายให้ครอบคลุมเรื่องยาและเวชภัณฑ์ เพื่อให้ครอบคลุมตลอดห่วงโซ่การผลิต และควรเพิ่มเนื้อหาเรื่องมาตรฐานฮาลาลและคาร์บอนเครดิต ส่วนข้อเสนอแนะ ได้แก่ นำหลักปรัชญาของเศรษฐกิจพอเพียงมาประยุกต์ใช้ โดยให้ความสำคัญกับการแก้ไขปัญหาหนี้สินครัวเรือนของเกษตรกร ให้ภาครัฐและภาคเอกชนร่วมลงทุน โดยภาคเอกชนมีบทบาทหลักในการบริหารจัดการ และภาครัฐสนับสนุนโครงสร้างพื้นฐาน เช่น งบประมาณและพื้นที่ และจัดทำแผนการดำเนินงาน (Roadmap) ที่กำหนดเป้าหมาย ขั้นตอน พื้นที่ และสินค้าเกษตรที่เป็นจุดเด่น พร้อมติดตามและประเมินผลหลังดำเนินโครงการ",
+  "items": [
+   [
+    "ร่างรายงานผลการพิจารณาศึกษา (5 บท): ข้อสังเกต 4 ข้อ ได้แก่ ร่างกฎหมายเฉพาะสำหรับการจัดตั้งเขตอุตสาหกรรมการเกษตรมูลค่าเพิ่มครบวงจร ยาและเวชภัณฑ์ มาตรฐานฮาลาล และคาร์บอนเครดิต",
+    "พิจารณา",
+    "other"
+   ],
+   [
+    "ข้อเสนอแนะ 3 ข้อ: ปรัชญาของเศรษฐกิจพอเพียงกับการแก้หนี้สินครัวเรือนเกษตรกร ความร่วมมือลงทุนระหว่างภาครัฐกับภาคเอกชน และแผนการดำเนินงาน (Roadmap) พร้อมการติดตามประเมินผล",
+    "พิจารณา",
+    "other"
+   ]
+  ],
+  "tags": [
+   "รายงานการศึกษา",
+   "อุตสาหกรรมการเกษตร",
+   "ฮาลาล",
+   "คาร์บอนเครดิต"
+  ],
   "places": [],
-  "pending": true,
   "upcoming": false
  },
  {

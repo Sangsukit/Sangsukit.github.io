@@ -1,5 +1,70 @@
 [
  {
+  "n": 32,
+  "date": "2026-12-09",
+  "time": "10.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qAS_-mQyRwsqG5wvX0R7lH6cQQ3ciLV3V-1nxcTsXqvvBqiO3EBwlQSDvVxTYzKOhpuasINUDKFzV2QQvn-1mW3AzxyU8EJwsb-rg73Gie3psY79KGnQq1GSU48PWHdr3uACuj7YKYU83mBH8GZvEQAc6MTMMZAg9SZE6g==&ref=11284504"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=xoOpsRmBSdoDC5PpsdI"
+   }
+  ],
+  "media": {
+   "video": {
+    "src": "/video-2/foreign/2569/media/sub-sdg-v32pre.mp4",
+    "poster": "img/poster-sub-sdg-32pre.jpg",
+    "vtt": "media/sub-sdg-v32pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:37",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "sdg-32p",
+    "size": 6055965
+   },
+   "videos": [
+    {
+     "src": "/video-2/foreign/2569/media/sub-sdg-v32pre.mp4",
+     "poster": "img/poster-sub-sdg-32pre.jpg",
+     "vtt": "media/sub-sdg-v32pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:37",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "sdg-32p",
+     "size": 6055965
+    }
+   ]
+  },
+  "chair": "",
+  "chair_role": "",
+  "headline": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
+  "summary": "นัดประชุมวันพุธที่ 9 ธันวาคม 2569 เวลา 10.00 น. ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา วาระคือการรับรองบันทึกการประชุมครั้งก่อน และการพิจารณาและติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "พิจารณาและติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "SDGs",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 31,
   "date": "2026-11-25",
   "time": "10.00",
@@ -7,17 +72,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rwN9vFyjNVvzABOLtpB13i0Zah883h0GeobhrGazN4YtSmV6z6kgzFZoAHF_dKuxRrPQ6Wtih1YkKqFFlM5PB_bQc_U-uIYJ_qNQceu6J3SM871zizACentBZUJACo0J4UgF_CS3TKkeph_9FQw87Ekn7Ya-Bn7ZbjVMFQ==&ref=11226568",
-    "size": 191408
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=npRKByunMFRH7vCfnTnPNXqQigf3ZZqO5Gr3UyB3WtZTWNEOKVYliUauPnpobey-swT0GSNO12mX9rpK8F4Y3sS8AOXvBif-tpXqvSxBXt-_LnQbJ1PTM3a3UR3khznxstNiUp8-vX78aHPztE9iYJtcB9fTWkOONcQ7Yg==&ref=11226568"
    },
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=8tB1DUVFwE4puY2YHWQ_NZgGRy-HhcgaURaUQIZzG0hEqlPUS_KGWaA2Jh858kHVAzzpoLFLYFwvhNSYzpuLwXAuUUeVyBBHBsL6DQUqrOoqQGqZ7WnsT9th5RktKKr3kILfVOf6ADOrGlEjNcDlnsUEUJJ5vuciN6Wdsw==&ref=11226576",
-    "size": 191408
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=8xCbYpFrW0xB72Nf72d80Nzf8HX9fTJs642VlhGhFIJgF7WZ6ajmwVhg-vxJoOXBg14Se1MDBXxSpLv_hqmUHf_NhdGlWQJb5njdcVtaJ6OswavG-djtBSmFNNQQsfCi_ZwIcu9eTluibh62oNQOWx0Yq01Qy3QZ_LoG6g==&ref=11226576"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=8vylXWmSJET4Zx5em_s"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=XcOqhde5Lg8HNNGV5C8"
    }
   ],
   "media": {
@@ -64,13 +127,7 @@
    "วาระการประชุม"
   ],
   "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 320 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 30,

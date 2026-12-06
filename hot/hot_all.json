@@ -1,63 +1,63 @@
 {
- "updated": "2026-11-29T17:59:09Z",
- "feeds_ok": 12,
+ "updated": "2026-12-06T18:00:21Z",
+ "feeds_ok": 14,
  "window_h": 72,
  "topics": [
   {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
    "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
-   "count": 3,
+   "count": 4,
    "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
    },
    "meeting": {
-    "n": 11,
-    "date": "2026-11-12",
-    "url": "committee-archive-2569/sub-disaster.html#read-11"
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
    },
    "items": [
     {
-     "title": "ภาคใต้ฝนตกหนัก ฝนสะสมเกิน 150 มม. กรมธรณีเตือนทั้ง 14 จังหวัด ระวังดินถล่ม-น้ำป่า จนถึง 30 พ.ย.",
-     "url": "https://www.matichon.co.th/local/news_5995398",
+     "title": "อนุสรณ์ เตือนรัฐบาล เร่งลงทุนความมั่นคงปลอดภัยทางไซเบอร์ 4 มิติ",
+     "url": "https://www.matichon.co.th/politics/news_6005083",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-29T13:39:28Z"
+     "date": "2026-12-06T12:58:01Z"
     },
     {
-     "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
-     "url": "https://www.matichon.co.th/region/news_5995197",
+     "title": "ราคา Bitcoin ร่วงหนัก! เซ่นภัยไซเบอร์ยุคควอนตัม NSA ผนึกบิ๊กเทคฯ เตือนเร่งยกระดับความปลอดภัย",
+     "url": "https://www.thairath.co.th/money/investment/digital_assets/2976298",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-29T10:21:01Z"
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-04T03:49:33Z"
     },
     {
-     "title": "เตือนภัยสายทาสอย่าชะล่าใจ เลี้ยงระบบปิด ฉีดวัคซีนครบ โดนกัด ก็เสี่ยงติดเชื้อรุนแรง",
-     "url": "https://www.matichon.co.th/local/news_5995180",
+     "title": "ตร.ไซเบอร์ ทลายแก๊งเวียดนาม หลอกเหยื่อวิดีโอคอลโชว์ของลับ บันทึกภาพนำมาแบล๊กเมล์เรียกเงิน",
+     "url": "https://www.matichon.co.th/local/crime/news_6004913",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-29T10:05:57Z"
+     "date": "2026-12-06T10:28:11Z"
     }
    ]
   },
@@ -90,120 +90,70 @@
    },
    "items": [
     {
-     "title": "ชัชชาติ ผนึก ผู้ว่าฯนครนายก ลดเผาภาคเกษตร แก้ PM2.5 ตั้งแต่ต้นทาง ย้ำ ‘ไม่โทษเกษตรกร’",
-     "url": "https://www.matichon.co.th/local/news_5995147",
+     "title": "กยท.เฝ้าระวังโรคใบร่วงยางพาราภาคใต้ ฝนชุกเสี่ยงระบาดหนัก จัดสรรงบปี’70 ช่วยเหลือ 7 เขต",
+     "url": "https://www.prachachat.net/economic/news-2107606",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-29T09:42:21Z"
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T13:12:36Z"
     },
     {
-     "title": "โฆษกปชป. จี้รัฐแจงดีลสหรัฐฯ หวั่นเปิดเสรีข้าวโพด-หมู กระทบเกษตรกรเกือบล้าน คิดถึงคนไทยบ้างหรือไม่",
-     "url": "https://www.matichon.co.th/politics/news_5994556",
+     "title": "วราวุธ รับหนังสือ 4 องค์กรชาวไร่อ้อย ย้ำจ่ายเงินอ้อยสดครบ 120 บาท/ตัน เร่งก้อนแรก 51 บาท/ตัน ภายในสิ้นปี",
+     "url": "https://www.matichon.co.th/economy/news_6003820",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-29T02:20:14Z"
+     "date": "2026-12-04T08:33:42Z"
     },
     {
-     "title": "พณ.คงมาตรการนำเข้าข้าวโพดสัตว์ ปี70 ซื้อในประเทศ 3 ส่วน นำเข้า 1 ยืนโควต้าไม่เกินล้านตัน",
-     "url": "https://www.matichon.co.th/economy/news_5993050",
+     "title": "พาณิชย์ผนึก AWC เปิด 8 พิกัดขายลำไย เร่งระบายผลผลิตเดือน ธ.ค.",
+     "url": "https://www.prachachat.net/economic/news-2107598",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-27T10:10:25Z"
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T13:10:04Z"
     }
    ]
   },
   {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
    "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 1,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "military/2569/sub-holistic.html#read-20"
-   },
-   "items": [
-    {
-     "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
-     "url": "https://www.channelnewsasia.com/asia/thailand-ban-myanmar-export-chemicals-rare-earth-mining-6589501",
-     "lang": "en",
-     "outlet_th": "ซีเอ็นเอ",
-     "outlet_en": "CNA",
-     "date": "2026-11-28T13:23:00Z"
-    },
-    {
-     "title": "ค้าชายแดน-ผ่านแดน ต.ค. บวกแรง 61% สะสม 10 เดือน ทะลุ 2 ล้านล้าน พณ.ชี้เกินเป้าปี70 แล้ว",
-     "url": "https://www.matichon.co.th/economy/news_5993004",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-27T09:43:13Z"
-    }
-   ]
-  },
-  {
-   "id": "drought",
-   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
-   "en": "Drought and water for farms",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/drought",
-    "credit": "NASA image created by Jesse Allen",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
-    "alt_en": "Satellite image of drought in Southeast Asia"
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
-    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
-    "url": "agriculture/2569/sub-water.html"
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
    },
    "meeting": {
-    "n": 19,
-    "date": "2026-11-11",
-    "url": "agriculture/2569/sub-water.html#read-19"
+    "n": 11,
+    "date": "2026-11-12",
+    "url": "committee-archive-2569/sub-disaster.html#read-11"
    },
    "items": [
     {
-     "title": "ทส.เร่งของบเพิ่ม เจาะบ่อบาดาลอีก 13 บ่อ ดูแลคนแม่สาย หารือเมียนมาพรุ่งนี้ แก้มลพิษข้ามแดน",
-     "url": "https://www.matichon.co.th/local/news_5995380",
+     "title": "\"ชัชชาติ\" ติดตามสถานการณ์ฝุ่น PM 2.5 ใน กทม. จับตา 9-10 ธ.ค. ค่าฝุ่นอาจสูงขึ้น",
+     "url": "https://www.thairath.co.th/news/local/bangkok/2976699",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-29T13:18:40Z"
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-06T13:06:29Z"
     }
    ]
   },
@@ -240,12 +190,54 @@
    },
    "items": [
     {
-     "title": "สหรัฐฯ ไม่พอใจ ญี่ปุ่นเล็งจัดสรรงบกลาโหม 5 ปี ไม่ถึง 60 ล้านล้านเยน",
-     "url": "https://www.infoquest.co.th/2026/686913",
+     "title": "รมว.กลาโหมสหรัฐฯ หวังญี่ปุ่นเพิ่มงบฯ ทหาร ขณะจ่อเคาะแผน 5 ปี",
+     "url": "https://www.infoquest.co.th/2026/690474",
      "lang": "th",
      "outlet_th": "อินโฟเควสท์",
      "outlet_en": "InfoQuest",
-     "date": "2026-11-29T08:33:56Z"
+     "date": "2026-12-06T07:38:59Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "military/2569/sub-holistic.html#read-20"
+   },
+   "items": [
+    {
+     "title": "Border security tops Malaysia's agenda for Anwar-Anutin talks",
+     "url": "https://www.bangkokpost.com/thailand/general/3367444/border-security-tops-malaysias-agenda-for-anwaranutin-talks",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-12-06T06:18:00Z"
     }
    ]
   },
@@ -278,54 +270,50 @@
    },
    "items": [
     {
-     "title": "ค้าภายใน เปิดตลาดนัดข้าวเปลือกแม่สาย สร้างความมั่นใจไร้สารพิษ ปลื้มราคาทะลุตันละ 1 หมื่น",
-     "url": "https://www.matichon.co.th/economy/news_5994618",
+     "title": "สนค. แนะปรับแผนรายกลุ่ม ตามราคาข้าว รับนโยบาย New Rice Economy",
+     "url": "https://www.matichon.co.th/economy/news_6003798",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-29T03:27:50Z"
+     "date": "2026-12-05T06:40:01Z"
     }
    ]
   },
   {
-   "id": "livestock",
-   "th": "ปศุสัตว์และประมง",
-   "en": "Livestock and fisheries",
-   "icon": "cs-agri",
+   "id": "labour",
+   "th": "แรงงาน",
+   "en": "Labour",
+   "icon": "cs-labour",
    "photo": {
-    "src": "hot/img/livestock",
-    "credit": "Love Krittaya",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "alt_th": "วัวกินหญ้าในทุ่งนา",
-    "alt_en": "A cow grazing in a rice field"
+    "src": "hot/img/labour",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "lic": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
+    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
+    "alt_en": "A car assembly line"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
-    "en": "Subcommittee on Livestock and Fisheries Standards",
-    "url": "agriculture/2569/sub-livestock.html"
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
    },
-   "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
+   "parent": null,
    "meeting": {
-    "n": 7,
-    "date": "2026-07-15",
-    "url": "agriculture/2569/sub-livestock.html#read-7"
+    "n": 31,
+    "date": "2026-11-19",
+    "url": "labour/2569/#read-31"
    },
    "items": [
     {
-     "title": "คะตะลิสต์ x ทวีภัณฑ์ภูเก็ต ชูไข่ไก่ไร้กรง-สวัสดิภาพสัตว์ ปั้นเมืองอาหารยั่งยืน",
-     "url": "https://www.prachachat.net/sd/news-2103571",
+     "title": "อุตฯ ปลดล็อกศักยภาพชิ้นส่วนยานยนต์ไทย 80% ป้อนห่วงโซ่ EV ดันมูลค่าเพิ่ม มอบ ‘ดีพร้อม’ ปั้นแรงงานทักษะสูง",
+     "url": "https://www.matichon.co.th/economy/news_6003486",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-11-29T03:10:00Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-04T19:45:51Z"
     }
    ]
   }
