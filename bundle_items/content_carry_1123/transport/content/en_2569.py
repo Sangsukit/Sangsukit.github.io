@@ -134,6 +134,11 @@ EN[27] = dict(
  items=["Promoting small airlines and seaplanes: the secretariat to gather problems and suggestions to review laws, rules and fees",
         "Proposed ideas on investment models for the Thai Canal new city project: the Andaman deep-sea port subcommittee to study it further"])
 
+EN[28] = dict(
+ headline="Ways to promote small airlines to link the air transport network",
+ summary="Meeting on Tuesday 15 December 2569 at 13.00, Committee Meeting Room CA 326, 3rd floor, Parliament House, according to the meeting notice: the agenda is to study ways to promote small airlines to link the air transport network. The summary will be added after the Senate publishes the meeting summary.",
+ items=["Ways to promote small airlines to link the air transport network"])
+
 RESULTS = {"พิจารณา": "Considered", "พิจารณาศึกษา": "Under study", "รับทราบ": "Noted", "เห็นชอบ": "Approved",
            "วาระที่ 3.1": "Agenda item 3.1", "วาระที่ 3.2": "Agenda item 3.2",
            "วาระที่ 3.3": "Agenda item 3.3", "วาระที่ 3.4": "Agenda item 3.4"}

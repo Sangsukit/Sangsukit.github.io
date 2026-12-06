@@ -1,0 +1,10 @@
+{
+"{0} วาระ ตามหนังสือนัดประชุม: งานคณะอนุกรรมาธิการ {1}": "{0} agenda items in the meeting notice: subcommittee work {1}",
+"{0} วาระ ตามหนังสือนัดประชุม: วาระอื่น {1} · ลงพื้นที่/ศึกษาดูงาน {2}": "{0} agenda items in the meeting notice: other agenda items {1} · site / study visits {2}",
+"การประชุมครั้งก่อนหน้า · ครั้งที่ {0} · {1} ธ.ค. {2}": "Previous meeting · No. {0} · {1} December {2|ce}",
+"วันพฤหัสบดีที่ {0} ธันวาคม {1} เวลา {2} น.": "Thursday {0} December {1|ce} at {2} hrs",
+"วันพุธที่ {0} ธันวาคม {1} เวลา {2} น. · ห้องประชุมกรรมาธิการ CA {3} ชั้น {4} อาคารรัฐสภา": "Wednesday {0} December {1|ce} at {2} hrs · Committee meeting room CA {3}, floor {4}, Parliament House",
+"สำนักข่าวในประเทศ · ค้นหา “วันพ่อ”": "Thai news outlets · search for “Father's Day” (in Thai)",
+"เชียงใหม่ · ลำปาง · ลำพูน": "Chiang Mai · Lampang · Lamphun",
+"เรื่องเดียวกัน: วันพ่อ · ครั้งที่ {0} · {1} พ.ย. {2}": "Same topic: Father's Day · Meeting No. {0} · {1} Nov. {2|ce}"
+}

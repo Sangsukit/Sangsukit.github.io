@@ -56,6 +56,11 @@ EN_SUB = {
    items=["The subcommittee's draft study report",
           "Motion on reforming the management and finances of the Elderly Fund",
           "Work on homeless people and beggars"]),
+  27: dict(headline="The Elderly Fund, the draft study report, and homeless people and beggars",
+   summary="Meeting on Wednesday 9 December 2569 at 10.00 hrs, Committee Meeting Room CA 335, Parliament House. The agenda is to consider a senator's motion on reforming the management and finances of the Elderly Fund, the subcommittee's draft study report, and work on homeless people and beggars, with representatives of the Thai Health Promotion Foundation invited, as set out in the meeting notice. A summary will be added after the Senate publishes the meeting summary.",
+   items=["Motion on reforming the management and finances of the Elderly Fund",
+          "The subcommittee's draft study report",
+          "Work on homeless people and beggars"]),
  },
  "women": {
   23: dict(headline="Following Sustainable Development Goal 5 on gender equality",

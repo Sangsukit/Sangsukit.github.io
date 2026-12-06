@@ -240,11 +240,17 @@ EN[38] = dict(
  summary="Meeting on Thursday 3 December 2569 at 09.00, Committee Meeting Room CA 330, Parliament House, according to the meeting agenda published by Parliament, which does not yet list the matters to be considered. Agenda details will be added when the meeting notice is available. The summary will be added once the Senate publishes it.",
  items=[])
 
+EN[39] = dict(
+ headline="Summary of the project to honour the Father of the Land, and preparing a visit to Chiang Mai, Lampang and Lamphun",
+ summary="Meeting on Thursday 17 December 2569 at 09.00, Committee Meeting Room CA 330, 3rd floor, Parliament House, and online, according to the meeting notice: the agenda is to consider the results of the project to honour the Father of the Land on National Day and National Fathers' Day 2569, and to prepare a visit to follow the work on sustainable social development and people's quality of life in Chiang Mai, Lampang and Lamphun on 14–16 January 2570. This meeting is also held online, to reduce travel under the energy-saving measures. The summary will be added after the Senate publishes the meeting summary.",
+ items=["Results of the project to honour the Father of the Land on National Day and National Fathers' Day 2569",
+        "Preparing a visit to follow the work on sustainable social development and people's quality of life in Chiang Mai, Lampang and Lamphun"])
+
 RESULTS = {"พิจารณา": "Considered", "พิจารณาศึกษา": "Under study", "มีมติ": "Resolved", "รับทราบ": "Noted",
            "วาระที่ 3.1": "Agenda item 3.1", "วาระที่ 3.2": "Agenda item 3.2", "วาระที่ 3.3": "Agenda item 3.3",
            "วาระที่ 3.4": "Agenda item 3.4", "อนุมัติ": "Approved", "อนุมัติในหลักการ": "Approved in principle",
            "เลือก": "Elected", "เห็นชอบ": "Approved", "เห็นชอบในหลักการ": "Approved in principle"}
-WORDS = {"ที่ปรึกษา": "advisers", "DNA": "DNA", "LGBTQ": "LGBTQ", "OTOP": "OTOP", "กลุ่มชาติพันธุ์": "ethnic groups", "กลุ่มเปราะบาง": "vulnerable groups",
+WORDS = {"ลงพื้นที่": "site visits", "ที่ปรึกษา": "advisers", "DNA": "DNA", "LGBTQ": "LGBTQ", "OTOP": "OTOP", "กลุ่มชาติพันธุ์": "ethnic groups", "กลุ่มเปราะบาง": "vulnerable groups",
          "กองทุน": "funds", "การจ้างงาน": "employment", "การบำบัด": "treatment", "การมีส่วนร่วม": "participation",
          "การศึกษาพิเศษ": "special education", "คนพิการ": "persons with disabilities", "ความปลอดภัยในโรงเรียน": "school safety",
          "ความรุนแรงในครอบครัว": "domestic violence", "ความหลากหลายทางเพศ": "gender diversity", "ความเท่าเทียมระหว่างเพศ": "gender equality",
