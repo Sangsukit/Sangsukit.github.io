@@ -47,3 +47,5 @@ back (checked: after `seo.py apply` the only difference left is the "duration" f
 - site_check (environment index + sub-land.html + s/v-land-7-pre.html, phone + PC, video repos linked in): only the usual
   "no Thai/English switch" (and tab title without "วุฒิสภา") on the share page, same as the other subcommittee share pages.
 - Clean hub main without the land 7 card: stops with "apply item 301 first", exit 1, nothing changed.
+
+STATUS: READY
