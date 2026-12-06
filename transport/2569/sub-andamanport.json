@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ZBwfxKWS-kV0rz7cRK8"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "/video-2/transport/2569/media/sub-andamanport-v8pre.mp4",
+    "poster": "img/poster-sub-andamanport-8pre.jpg",
+    "vtt": "media/sub-andamanport-v8pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:12",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "andamanport-8p",
+    "size": 5154812
+   },
+   "videos": [
+    {
+     "src": "/video-2/transport/2569/media/sub-andamanport-v8pre.mp4",
+     "poster": "img/poster-sub-andamanport-8pre.jpg",
+     "vtt": "media/sub-andamanport-v8pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:12",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "andamanport-8p",
+     "size": 5154812
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "headline": "โอกาสทางเศรษฐกิจ การจ้างงาน และวิถีชีวิตชุมชนชายฝั่งอันดามัน กับการพัฒนาท่าเรืออัจฉริยะ",
