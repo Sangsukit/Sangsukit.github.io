@@ -5,14 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:agriculture-2569-livestock-m22@sangsukit.github.io
-DTSTAMP:20261129T202558Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTAMP:20261130T060033Z
+DTSTART:20261202T070000Z
+DTEND:20261202T100000Z
 SUMMARY:ประชุมคณะอนุกรรมาธิกา
  รพัฒนาคุณภาพและมาตรฐานด้
  านปศุสัตว์ และการประมง (วุ
  ฒิสภา) ครั้งที่ 22/2569
-LOCATION:
+LOCATION:ห้องประชุมกรรมาธิการ CA 
+ 319 ชั้น 3 อาคารรัฐสภา (สัปปาย
+ ะสภาสถาน 1111 ถนนสามเสน เขตด
+ ุสิต กรุงเทพมหานคร)
 DESCRIPTION:นัดประชุมตามหนังสือน
  ัดประชุมที่วุฒิสภาเผยแพร
  ่ ใส่ปฏิทินเพื่อติดตามเท
