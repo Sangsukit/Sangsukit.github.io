@@ -14,7 +14,32 @@
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=MCVKa9uea7f3kQpPIRE"
    }
   ],
-  "media": {},
+  "media": {
+   "video": {
+    "src": "media/sub-police-v23pre.mp4",
+    "poster": "img/poster-sub-police-23pre.jpg",
+    "vtt": "media/sub-police-v23pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "1:25",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "police-23p",
+    "size": 3696166
+   },
+   "videos": [
+    {
+     "src": "media/sub-police-v23pre.mp4",
+     "poster": "img/poster-sub-police-23pre.jpg",
+     "vtt": "media/sub-police-v23pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "1:25",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "police-23p",
+     "size": 3696166
+    }
+   ]
+  },
   "chair": "",
   "chair_role": "",
   "agenda_only": true,
