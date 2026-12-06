@@ -1,208 +1,8 @@
 {
- "updated": "2026-12-01T05:55:00Z",
- "feeds_ok": 12,
+ "updated": "2026-12-06T18:00:21Z",
+ "feeds_ok": 14,
  "window_h": 72,
  "topics": [
-  {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
-   },
-   "outlets": 3,
-   "count": 4,
-   "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": {
-    "n": 11,
-    "date": "2026-11-12",
-    "url": "committee-archive-2569/sub-disaster.html#read-11"
-   },
-   "items": [
-    {
-     "title": "เฮ!รับต้นเดือนธันวาฯ’ปภ. – ออมสิน’ โอนเงินเยียวยาน้ำท่วม’เพิ่ม12ล้านบาท’",
-     "url": "https://www.dailynews.co.th/news/6404913/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-01T05:47:31Z"
-    },
-    {
-     "title": "ฝนถล่มสงขลา น้ำท่วมขังหลายพื้นที่ หาดสมิหลา ปักธงแดง เตือนปชช.-นักท่องเที่ยว งดเล่นน้ำทะเล",
-     "url": "https://www.matichon.co.th/region/news_5997375",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-01T05:19:35Z"
-    },
-    {
-     "title": "แผ่นดินไหวขนาด 5.0 เขย่ารัฐแคลิฟอร์เนีย",
-     "url": "https://www.bbc.com/thai/articles/c6gm3xwyjpjno?at_medium=RSS&at_campaign=rss",
-     "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-11-30T07:38:03Z"
-    }
-   ]
-  },
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 2,
-   "count": 4,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
-   },
-   "items": [
-    {
-     "title": "เกษตรฯ ดีเดย์ 11 ธ.ค. ตรวจเข้มลำไยส่งออก สกัดสารตกค้าง รับผลผลิตทะลัก 4 แสนตัน",
-     "url": "https://www.prachachat.net/economic/news-2104895",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-01T04:59:44Z"
-    },
-    {
-     "title": "ยันม่าร์ ผนึกเครือซีพี–เจียไต๋–ซีพี แอ็กซ์ตร้า เสริมแกร่งเกษตรกรไทย มุ่งสู่ความยั่งยืนด้านอาหาร",
-     "url": "https://www.matichon.co.th/economy/news_5996537",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-30T10:45:29Z"
-    },
-    {
-     "title": "พณ.เร่งระบายลำไย ชวนอุดหนุนเกษตรกร โชว์ ยอดขายสามย่านมิตรทาวน์ 8 วันทะลุ 4,000 กก.",
-     "url": "https://www.matichon.co.th/economy/news_5996053",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-30T07:49:46Z"
-    }
-   ]
-  },
-  {
-   "id": "localgov",
-   "th": "จังหวัด อำเภอ และการกระจายอำนาจ",
-   "en": "Provinces, districts and decentralisation",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/localgov",
-    "credit": "Ahoerstemeier",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "page": "https://commons.wikimedia.org/wiki/File:Surat_Thani_provincial_hall.jpg",
-    "alt_th": "ศาลากลางจังหวัด",
-    "alt_en": "A provincial hall"
-   },
-   "outlets": 2,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการส่วนกลางและส่วนภูมิภาค",
-    "en": "Subcommittee on Central and Regional Administration",
-    "url": "committee-archive-2569/sub-central.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": null,
-   "items": [
-    {
-     "title": "‘มท.’ มอบ 20 รางวัล ‘นายอำเภอแหวนเพชร-ปลัดอำเภอแหวนทองคำ’ ปี 2569",
-     "url": "https://www.dailynews.co.th/news/6404749/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-01T05:11:38Z"
-    },
-    {
-     "title": "มท.3 มอบ 20 รางวัล นายอำเภอแหวรเพชร-ปลัดอำเภอแหวนทอง ปี69 ยกย่องฝ่ายปกครองผู้อุทิศตน",
-     "url": "https://www.matichon.co.th/politics/news_5997285",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-01T04:52:26Z"
-    }
-   ]
-  },
-  {
-   "id": "livestock",
-   "th": "ปศุสัตว์และประมง",
-   "en": "Livestock and fisheries",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/livestock",
-    "credit": "Love Krittaya",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "alt_th": "วัวกินหญ้าในทุ่งนา",
-    "alt_en": "A cow grazing in a rice field"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
-    "en": "Subcommittee on Livestock and Fisheries Standards",
-    "url": "agriculture/2569/sub-livestock.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "meeting": {
-    "n": 7,
-    "date": "2026-07-15",
-    "url": "agriculture/2569/sub-livestock.html#read-7"
-   },
-   "items": [
-    {
-     "title": "ผู้เลี้ยงกุ้ง จี้รัฐเร่งแก้โรคระบาด-รับมือเอลนีโญ ต้นเหตุฉุดผลผลิต ทวงปลดล็อกกุ้ง-ปลากะพง ถึงไหน?",
-     "url": "https://www.matichon.co.th/economy/news_5996347",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-11-30T09:38:30Z"
-    }
-   ]
-  },
   {
    "id": "cyber",
    "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
@@ -218,7 +18,7 @@
     "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 4,
    "body": {
     "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
     "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
@@ -236,12 +36,208 @@
    },
    "items": [
     {
-     "title": "ทรู ดิจิทัล ผนึก CrowdStrike เปิดบริการ Agentic SOC ใช้ AI ยกระดับเฝ้าระวังภัยไซเบอร์ 24 ชั่วโมง",
-     "url": "https://www.matichon.co.th/economy/news_5996222",
+     "title": "อนุสรณ์ เตือนรัฐบาล เร่งลงทุนความมั่นคงปลอดภัยทางไซเบอร์ 4 มิติ",
+     "url": "https://www.matichon.co.th/politics/news_6005083",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-11-30T08:34:51Z"
+     "date": "2026-12-06T12:58:01Z"
+    },
+    {
+     "title": "ราคา Bitcoin ร่วงหนัก! เซ่นภัยไซเบอร์ยุคควอนตัม NSA ผนึกบิ๊กเทคฯ เตือนเร่งยกระดับความปลอดภัย",
+     "url": "https://www.thairath.co.th/money/investment/digital_assets/2976298",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-04T03:49:33Z"
+    },
+    {
+     "title": "ตร.ไซเบอร์ ทลายแก๊งเวียดนาม หลอกเหยื่อวิดีโอคอลโชว์ของลับ บันทึกภาพนำมาแบล๊กเมล์เรียกเงิน",
+     "url": "https://www.matichon.co.th/local/crime/news_6004913",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-06T10:28:11Z"
+    }
+   ]
+  },
+  {
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
+   },
+   "outlets": 1,
+   "count": 3,
+   "body": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 40,
+    "date": "2026-11-23",
+    "url": "agriculture/2569/#read-40"
+   },
+   "items": [
+    {
+     "title": "กยท.เฝ้าระวังโรคใบร่วงยางพาราภาคใต้ ฝนชุกเสี่ยงระบาดหนัก จัดสรรงบปี’70 ช่วยเหลือ 7 เขต",
+     "url": "https://www.prachachat.net/economic/news-2107606",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T13:12:36Z"
+    },
+    {
+     "title": "วราวุธ รับหนังสือ 4 องค์กรชาวไร่อ้อย ย้ำจ่ายเงินอ้อยสดครบ 120 บาท/ตัน เร่งก้อนแรก 51 บาท/ตัน ภายในสิ้นปี",
+     "url": "https://www.matichon.co.th/economy/news_6003820",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-04T08:33:42Z"
+    },
+    {
+     "title": "พาณิชย์ผนึก AWC เปิด 8 พิกัดขายลำไย เร่งระบายผลผลิตเดือน ธ.ค.",
+     "url": "https://www.prachachat.net/economic/news-2107598",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-05T13:10:04Z"
+    }
+   ]
+  },
+  {
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 11,
+    "date": "2026-11-12",
+    "url": "committee-archive-2569/sub-disaster.html#read-11"
+   },
+   "items": [
+    {
+     "title": "\"ชัชชาติ\" ติดตามสถานการณ์ฝุ่น PM 2.5 ใน กทม. จับตา 9-10 ธ.ค. ค่าฝุ่นอาจสูงขึ้น",
+     "url": "https://www.thairath.co.th/news/local/bangkok/2976699",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-06T13:06:29Z"
+    }
+   ]
+  },
+  {
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 32,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-military.html#read-32"
+   },
+   "items": [
+    {
+     "title": "รมว.กลาโหมสหรัฐฯ หวังญี่ปุ่นเพิ่มงบฯ ทหาร ขณะจ่อเคาะแผน 5 ปี",
+     "url": "https://www.infoquest.co.th/2026/690474",
+     "lang": "th",
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-12-06T07:38:59Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "military/2569/sub-holistic.html#read-20"
+   },
+   "items": [
+    {
+     "title": "Border security tops Malaysia's agenda for Anwar-Anutin talks",
+     "url": "https://www.bangkokpost.com/thailand/general/3367444/border-security-tops-malaysias-agenda-for-anwaranutin-talks",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-12-06T06:18:00Z"
     }
    ]
   }
