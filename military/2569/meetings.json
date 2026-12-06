@@ -114,17 +114,28 @@
   ],
   "media": {
    "video": {
-    "src": "/video-2/military/2569/media/v32pre.mp4",
-    "poster": "img/poster32pre.jpg",
-    "vtt": "media/v32pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:34",
+    "src": "media/v32.mp4",
+    "poster": "img/poster32.jpg",
+    "vtt": "media/v32.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "5:22",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "32p",
-    "size": 6388240
+    "ck": "32",
+    "size": 12498413
    },
    "videos": [
+    {
+     "src": "media/v32.mp4",
+     "poster": "img/poster32.jpg",
+     "vtt": "media/v32.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "5:22",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "32",
+     "size": 12498413
+    },
     {
      "src": "/video-2/military/2569/media/v32pre.mp4",
      "poster": "img/poster32pre.jpg",
