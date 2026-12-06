@@ -139,9 +139,14 @@ EN[32] = dict(
  items=["Setting up a subcommittee on developing the public health system, the health of older persons and social welfare (agreed in principle)",
         "Holding the forum “The Facts on the Gold Card Bill | What Does the Committee Say?” part 5 (Wednesday 9 December 2569)"])
 EN[33] = dict(
- headline="Work of the Thai Health Promotion Foundation (ThaiHealth)",
- summary="Meeting on Tuesday 1 December 2569 at 08.00, committee meeting room CA 429, 4th floor, Parliament House, according to the meeting notice. The agenda is a study of the work of the Thai Health Promotion Foundation (ThaiHealth) under the Health Promotion Foundation Act of 2001, for example the fund's intent and role, the results of its projects, management of income and budget, grants to outside agencies, management of accumulated funds and assets, oversight and evaluation, and ways to improve the law or the fund's management, with the manager of the Thai Health Promotion Foundation invited to attend. The summary will be added after the Senate publishes it.",
- items=["The work of the Thai Health Promotion Foundation (ThaiHealth) under the Health Promotion Foundation Act of 2001"])
+ headline="Studying ThaiHealth's budget management, and moving the gold card forum",
+ summary="At the meeting on Tuesday 1 December 2569, the committee studied how the Thai Health Promotion Foundation (ThaiHealth) manages its budget, so that health results last and the country's health costs fall. The Senate's special committee on Senate affairs had asked this committee to study ways to reform ThaiHealth's management and finances, and the manager of ThaiHealth and related staff were invited to give information. ThaiHealth's representatives explained that ThaiHealth is a public organisation under the Health Promotion Foundation Act of 2001. It focuses on changing people's health behaviour and on making the environment and society support good health. It funds and drives work through projects of partner networks; it does not deliver services itself and has no hospitals of its own. Its work falls into three main groups: issue-based work such as tobacco control, alcohol and accidents; work by area and population group; and support for systems. Its income comes from a 2% surcharge collected on top of excise tax on tobacco and alcohol, plus money returned from projects that did not spend it all. Grants are screened by experts, approval levels depend on the amount, a fund board oversees the work, and an evaluation committee appointed by the Cabinet checks it. The representatives noted that ThaiHealth does not enforce laws and that results take time to measure, and proposed improving its rules and systems in 4 areas: strategy, the grant system and partner networks, governance and accountability, and communication that builds public trust. The committee made observations and suggestions, for example to focus on concrete results, link research to policy decisions, follow results from outputs through to effects on people's health, match grants to goals and evidence, strengthen governance, transparency and independent evaluation, plan finances for the long term, set clear criteria to continue, improve, stop or hand over projects, build on existing mechanisms without duplicating work, and work with provincial mechanisms under the draft regulation the fund board approved on 24 November, with a pilot in three to five provinces in 2570. The committee also agreed to move part 5 of the forum “The Facts on the Gold Card Bill | What Does the Committee Say?” from Wednesday 9 December to Wednesday 23 December, 10.00–15.00, seminar room B1-2, Parliament House, because the original week has a no-confidence debate on the Cabinet under section 151 of the Constitution.",
+ items=["The budget management of the Thai Health Promotion Foundation (ThaiHealth) for lasting health results (observations and suggestions made)",
+        "Moving part 5 of the forum “The Facts on the Gold Card Bill | What Does the Committee Say?” to Wednesday 23 December 2569"])
+EN[34] = dict(
+ headline="Health effects of toxic substances from industrial waste in Prachin Buri",
+ summary="Meeting on Tuesday 15 December 2569 at 08.00, committee meeting room CA 429, 4th floor, Parliament House, according to the meeting notice (the committee decided not to meet on Tuesday 8 December). The agenda is a study and follow-up of the situation and the short- and long-term effects on people's health of toxic substances from industrial waste, including the risk of disease and complications from exposure, in Prachin Buri province, with the Department of Medical Services and the Department of Disease Control invited to attend. The summary will be added after the Senate publishes it.",
+ items=["The situation and the short- and long-term effects on people's health of toxic substances from industrial waste in Prachin Buri province"])
 
 RESULTS = {"พิจารณา": "Considered", "พิจารณาศึกษา": "Under study", "รับทราบ": "Noted",
            "วาระที่ 3": "Agenda item 3", "เห็นชอบ": "Approved"}
@@ -152,7 +157,7 @@ WORDS = {"30 บาทรักษาทุกที่": "30 baht, treatment an
          "ความก้าวหน้าในอาชีพ": "career paths", "ความคุ้มค่า": "value for money", "ความมั่นคงทางยา": "medicine security",
          "ความหลากหลายทางเพศ": "gender diversity", "งบประมาณสุขภาพ": "health budget", "ชั่วโมงทำงาน": "working hours",
          "ถ่ายโอนภารกิจ": "transfer of functions", "ทันตกรรม": "dental care", "ทันตาภิบาล": "dental nurses",
-         "ทันตแพทยศาสตร์": "dentistry", "ธรรมาภิบาล": "good governance", "นักศึกษา": "students",
+         "ทันตแพทยศาสตร์": "dentistry", "ธรรมาภิบาล": "good governance", "ขยะอุตสาหกรรม": "industrial waste", "สารพิษ": "toxic substances", "อนามัยสิ่งแวดล้อม": "environmental health", "นักศึกษา": "students",
          "บัญชียาหลักแห่งชาติ": "National List of Essential Medicines", "บัตรทอง": "gold card",
          "บุคลากรสาธารณสุข": "public health personnel", "ประกันสังคม": "social security",
          "ผลประโยชน์ทับซ้อน": "conflicts of interest", "ผู้มีภาวะพึ่งพิง": "people with dependency", "ผู้สูงอายุ": "older persons",
@@ -168,7 +173,7 @@ WORDS = {"30 บาทรักษาทุกที่": "30 baht, treatment an
          "แพทย์แผนไทย": "Thai traditional medicine", "โควิด 19": "COVID-19", "โรคอุบัติใหม่": "emerging diseases",
          "โรงพยาบาลชุมชน": "community hospitals", "ไวรัสฮันตา": "hantavirus",
          # places
-         "กรุงเทพมหานคร": "Bangkok", "กาญจนบุรี": "Kanchanaburi", "ขอนแก่น": "Khon Kaen", "จันทบุรี": "Chanthaburi",
+         "กรุงเทพมหานคร": "Bangkok", "กาญจนบุรี": "Kanchanaburi", "ปราจีนบุรี": "Prachin Buri", "ขอนแก่น": "Khon Kaen", "จันทบุรี": "Chanthaburi",
          "นนทบุรี": "Nonthaburi", "นราธิวาส": "Narathiwat", "ภูเก็ต": "Phuket", "สงขลา": "Songkhla", "มหาสารคาม": "Maha Sarakham", "เชียงใหม่": "Chiang Mai",
          # subcommittee names (pages, home card)
          "คณะอนุกรรมาธิการศึกษาการพัฒนาประสิทธิภาพ และความยั่งยืนทางการเงินของโรงพยาบาลภาครัฐ":

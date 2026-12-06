@@ -1,5 +1,11 @@
 {
-"ห้องประชุม {0} ชั้น {1} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Meeting Room {0}, Floor {1}, Parliament House, and online",
-"วันอังคารที่ {0} ธันวาคม {1} เวลา {2} น. · ห้องประชุม {3} ชั้น {4} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Tuesday {0} December {1|ce} at {2} hrs · Meeting Room {3}, Floor {4}, Parliament House, and online",
-"{0} วาระ ตามหนังสือนัดประชุม: งานคณะอนุกรรมาธิการ {1}": "{0} agenda items in the meeting notice: subcommittee work {1}"
+ "ห้องประชุม {0} ชั้น {1} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Meeting Room {0}, Floor {1}, Parliament House, and online",
+ "วันอังคารที่ {0} ธันวาคม {1} เวลา {2} น. · ห้องประชุม {3} ชั้น {4} อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์": "Tuesday {0} December {1|ce} at {2} hrs · Meeting Room {3}, Floor {4}, Parliament House, and online",
+ "{0} วาระ ตามหนังสือนัดประชุม: งานคณะอนุกรรมาธิการ {1}": "{0} agenda items in the meeting notice: subcommittee work {1}",
+ "การประชุมครั้งถัดไป: ครั้งที่ {0}/{1} วันอังคารที่ {2} ธันวาคม {3} (นัดไว้แล้ว)": "Next meeting: Meeting No. {0}/{1}, Tuesday {2} December {3|ce} (already scheduled)",
+ "วันอังคารที่ {0} ธันวาคม {1} เวลา {2} น. · ห้องประชุมกรรมาธิการ CA {3} ชั้น {4} อาคารรัฐสภา": "Tuesday {0} December {1|ce} at {2} hrs · Committee Meeting Room CA {3}, Floor {4}, Parliament House",
+ "การประชุมครั้งก่อนหน้า · ครั้งที่ {0} · {1} ธ.ค. {2}": "Previous meeting · No. {0} · {1} December {2|ce}",
+ "สำนักข่าวในประเทศ · ค้นหา “ขยะอุตสาหกรรม”": "Thai news outlets · search for “industrial waste” (in Thai)",
+ "{0} เรื่อง: แต่งตั้ง/ตำแหน่ง {1} · สัมมนา/เสวนา {2} · พื้นที่ที่กล่าวถึง: เชียงใหม่ ภูเก็ต สงขลา": "{0} items: appointments / positions {1} · seminars / forums {2} · places mentioned: Chiang Mai, Phuket, Songkhla",
+ "เชียงใหม่ · ภูเก็ต · สงขลา": "Chiang Mai · Phuket · Songkhla"
 }
