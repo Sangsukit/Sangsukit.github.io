@@ -114,7 +114,7 @@
   ],
   "media": {
    "video": {
-    "src": "media/v32.mp4",
+    "src": "/video-2/military/2569/media/v32.mp4",
     "poster": "img/poster32.jpg",
     "vtt": "media/v32.th.vtt",
     "kind": "post",
@@ -126,7 +126,7 @@
    },
    "videos": [
     {
-     "src": "media/v32.mp4",
+     "src": "/video-2/military/2569/media/v32.mp4",
      "poster": "img/poster32.jpg",
      "vtt": "media/v32.th.vtt",
      "kind": "post",
