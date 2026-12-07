@@ -4,41 +4,47 @@
   "h": "93c7b900",
   "d": 100.7,
   "v": "Nook",
-  "at": "2026-11-16"
+  "at": "2026-11-16",
+  "u": "/video-3/environment/2569/audio/index-40-93c7b900.mp3"
  },
  "index#39": {
   "f": "audio/index-39-28424b13.mp3",
   "h": "28424b13",
   "d": 102.9,
   "v": "Nook",
-  "at": "2026-11-16"
+  "at": "2026-11-16",
+  "u": "/video-3/environment/2569/audio/index-39-28424b13.mp3"
  },
  "sub-climate#4": {
   "f": "audio/sub-climate-4-e1b538c0.mp3",
   "h": "e1b538c0",
   "d": 87.2,
   "v": "Nook",
-  "at": "2026-11-16"
+  "at": "2026-11-16",
+  "u": "/video-3/environment/2569/audio/sub-climate-4-e1b538c0.mp3"
  },
  "index#41": {
   "f": "audio/index-41-6768b440.mp3",
   "h": "6768b440",
   "d": 214.9,
   "v": "Nook",
-  "at": "2026-11-23"
+  "at": "2026-11-23",
+  "u": "/video-3/environment/2569/audio/index-41-6768b440.mp3"
  },
  "index#42": {
   "f": "audio/index-42-52c1dd8e.mp3",
   "h": "52c1dd8e",
   "d": 280.9,
   "v": "Nook",
-  "at": "2026-12-01"
+  "at": "2026-12-01",
+  "u": "/video-3/environment/2569/audio/index-42-52c1dd8e.mp3"
  },
  "index#43": {
   "f": "audio/index-43-73963a0f.mp3",
   "h": "73963a0f",
   "d": 214.4,
   "v": "Nook",
-  "at": "2026-12-07"
+  "at": "2026-12-07",
+  "u": "/video-3/environment/2569/audio/index-43-73963a0f.mp3"
  }
 }

@@ -10,10 +10,10 @@
 <meta property="og:locale" content="th_TH">
 <meta property="og:title" content="คลังการประชุม คณะอนุกรรมาธิการการเปลี่ยนแปลงสภาพภูมิอากาศและมลพิษทางอากาศ 2569">
 <meta property="og:description" content="สรุปการประชุมคณะอนุกรรมาธิการด้านการเปลี่ยนแปลงสภาพภูมิอากาศและมลพิษทางอากาศ ในคณะกรรมาธิการทรัพยากรธรรมชาติและสิ่งแวดล้อม วุฒิสภา ปี 2569 ค้นหาได้ พร้อมเอกสารต้นฉบับ">
-<meta property="og:image" content="https://parliamentx.com/environment/2569/img/s/sub-climate-88d3a64e.jpg">
+<meta property="og:image" content="https://parliamentx.com/video-3/environment/2569/img/s/sub-climate-88d3a64e.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://parliamentx.com/environment/2569/img/s/sub-climate-88d3a64e.jpg">
+<meta name="twitter:image" content="https://parliamentx.com/video-3/environment/2569/img/s/sub-climate-88d3a64e.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://parliamentx.com/environment/2569/sub-climate.html">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -2356,7 +2356,7 @@ function startSpeak(n,b,deviceOnly){
  sayMsg(b,"");const m=live.find(x=>x.n===n);if(!m)return;
  const rec=deviceOnly?null:sayAudFor(n);
  if(rec){   // ready-made recording: works on every phone, no Thai voice needed
-  const a=new Audio(rec.f);sayAud=a;speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
+  const a=new Audio(rec.u||rec.f);sayAud=a;speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
   const back=()=>{if(sayAud===a&&speakN===n){sayAud=null;try{a.pause()}catch(e){}startSpeak(n,b,true)}};   // file missing or blocked: device voice instead
   a.onended=()=>{if(sayAud===a&&speakN===n)stopSpeak(false)};a.onerror=back;
   try{const pr=a.play();if(pr&&pr.catch)pr.catch(back)}catch(e){back()}

@@ -2355,7 +2355,7 @@ function startSpeak(n,b,deviceOnly){
  sayMsg(b,"");const m=live.find(x=>x.n===n);if(!m)return;
  const rec=deviceOnly?null:sayAudFor(n);
  if(rec){   // ready-made recording: works on every phone, no Thai voice needed
-  const a=new Audio(rec.f);sayAud=a;speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
+  const a=new Audio(rec.u||rec.f);sayAud=a;speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
   const back=()=>{if(sayAud===a&&speakN===n){sayAud=null;try{a.pause()}catch(e){}startSpeak(n,b,true)}};   // file missing or blocked: device voice instead
   a.onended=()=>{if(sayAud===a&&speakN===n)stopSpeak(false)};a.onerror=back;
   try{const pr=a.play();if(pr&&pr.catch)pr.catch(back)}catch(e){back()}
