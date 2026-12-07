@@ -1,0 +1,6 @@
+Shared-folder copies (7 Dec 2569) in case the shared folder lost a write. Destinations:
+media_offload.py, video_host.py, easy_layer.html -> /mnt/project-files/archive/build/
+video_host_check.py, site_check.sh -> /mnt/project-files/archive/check/
+run_bundle.sh -> /mnt/project-files/archive/bundle/
+README.md -> /mnt/project-files/archive/video_repos/
+md5s: MD5SUMS (compare with: cd <dest> && md5sum <file>)

@@ -1,0 +1,284 @@
+<!-- EASY LAYER (Pack A, 9 Nov 2569): 3-line summary, tap-to-explain glossary, read-aloud, FAQ (#faq), add-to-calendar.
+     build.py injects this file only when EASY_LAYER=1. It hooks into the rendered page and never edits template.html.
+     Data (glossary, FAQ, calendar links) comes from easy.py through the EZ placeholder below. -->
+<style>
+.ez-help{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;min-height:64px;border:2px dashed var(--gold-deco);border-radius:14px;background:var(--gold-soft);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.45}
+.ez-help .ico{flex:none;width:30px;height:30px;color:var(--gold)}
+.ez-help small{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+.ez-brief{border:2px solid var(--gold-pale);background:var(--gold-soft);border-radius:14px;padding:16px 18px;display:grid;gap:14px}
+.ez-brief h3{margin:0;font-size:1.1rem;display:flex;gap:8px;align-items:center}
+.ez-brief h3 .ico{color:var(--gold)}
+.ez-brief ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ez-brief li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:start}
+.ez-brief .n{width:42px;height:42px;border-radius:50%;background:var(--teal);color:var(--on-teal);display:grid;place-items:center}
+.ez-brief .n .ico{width:22px;height:22px}
+.ez-brief .k{display:block;font-weight:700;color:var(--teal);font-size:.98rem}
+.ez-brief .v{display:block;line-height:1.7}
+.ez-tools,.ez-cal{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ez-cal{margin-top:10px}
+.btn.ez-big{min-height:52px;border:2px solid var(--teal);color:var(--teal);font-weight:700;font-size:1.02rem;background:var(--paper)}
+.btn.ez-big[aria-pressed="true"]{background:var(--teal);color:var(--on-teal)}
+.ez-note{font-size:.92rem;color:var(--muted);margin:0;line-height:1.6;flex-basis:100%}
+button.gl{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;display:inline;line-height:inherit;text-align:inherit;letter-spacing:inherit;text-decoration:underline dotted var(--gold);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px}
+button.gl:hover,button.gl[aria-expanded="true"]{background:var(--hl)}
+.ez-pop{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));margin:0 auto;max-width:560px;z-index:95;background:var(--paper);color:var(--ink);border:2px solid var(--teal);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:16px 18px;display:grid;gap:8px}
+.ez-pop b{font-size:1.18rem;color:var(--teal)}
+.ez-pop p{margin:0;line-height:1.75}
+.ez-pop .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:4px}
+.ez-pop .row .btn{min-height:50px}
+.ez-faq{display:grid;gap:10px}
+.ez-faq details{border:2px solid var(--line);border-radius:12px;background:var(--paper)}
+.ez-faq summary{cursor:pointer;min-height:58px;padding:12px 16px;font-weight:700;display:flex;gap:10px;align-items:center;list-style:none;line-height:1.45}
+.ez-faq summary .ico{flex:none;color:var(--gold)}
+.ez-faq summary::-webkit-details-marker{display:none}
+.ez-faq summary::after{content:"+";margin-left:auto;padding-left:8px;font-size:1.5rem;line-height:1;color:var(--gold)}
+.ez-faq details[open] summary::after{content:"–"}
+.ez-faq details p{margin:0;padding:0 16px 16px;line-height:1.75}
+.ez-gl{display:grid;gap:12px;margin:0}
+.ez-gl div{border-bottom:1px solid var(--line);padding-bottom:12px}
+.ez-gl dt{font-weight:700;color:var(--teal)}
+.ez-gl dd{margin:4px 0 0;line-height:1.7}
+.upnext .ez-cal{margin-top:14px}
+</style>
+<script>
+(()=>{
+const EZ=/*__EASY__*/{};
+if(!EZ.gl||typeof live==="undefined")return;
+
+/* ---------- glossary ---------- */
+const GLM={},FORM={};
+EZ.gl.forEach(([t,m,al])=>{GLM[t]=m;[t,...(al||[])].forEach(x=>FORM[x]=t)});
+const forms=Object.keys(FORM).sort((a,b)=>b.length-a.length);
+const GLRE=new RegExp(forms.map(f=>f.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g");
+// Underline the first appearance of each term inside the given elements (at most `max` terms).
+function glossify(els,max){
+ max=max||99;const seen=new Set();let count=0;
+ for(const el of els){
+  if(!el||el.dataset.ezg)continue;el.dataset.ezg="1";
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest("button,a,h2,h3,summary,.ez-note")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  for(const tn of nodes){
+   if(count>=max)return;
+   const s=tn.nodeValue;let m,last=0,frag=null;GLRE.lastIndex=0;
+   while((m=GLRE.exec(s))&&count<max){
+    const head=FORM[m[0]];if(seen.has(head))continue;
+    seen.add(head);count++;
+    frag=frag||document.createDocumentFragment();
+    frag.append(s.slice(last,m.index));
+    const b=document.createElement("button");
+    b.type="button";b.className="gl";b.dataset.gl=head;b.textContent=m[0];
+    b.setAttribute("aria-haspopup","dialog");b.setAttribute("aria-expanded","false");
+    frag.append(b);last=m.index+m[0].length;
+   }
+   if(frag){frag.append(s.slice(last));tn.replaceWith(frag)}
+  }
+ }
+}
+let pop=null,popBtn=null;
+function closePop(){if(!pop)return;pop.remove();pop=null;if(popBtn){popBtn.setAttribute("aria-expanded","false");if(popBtn.isConnected)popBtn.focus({preventScroll:true});popBtn=null}}
+function openPop(b){
+ closePop();popBtn=b;b.setAttribute("aria-expanded","true");
+ const t=b.dataset.gl;
+ pop=document.createElement("div");pop.className="ez-pop";pop.setAttribute("role","dialog");pop.setAttribute("aria-label","ความหมายของคำว่า "+t);
+ pop.innerHTML=`<b>${esc(t)}</b><p>${esc(GLM[t])}</p><p class="ez-note">คำอธิบายอย่างง่ายสำหรับผู้อ่านทั่วไป ไม่ใช่คำนิยามทางกฎหมาย</p><div class="row"><a class="btn" href="#faq">${icon("book")}ดูคำศัพท์ทั้งหมด</a><button class="btn primary" type="button" data-ezclose>${icon("check")}เข้าใจแล้ว</button></div>`;
+ (b.closest("dialog")||document.body).append(pop);
+ pop.querySelector("[data-ezclose]").focus({preventScroll:true});
+}
+
+/* ---------- 3-line summary ---------- */
+function bucket(d){d=String(d);
+ if(/มีหนังสือ|ขอข้อมูล/.test(d))return "ส่งหนังสือหรือขอข้อมูลจากหน่วยงาน";
+ if(/เชิญ/.test(d))return "เชิญหน่วยงานหรือผู้เกี่ยวข้องมาให้ข้อมูล";
+ if(/ส่ง(?!เสริม)|แจ้ง/.test(d))return "ส่งเรื่องต่อหรือแจ้งผล";
+ if(/ยุติ/.test(d))return "ยุติเรื่อง";
+ if(/มอบ|ศึกษา|รวบรวม/.test(d))return "มอบให้ศึกษาหรือดำเนินการต่อ";
+ if(/เห็นควร|เร่งรัด|กำชับ|เสนอ/.test(d))return "เสนอแนะหรือขอให้หน่วยงานเร่งดำเนินการ";
+ if(/เลื่อน/.test(d))return "เลื่อนกำหนดการ";
+ if(/เห็นชอบ|อนุมัติ/.test(d))return "เห็นชอบ";
+ if(/รับทราบ/.test(d))return "รับทราบ";
+ return "พิจารณาหรือหารือ";
+}
+const tally=arr=>{const c=new Map();arr.forEach(x=>c.set(x,(c.get(x)||0)+1));return [...c].sort((a,b)=>b[1]-a[1])};
+function briefLines(m){
+ const it=m.items||[];
+ const cats=tally(it.map(x=>CAT[x[2]]||CAT.other)).map(([k,v])=>`${k} ${v}`).join(" · ");
+ const pl=(m.places||[]);const places=pl.length?` · พื้นที่ที่กล่าวถึง: ${pl.slice(0,5).join(" ")}${pl.length>5?" และอื่น ๆ":""}`:"";
+ if(m.upcoming){
+  return [["cal","ประชุมเมื่อไร",`${thaiDate(m)}${m.time?` เวลา ${m.time} น.`:""}${m.room?` · ${m.room}`:""}`],
+   ["doc","จะประชุมเรื่องอะไร",`${it.length} วาระ ตามหนังสือนัดประชุม: ${cats}`],
+   ["right","ขั้นต่อไป","ยังไม่ได้ประชุม คณะทำงานจะเพิ่มสรุปผลในหน้านี้หลังการประชุม"]];
+ }
+ const acts=tally(it.map(x=>bucket(x[1]))).map(([k,v])=>`${k} ${v} เรื่อง`).join(" · ");
+ const nx=live.filter(x=>x.date>m.date).sort((a,b)=>a.date<b.date?-1:1)[0];
+ const next=nx?`การประชุมครั้งถัดไป: ครั้งที่ ${nx.n}/2569 ${thaiDate(nx)}${nx.upcoming?" (นัดไว้แล้ว)":""}`:"ยังไม่มีนัดประชุมครั้งถัดไปในระบบของวุฒิสภา";
+ return [["doc","ประชุมเรื่องอะไร",`${it.length} เรื่อง: ${cats}${places}`],
+  ["check","ที่ประชุมมีมติอย่างไร",acts],
+  ["right","ครั้งถัดไป",next]];
+}
+function briefHTML(m){
+ let L=briefLines(m);
+ if(Array.isArray(m.brief)&&m.brief.length===3)L=L.map((x,i)=>[x[0],x[1],m.brief[i]]);   // hand-written override from content_*.py
+ return `<h3 id="ez-bh-${m.n}">${icon("star")}สรุปสั้น 3 บรรทัด</h3><ol>${L.map(([ic,k,v])=>`<li><span class="n">${icon(ic)}</span><span><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></span></li>`).join("")}</ol>`;
+}
+
+/* ---------- read aloud (device voice) ---------- */
+const synth=("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window)?window.speechSynthesis:null;
+const MOSRE=MOS.map((s,i)=>[new RegExp(s.replace(/\./g,"\\."),"g"),MON[i]]);
+const SAY=[[/ร่าง พ\.ร\.บ\./g,"ร่างพระราชบัญญัติ"],[/พ\.ร\.บ\./g,"พระราชบัญญัติ"],[/อนุฯ/g,"อนุกรรมาธิการ"],[/กมธ\./g,"กรรมาธิการ"],[/ครม\./g,"คณะรัฐมนตรี"],
+ [/อบต\./g,"องค์การบริหารส่วนตำบล"],[/อปท\./g,"องค์กรปกครองส่วนท้องถิ่น"],[/กทม\./g,"กรุงเทพมหานคร"],[/สว\./g,"สมาชิกวุฒิสภา"],[/ผู้ว่าฯ/g,"ผู้ว่าราชการจังหวัด"],
+ [/(^|[\s(])จ\.\s?/g,"$1จังหวัด"],[/(^|[\s(])อ\.\s?/g,"$1อำเภอ"],[/(^|[\s(])ต\.\s?/g,"$1ตำบล"],
+ [/(\d{1,2})\.(\d{2})\s*น\./g,(x,h,mm)=>`${+h} นาฬิกา${+mm?` ${+mm} นาที`:""}`],[/(\d{1,2})\.(\d{2})(?=\s*[–-])/g,(x,h,mm)=>`${+h} นาฬิกา${+mm?` ${+mm} นาที`:""}`],
+ [/ฯ/g,""],[/\s*[–—]\s*/g," ถึง "],[/[\/()"“”:]/g," "]];
+function sayable(s){s=String(s||"");MOSRE.forEach(([re,f])=>s=s.replace(re,f));SAY.forEach(([re,f])=>s=s.replace(re,f));return s.replace(/\s+/g," ").trim()}
+function sayText(m){
+ const L=briefLines(m),it=m.items||[];
+ const parts=[`การประชุมคณะกรรมาธิการการบริหารราชการแผ่นดิน ครั้งที่ ${m.n} ปี 2569 ${thaiDate(m)}`,m.headline,
+  ...((!m.pending&&it.length)?[`สรุปสั้น. ${L.map(x=>x[1]+". "+x[2]).join(". ")}`]:[]),m.summary,
+  ...it.map((x,i)=>m.upcoming?`${x[1]}. ${x[0]}`:`เรื่องที่ ${i+1}. ${x[0]}. ${m.agenda_only?"":"มติ "}${x[1]}`),
+  "จบการอ่าน. ข้อมูลนี้เป็นบทสรุปไม่เป็นทางการ โปรดตรวจสอบกับเอกสารต้นฉบับประกอบด้วย. ขอบคุณที่รับฟัง"];
+ return parts.map(sayable);
+}
+function chunks(parts){const out=[];parts.forEach(p=>{let cur="";p.split(" ").forEach(w=>{if((cur+" "+w).length>170&&cur){out.push(cur);cur=w}else cur=cur?cur+" "+w:w});if(cur)out.push(cur)});return out}
+const SPK=`${icon("vol")}ฟังสรุปนี้`;
+/* fix 11 Nov 2569: the device's own speech engine can fail without any sign (no Thai voice, voice list not ready,
+   Chrome swallowing speak() right after cancel()). Never fail silently: explain on the page in plain words. */
+const SAY_NOVOICE="ขออภัย เครื่องของท่านยังไม่มีเสียงอ่านภาษาไทย จึงยังอ่านออกเสียงให้ไม่ได้ ท่านยังอ่านสรุปด้านบนได้ตามปกติ หากต้องการเพิ่มเสียงภาษาไทย: iPhone หรือ iPad ไปที่ การตั้งค่า › การช่วยการเข้าถึง › เนื้อหาที่ถูกพูด › เสียง › ไทย · Android ไปที่ การตั้งค่า › การช่วยเหลือพิเศษ › เอาต์พุตการอ่านออกเสียง · Mac ไปที่ การตั้งค่าระบบ › การช่วยการเข้าถึง › เนื้อหาที่ถูกพูด · Windows ไปที่ การตั้งค่า › เวลาและภาษา › เสียงพูด แล้วเปิดหน้านี้ใหม่";
+const SAY_NOSOUND="ขออภัย ขณะนี้เครื่องของท่านยังอ่านออกเสียงไม่ได้ โปรดตรวจว่าไม่ได้ปิดเสียงเครื่องไว้ แล้วกดปุ่มอีกครั้ง หากยังไม่มีเสียง เครื่องอาจยังไม่มีเสียงอ่านภาษาไทย หรือโปรดลองเปิดหน้านี้ด้วยเบราว์เซอร์อื่น ท่านยังอ่านสรุปด้านบนได้ตามปกติ";
+let speakN=null,sayQ=[],sayDog=0,sayKeep=0,sayVoice=null,sayAud=null,sayAudMap=null;
+/* ready-made audio (Sukit 11 Nov 2569): audio/index.json beside the page maps "<page>#<n>" to {f:file,h:hash}. A recording plays
+   only while its hash still matches the text this page would read now; otherwise (summary updated, no recording) the device voice reads. */
+const SAY_PAGE=(location.pathname.split("/").pop()||"index").replace(/\.html?$/,"")||"index";
+const SAY_NOTE_AUD="เสียงอ่านนี้บันทึกไว้ล่วงหน้าด้วยเสียงสังเคราะห์ (AI) อ่านตามบทสรุปนี้ ฟังได้ทุกเครื่อง อาจออกเสียงบางคำไม่ถูกต้อง ต้องขออภัยไว้ ณ ที่นี้ · คำที่มีเส้นประใต้คำ ท่านกดเพื่อดูความหมายได้";
+function sayHash(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return ("0000000"+h.toString(16)).slice(-8)}
+/* the hash leaves out " นัดไว้แล้ว" ("already scheduled"), which drops off the next-meeting line once that meeting is held; any other change to the text sends the reading back to the device voice */
+function sayKey(m){return chunks(sayText(m)).join(" ").replace(/ นัดไว้แล้ว/g,"")}
+function sayAudFor(n){if(!sayAudMap)return null;const e=sayAudMap[SAY_PAGE+"#"+n],m=live.find(x=>x.n===n);if(!e||!m||!e.f)return null;
+ try{return e.h===sayHash(sayKey(m))?e:null}catch(x){return null}}
+function sayAudNotes(){document.querySelectorAll("[data-ezspeak]").forEach(b=>{const t=b.closest(".ez-tools"),p=t&&t.nextElementSibling;
+ if(!p||!p.classList.contains("ez-note"))return;
+ if(sayAudFor(+b.dataset.ezspeak)){if(p.dataset.sayMode!=="aud"){if(p.dataset.sayOrig==null)p.dataset.sayOrig=p.textContent;p.textContent=SAY_NOTE_AUD;p.dataset.sayMode="aud"}}
+ else if(p.dataset.sayMode==="aud"){p.textContent=p.dataset.sayOrig;p.dataset.sayMode="dev"}})}
+try{fetch("audio/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(j=>{sayAudMap=j&&typeof j==="object"?j:{};sayAudNotes()}).catch(()=>{sayAudMap={}})}catch(e){sayAudMap={}}
+try{const sh=document.getElementById("sheet");if(sh)new MutationObserver(()=>setTimeout(sayAudNotes,0)).observe(sh,{childList:true})}catch(e){}
+const sayIsTh=v=>/^th([-_]|$)/i.test(v.lang||"");
+function sayPick(){let vs=[];try{vs=synth.getVoices()||[]}catch(e){}const th=vs.filter(sayIsTh);sayVoice=th.find(v=>v.localService)||th[0]||null;return vs.length}
+function sayMsg(b,t){const box=b&&b.closest(".ez-tools");if(!box)return;let p=box.querySelector(".ez-saymsg");
+ if(!t){if(p)p.remove();return}
+ if(!p){p=document.createElement("p");p.className="ez-note ez-saymsg";p.setAttribute("role","status");box.appendChild(p)}p.textContent=t}
+function stopSpeak(c){if(sayAud){const a=sayAud;sayAud=null;try{a.pause();a.removeAttribute("src");a.load()}catch(e){}}if(!synth)return;speakN=null;clearTimeout(sayDog);clearInterval(sayKeep);if(c!==false){try{synth.cancel()}catch(e){}}sayQ=[];document.querySelectorAll("[data-ezspeak]").forEach(b=>{b.innerHTML=SPK;b.setAttribute("aria-pressed","false")})}
+function startSpeak(n,b,deviceOnly){
+ if(speakN===n&&!deviceOnly){stopSpeak();return}
+ stopSpeak(!!(synth.speaking||synth.pending));   // cancel only when something is playing: speak() right after cancel() is lost in Chrome
+ sayMsg(b,"");const m=live.find(x=>x.n===n);if(!m)return;
+ const rec=deviceOnly?null:sayAudFor(n);
+ if(rec){   // ready-made recording: works on every phone, no Thai voice needed
+  const a=new Audio(rec.u||rec.f);sayAud=a;speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
+  const back=()=>{if(sayAud===a&&speakN===n){sayAud=null;try{a.pause()}catch(e){}startSpeak(n,b,true)}};   // file missing or blocked: device voice instead
+  a.onended=()=>{if(sayAud===a&&speakN===n)stopSpeak(false)};a.onerror=back;
+  try{const pr=a.play();if(pr&&pr.catch)pr.catch(back)}catch(e){back()}
+  return}
+ const nv=sayPick();
+ if(nv&&!sayVoice){sayMsg(b,SAY_NOVOICE);return}   // voices are known and none is Thai: say so instead of silence
+ speakN=n;b.innerHTML=`${icon("close")}หยุดฟัง`;b.setAttribute("aria-pressed","true");
+ const P=chunks(sayText(m));let started=false;
+ sayQ=P.map((p,i)=>{const u=new SpeechSynthesisUtterance(p);u.lang="th-TH";if(sayVoice)u.voice=sayVoice;u.rate=.9;
+  u.onstart=()=>{started=true};
+  if(i===P.length-1)u.onend=()=>{if(speakN===n)stopSpeak()};
+  u.onerror=e=>{if(speakN===n&&e.error!=="interrupted"&&e.error!=="canceled"){stopSpeak();sayMsg(b,/language|voice/.test(e.error||"")?SAY_NOVOICE:SAY_NOSOUND)}};
+  return u});   // kept in sayQ so the browser cannot drop them early
+ try{if(synth.paused)synth.resume()}catch(e){}
+ sayQ.forEach(u=>synth.speak(u));   // still inside the tap: iPhone/iPad only speak when started directly by the tap
+ sayDog=setTimeout(()=>{if(speakN===n&&!started&&!synth.speaking){stopSpeak();sayMsg(b,nv?SAY_NOSOUND:(sayPick()&&!sayVoice?SAY_NOVOICE:SAY_NOSOUND))}},6000);
+ if(sayVoice&&sayVoice.localService===false&&!/iPhone|iPad|Macintosh.*Safari(?!.*Chrome)/.test(navigator.userAgent))
+  sayKeep=setInterval(()=>{if(synth.speaking&&!synth.paused){try{synth.pause();synth.resume()}catch(e){}}},10000);   // Chrome online voices stop after ~15 s
+}
+if(synth){sayPick();try{if(synth.addEventListener)synth.addEventListener("voiceschanged",sayPick);else synth.onvoiceschanged=sayPick}catch(e){}}   // some browsers load the voice list late
+
+/* ---------- add to calendar ---------- */
+function calTools(m,prefix){
+ const c=(EZ.cal||{})[m.n];if(!c)return "";
+ return `<div class="ez-cal"><a class="btn ez-big" href="${esc(c.ics)}" aria-label="เพิ่มนัดประชุมครั้งที่ ${m.n}/2569 ลงปฏิทินในเครื่อง">${icon("cal")}${prefix||""}เพิ่มลงปฏิทิน</a><a class="btn ez-big" href="${esc(c.g)}" target="_blank" rel="noopener noreferrer" aria-label="เพิ่มนัดประชุมครั้งที่ ${m.n}/2569 ลง Google ปฏิทิน">${icon("cal")}Google ปฏิทิน</a><p class="ez-note">นัดประชุมครั้งที่ ${m.n}/2569 · กำหนดการอาจเปลี่ยน · ใส่ปฏิทินเพื่อติดตามเท่านั้น ไม่ใช่คำเชิญเข้าร่วม</p></div>`;
+}
+
+/* ---------- detail page ---------- */
+function enhanceDetail(n,body){
+ const m=live.find(x=>x.n===n);if(!m)return;
+ const hero=body.querySelector(".d-hero");if(!hero)return;
+ const box=document.createElement("section");box.className="ez-brief";box.setAttribute("aria-labelledby","ez-bh-"+n);
+ const showBrief=!m.pending&&(m.items||[]).length;
+ box.innerHTML=(showBrief?briefHTML(m):"")+
+  `<div class="ez-tools">${synth?`<button class="btn ez-big" type="button" data-ezspeak="${n}" aria-pressed="false">${SPK}</button>`:""}</div>`+
+  (synth?`<p class="ez-note">เสียงอ่านมาจากระบบของเครื่องท่านเอง อาจออกเสียงบางคำไม่ถูกต้อง ต้องขออภัยไว้ ณ ที่นี้ · คำที่มีเส้นประใต้คำ ท่านกดเพื่อดูความหมายได้</p>`:`<p class="ez-note">คำที่มีเส้นประใต้คำ ท่านกดเพื่อดูความหมายได้</p>`)+
+  (m.upcoming?calTools(m):"");
+ hero.after(box);
+ glossify([hero.querySelector("p"),box.querySelector("ol"),body.querySelector(".agenda")]);
+}
+new MutationObserver(()=>{
+ closePop();stopSpeak();
+ const body=$("#sheet .sheet-body");if(!body||body.dataset.ez)return;
+ const mm=location.hash.match(/^#(?:read|dl)-(\d+)$/);if(!mm||!$("#d-title"))return;
+ body.dataset.ez="detail";enhanceDetail(+mm[1],body);
+}).observe($("#sheet"),{childList:true});
+
+/* ---------- cards ---------- */
+function enhanceFeed(){
+ document.querySelectorAll("#feed .card").forEach(c=>{
+  if(c.dataset.ez)return;c.dataset.ez="1";
+  const n=+((c.id||"").match(/^m-(\d+)$/)||[])[1];if(!n)return;
+  glossify([c.querySelector(".sum")],3);
+  const m=live.find(x=>x.n===n);
+  if(m&&m.upcoming){const a=c.querySelector(".actions");if(a)a.insertAdjacentHTML("afterend",calTools(m))}
+ });
+}
+new MutationObserver(enhanceFeed).observe($("#feed"),{childList:true});
+enhanceFeed();
+
+/* ---------- upcoming box ---------- */
+(()=>{const box=$("#upnext");if(!box||box.hidden)return;const ol=box.querySelector("ol");if(!ol)return;
+ TL.filter(e=>e[5]==="plan"&&(e[1]||e[0])>=today).slice(0,3).filter(e=>String(e[3]).startsWith("นัดประชุม")).forEach(e=>{
+  const m=live.find(x=>x.n===e[6]);if(m)ol.insertAdjacentHTML("afterend",calTools(m))});
+})();
+
+/* ---------- FAQ page (#faq) ---------- */
+function openFaq(){
+ closePop();stopSpeak();
+ const faq=EZ.faq.map(([q,a])=>`<details><summary>${icon("info")}<span>${esc(q)}</span></summary><p>${esc(a).replace(/\[\[faq-link:(#[\w-]+)\|([^\]]+)\]\]/g,'<a href="$1">$2</a>')}</p></details>`).join("");
+ const gl=EZ.gl.slice().sort((a,b)=>a[0].localeCompare(b[0],"th")).map(([t,m,al])=>`<div><dt>${esc(t)}${al&&al.length?` <span class="ez-note" style="display:inline">(${al.map(esc).join(", ")})</span>`:""}</dt><dd>${esc(m)}</dd></div>`).join("");
+ $("#sheet").innerHTML=`
+ <div class="sheet-head"><span class="t">วิธีใช้และคำถามที่พบบ่อย</span><button class="iconbtn" type="button" data-copy="faq" aria-label="คัดลอกลิงก์หน้านี้">${icon("link")}</button><button class="closebtn" type="button" id="d-close">${icon("close")}ปิด</button></div>
+ <div class="sheet-body" data-ez="faq">
+  <h2 id="d-title">วิธีใช้และคำถามที่พบบ่อย</h2>
+  <p style="margin:0">โปรดกดที่คำถามเพื่ออ่านคำตอบ ด้านล่างมีความหมายของคำที่พบบ่อยในการประชุมแบบเข้าใจง่าย หวังว่าจะช่วยให้ท่านติดตามงานของคณะกรรมาธิการได้สะดวกขึ้น</p>
+  <section class="d-sec"><h3>${icon("info")}คำถามที่พบบ่อย</h3><div class="ez-faq">${faq}</div></section>
+  <section class="d-sec" id="ez-glossary"><h3>${icon("book")}คำศัพท์ที่ควรรู้ (${EZ.gl.length} คำ)</h3><p class="ez-note">คำอธิบายอย่างง่ายสำหรับผู้อ่านทั่วไป ไม่ใช่คำนิยามทางกฎหมาย</p><dl class="ez-gl">${gl}</dl></section>
+  <button class="closebtn" type="button" data-close-sheet style="justify-self:center">${icon("close")}ปิด กลับหน้าหลัก</button>
+ </div>`;
+ const dlg=$("#detail");if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}
+ $(".sheet-body").scrollTop=0;$("#d-close").focus();
+}
+function ezRoute(){if(!termsOk||location.hash!=="#faq")return;try{closeReels()}catch(e){}openFaq()}
+
+/* entry points: a help strip under the three big buttons, and a footer link */
+const quick=$("#quick");
+if(quick)quick.insertAdjacentHTML("afterend",`<a class="ez-help" href="#faq">${icon("info")}<span>วิธีใช้งานและคำถามที่พบบ่อย<small>พร้อมความหมายของคำที่ใช้ในการประชุมแบบเข้าใจง่าย</small></span></a>`);
+const tl=document.querySelector('footer a[href="#terms"]');
+if(tl&&tl.parentElement)tl.parentElement.insertAdjacentHTML("afterend",`<p><a href="#faq">วิธีใช้และคำถามที่พบบ่อย</a></p>`);
+
+/* events */
+document.addEventListener("click",e=>{
+ const g=e.target.closest("button.gl");
+ if(g){e.preventDefault();if(popBtn===g)closePop();else openPop(g);return}
+ if(e.target.closest("[data-ezclose]")){closePop();return}
+ if(pop&&!e.target.closest(".ez-pop"))closePop();
+ const sp=e.target.closest("[data-ezspeak]");
+ if(sp&&synth){startSpeak(+sp.dataset.ezspeak,sp)}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&pop){e.preventDefault();e.stopPropagation();closePop()}},true);
+window.addEventListener("hashchange",()=>{stopSpeak();ezRoute()});
+window.addEventListener("pagehide",stopSpeak);
+$("#g-ok").addEventListener("click",ezRoute);
+$("#detail").addEventListener("close",()=>{closePop();stopSpeak();
+ const b=$("#sheet .sheet-body");if(b&&b.dataset.ez==="faq"&&location.hash==="#faq"){try{history.replaceState(null,"","#quick")}catch(e){}}});
+ezRoute();
+})();
+</script>
