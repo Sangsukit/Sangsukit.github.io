@@ -1,66 +1,8 @@
 {
- "updated": "2026-12-06T18:00:21Z",
- "feeds_ok": 14,
+ "updated": "2026-12-07T00:24:29Z",
+ "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
-   },
-   "outlets": 1,
-   "count": 4,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
-   },
-   "items": [
-    {
-     "title": "อนุสรณ์ เตือนรัฐบาล เร่งลงทุนความมั่นคงปลอดภัยทางไซเบอร์ 4 มิติ",
-     "url": "https://www.matichon.co.th/politics/news_6005083",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-06T12:58:01Z"
-    },
-    {
-     "title": "ราคา Bitcoin ร่วงหนัก! เซ่นภัยไซเบอร์ยุคควอนตัม NSA ผนึกบิ๊กเทคฯ เตือนเร่งยกระดับความปลอดภัย",
-     "url": "https://www.thairath.co.th/money/investment/digital_assets/2976298",
-     "lang": "th",
-     "outlet_th": "ไทยรัฐ",
-     "outlet_en": "Thairath",
-     "date": "2026-12-04T03:49:33Z"
-    },
-    {
-     "title": "ตร.ไซเบอร์ ทลายแก๊งเวียดนาม หลอกเหยื่อวิดีโอคอลโชว์ของลับ บันทึกภาพนำมาแบล๊กเมล์เรียกเงิน",
-     "url": "https://www.matichon.co.th/local/crime/news_6004913",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-06T10:28:11Z"
-    }
-   ]
-  },
   {
    "id": "crops",
    "th": "ราคาพืชผลและเกษตรกร",
@@ -84,9 +26,9 @@
    },
    "parent": null,
    "meeting": {
-    "n": 40,
-    "date": "2026-11-23",
-    "url": "agriculture/2569/#read-40"
+    "n": 41,
+    "date": "2026-11-30",
+    "url": "agriculture/2569/#read-41"
    },
    "items": [
     {
@@ -116,44 +58,52 @@
    ]
   },
   {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
    "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 2,
    "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
    },
    "meeting": {
-    "n": 11,
-    "date": "2026-11-12",
-    "url": "committee-archive-2569/sub-disaster.html#read-11"
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
    },
    "items": [
     {
-     "title": "\"ชัชชาติ\" ติดตามสถานการณ์ฝุ่น PM 2.5 ใน กทม. จับตา 9-10 ธ.ค. ค่าฝุ่นอาจสูงขึ้น",
-     "url": "https://www.thairath.co.th/news/local/bangkok/2976699",
+     "title": "อนุสรณ์ เตือนรัฐบาล เร่งลงทุนความมั่นคงปลอดภัยทางไซเบอร์ 4 มิติ",
+     "url": "https://www.matichon.co.th/politics/news_6005083",
      "lang": "th",
-     "outlet_th": "ไทยรัฐ",
-     "outlet_en": "Thairath",
-     "date": "2026-12-06T13:06:29Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-06T12:58:01Z"
+    },
+    {
+     "title": "ตร.ไซเบอร์ ทลายแก๊งเวียดนาม หลอกเหยื่อวิดีโอคอลโชว์ของลับ บันทึกภาพนำมาแบล๊กเมล์เรียกเงิน",
+     "url": "https://www.matichon.co.th/local/crime/news_6004913",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-06T10:28:11Z"
     }
    ]
   },
@@ -196,48 +146,6 @@
      "outlet_th": "อินโฟเควสท์",
      "outlet_en": "InfoQuest",
      "date": "2026-12-06T07:38:59Z"
-    }
-   ]
-  },
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "military/2569/sub-holistic.html#read-20"
-   },
-   "items": [
-    {
-     "title": "Border security tops Malaysia's agenda for Anwar-Anutin talks",
-     "url": "https://www.bangkokpost.com/thailand/general/3367444/border-security-tops-malaysias-agenda-for-anwaranutin-talks",
-     "lang": "en",
-     "outlet_th": "บางกอกโพสต์",
-     "outlet_en": "Bangkok Post",
-     "date": "2026-12-06T06:18:00Z"
     }
    ]
   },
