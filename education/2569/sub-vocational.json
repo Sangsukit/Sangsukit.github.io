@@ -1,5 +1,49 @@
 [
  {
+  "n": 36,
+  "date": "2026-12-15",
+  "time": "13.30",
+  "room": "ห้องประชุม 203 ชั้น 2 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dPHtqUEC2kktHv7v2NvAnDucG1whmHlPq0eNndgxxnfMDega0McPPER4CfmmwayI2KWWPF6R9idPntR-PaZYQq5i2ibKUdM-unIspJjYoAe-2vb40uEddpDAOoQytTzcMjh1OwKp1HWDAoyyBCz24lY3p_ocKp6Ge7bokA==&ref=11314989"
+   },
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=OVMI6ga4Y3GExll2izZFZfufE7ptQHi6proO4ql3za5OOeaWGT17gSvMMpO52bpG1tqT-pfK7Fw1UKONr4L9Sl-tTvqBeYncSIPS9cEl-sQaVPT8lSWoRQUDJinEu9AA-2cFzAVxt9pc_zq6dLjMyx1ru6yuMUlzzxr4ig==&ref=11324845"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=Nq_BI6iTs6w6DoRu9R4"
+   }
+  ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "นัดประชุม: ข้อเสนอแนะเรื่องการส่งเสริมความสามารถในการแข่งขันตามการประเมิน PISA",
+  "summary": "การประชุมวันอังคารที่ 15 ธันวาคม 2569 เวลา 13.30 น. ห้องประชุม 203 ชั้น 2 อาคารรัฐสภา วาระคือพิจารณาข้อคิดเห็นและข้อเสนอแนะจากหน่วยงานที่เกี่ยวข้องเกี่ยวกับแนวทางการส่งเสริมความสามารถในการแข่งขัน (PISA) โดยเชิญคณะทำงานจัดทำข้อเสนอแนะเชิงนโยบายเรื่องนี้เข้าร่วมประชุม สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "ข้อคิดเห็นและข้อเสนอแนะจากหน่วยงานที่เกี่ยวข้อง เรื่องแนวทางการส่งเสริมความสามารถในการแข่งขัน (PISA)",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "PISA",
+   "การศึกษา",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุม 203 ชั้น 2 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 35,
   "date": "2026-11-25",
   "time": "13.30",

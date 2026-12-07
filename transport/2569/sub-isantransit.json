@@ -7,11 +7,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=oZizdBmx2LgE-rO8j8KLvHh3yX_uqLm-nI7S4IWJXuGrJVcL7LaRA2lTZFW1Ho9aZsZBN01u4QCSKHlTDaIbxaSakVgIBNxxoS5EFU6t8MVRI9Js5EdnegC0Tvkd6G6acGbKpk_ypbbu5uiwaRKEGNORKIFv0AnpDJg1vg==&ref=11236134"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Un2XsN0QkhPK8juRuTthaOvP9MY6cXf5S0UNBacPWOUrZx8pQTKHs9SLPF4VDOa9WAVCOyZxSyLtffgfmUT_8sVrhe6fmz8FztJNqhYvISARmhZiucBxpKd1gPF12wPB-hr8dv6q-7WTz9An4V3sjFgxUSvoB1vObdlAPQ==&ref=11236134"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1CTD2-cQpo66H4R-nuL4g23RI2PcDr66q6aW8fEQ0NEd5bTqn-PqSTUynFHfpmxprTMdK5Eq00qXOTSqwucIlxilyoPK27EonG-bMRmhrLqFFuG64yZ7cyn-dhs8xG-u-S_M9AMxFoV0TiU09altQdl97_H24pyL8ZIQsQ==&ref=11324619"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=coLuOy19fM9KqMXHAZg"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=NbQzS3evk9f4soOUDAI"
    }
   ],
   "media": {
@@ -40,30 +44,39 @@
     }
    ]
   },
-  "chair": "",
-  "chair_role": "",
-  "headline": "บทเรียนการเดินรถโดยสารสาธารณะในเชียงใหม่ ขอนแก่น และภูเก็ต",
-  "summary": "นัดประชุมวันพฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น. ห้องประชุม 202 ชั้น 2 อาคารรัฐสภา โดยที่ประชุมเมื่อวันที่ 18 พฤศจิกายน 2569 มีมติให้งดการประชุมวันพุธที่ 25 พฤศจิกายน 2569 และนัดประชุมครั้งถัดไปในวันนี้ วาระคือการพิจารณารูปแบบการบริหารจัดการเดินรถโดยสารสาธารณะ บทเรียนจากการดำเนินงาน ปัญหา อุปสรรค และแนวทางการพัฒนาในจังหวัดเชียงใหม่ จังหวัดขอนแก่น และจังหวัดภูเก็ต โดยเชิญผู้แทนผู้ให้บริการเดินรถโดยสารสาธารณะในทั้งสามจังหวัดเข้าร่วมประชุม ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "chair": "นางธารนี ปรีดาสันติ์",
+  "chair_key": "tharanee",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "บทเรียนจากภาคเอกชนที่เดินรถโดยสารสาธารณะในเชียงใหม่ ภูเก็ต และขอนแก่น",
+  "summary": "ที่ประชุมรับฟังข้อมูลและความคิดเห็นจากผู้แทนภาคเอกชนที่มีประสบการณ์พัฒนาระบบขนส่งสาธารณะในจังหวัดเชียงใหม่ ภูเก็ต และขอนแก่น ที่เชียงใหม่ ผู้ให้บริการรถโดยสารประสบปัญหาขาดทุนสะสม ผู้ใช้บริการไม่พอกับต้นทุน เส้นทางทับซ้อนกับบริการของภาครัฐและองค์กรปกครองส่วนท้องถิ่น (อปท.) และการแข่งขันกับบริการเรียกรถผ่านแอปพลิเคชัน จึงต้องลดเส้นทาง ที่ภูเก็ต บริการรถโดยสารในเส้นทางท่องเที่ยวมีรายได้ และใช้รถโดยสารไฟฟ้าและเทคโนโลยีการชำระเงิน แต่ค่าโดยสารยังค่อนข้างสูงสำหรับคนในพื้นที่ การขออนุญาตปรับเส้นทางล่าช้า และยังขาดป้ายหยุดรถและศาลาพักคอย ที่ขอนแก่น ภาคเอกชน อปท. และผู้ประกอบการเดิมร่วมมือกันโดยรวบรวมสิทธิการเดินรถเดิมมาบริหารร่วมกัน พัฒนาป้ายหยุดรถอัจฉริยะ และหารายได้เพิ่มจากการโฆษณา พร้อมเสนอระบบขนส่งตามความต้องการเดินทาง (On-Demand Transport) และกลไกสนับสนุนทางการเงิน ที่ประชุมมีข้อสังเกตให้ภาครัฐ อปท. และภาคเอกชนวางแผนร่วมกันและเปิดโอกาสให้ผู้ประกอบการท้องถิ่นเดิมมีส่วนร่วม พิจารณาปรับปรุงกฎหมายให้ อปท. มีอำนาจบริหารขนส่งสาธารณะในพื้นที่ชัดเจนและทดลองบริการรูปแบบใหม่ได้ โดยกรมการขนส่งทางบกเป็นทั้งผู้กำกับมาตรฐานและผู้สนับสนุน ศึกษากลไกเงินอุดหนุนและรายได้ทางอ้อม และกำหนดเส้นทาง ค่าโดยสาร และรูปแบบบริการให้เหมาะกับพื้นที่และความสามารถในการจ่ายของประชาชน ที่ประชุมรับทราบข้อมูลเพื่อประกอบการศึกษา และพิจารณากรอบการจัดทำรายงานการศึกษา โดยให้อนุกรรมาธิการเสนอหัวข้อและกำหนดผู้รับผิดชอบแต่ละส่วนในการประชุมครั้งถัดไป",
   "items": [
    [
-    "รูปแบบการบริหารจัดการเดินรถโดยสารสาธารณะ บทเรียน ปัญหา อุปสรรค และแนวทางการพัฒนาในเชียงใหม่ ขอนแก่น และภูเก็ต",
-    "วาระที่ 3",
+    "ข้อมูลจากภาคเอกชนที่เดินรถโดยสารสาธารณะในเชียงใหม่ ภูเก็ต และขอนแก่น: ปัญหา อุปสรรค และข้อเสนอ",
+    "รับฟังข้อมูล",
+    "sub"
+   ],
+   [
+    "ข้อสังเกต: ความร่วมมือและผู้ประกอบการเดิม การปรับปรุงกฎหมายและการกระจายอำนาจ เงินอุดหนุน และบริการที่เหมาะกับพื้นที่",
+    "ข้อสังเกต",
+    "sub"
+   ],
+   [
+    "กรอบการจัดทำรายงานการศึกษา: ให้อนุกรรมาธิการเสนอหัวข้อและกำหนดผู้รับผิดชอบในการประชุมครั้งถัดไป",
+    "มอบหมาย",
     "sub"
    ]
   ],
   "tags": [
    "ขนส่งสาธารณะ",
-   "รถโดยสารสาธารณะ",
-   "วาระการประชุม"
+   "รถโดยสารไฟฟ้า",
+   "กระจายอำนาจ"
   ],
-  "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุม 202 ชั้น 2 อาคารรัฐสภา"
-  }
+  "places": [
+   "เชียงใหม่",
+   "ภูเก็ต",
+   "ขอนแก่น"
+  ],
+  "upcoming": false
  },
  {
   "n": 4,
@@ -73,17 +86,16 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qdFGMvzhYOwLbBd7CeyC7Figf-pehzexvoJehQ-WF_uBal4QOlkVSfOBNvtUEbU5_abZEW89iPjUX1qTIzSxXXAy1SGX_h49abei2utJcOU0_5MoMuE6_0gBu0uGJTYf53Fuk943o3xBZwDR8qpMsbo293sPP-lWlZHb8A==&ref=11174785",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=l-SphxPzS__n-1N8jAzN5Xve5TKS89CDymRgOkxEze3TO_GYeUkAIXi4Qr2Ib85HL6f8xY_R1reREpnsGf67NM2qdv9-ujacidrKmYk-e5xT5tDNpG8-78ipFJiE7snnqO6-isiZZxA0yx7X44EgxeNA8v8SDgcwZ5bj7g==&ref=11174785",
     "size": 106411
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lh_We3Vw7jBRF4HiPuntWRnhkGkim-Kc2ACpBappx8qlg8N6nDbFAtaXc08vtU89ckoqDR9Shykn1-cKJnbs_H7Snn-j6WClnlSKAIvTA6hMe6Qpk_YAcS-bnJHlboeVNAiuLZB1Lk_kWeVSQDINGqUJ6juY7U7BvKn8fg==&ref=11216864",
-    "size": 4520257
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=mW6nAWkvXMNaPEe42MCCtJxc_StAGir2sfFswxJnpffPPXUV-RcrAC7jKtfKJCXXBwvV_bEQdAhT8dl1s_Hqatg6QW286CNuhdUtmQfoN4vk46P6vaH6kTGC5Ant1cZDKa3kWPW8K8AfBoC_NFpQCeJh5rNfCwe61jqo7A==&ref=11216864"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=q6t7QFVWmv0aOyhoV2M"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=WG6jjE8Pt_zNgJI9UDM"
    }
   ],
   "media": {

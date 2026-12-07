@@ -1,5 +1,54 @@
 [
  {
+  "n": 34,
+  "date": "2026-12-15",
+  "time": "08.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Uv18UkX4LNqHVZ2GM-7IcxWBtWGASvWQ8vPZFlsXT1qHKD-qAj9_wAqRk2JaarsWslJCgcBuigjX9nPNOr2VWnB-IgJZm9UBbVkHyBWzq3KP609XvEDtcICIKV98MG3ZqPI4xg5oE3u-se5ImPuntK0BdiPRAdxDcDUWAw==&ref=11305423",
+    "size": 113831
+   },
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XcPVqMV32J9tY5ted_Bauno1Q1zSQ5bH25_opr9Vt0FnLA9YYh6uGQ_K7QaavOY49pzamN0dnJ4UetJW5ab5gFtcE1AsvQnFACEtIKiVPqfXbsH3cXRLGONeXSHukyf2ohC-3YgaQGDEHbA5IGQgdU6OMDiruTXAVuTnhg==&ref=11305488",
+    "size": 113831
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=P8MTdwVBK40MPLzUjiA"
+   }
+  ],
+  "media": {},
+  "chair": "นายประพนธ์ ตั้งศรีเกียรติกุล",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "upcoming": true,
+  "headline": "ผลกระทบต่อสุขภาพจากสารพิษในขยะอุตสาหกรรม จังหวัดปราจีนบุรี",
+  "summary": "การประชุมวันอังคารที่ 15 ธันวาคม 2569 เวลา 08.00 น. ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม (คณะกรรมาธิการมีมติงดประชุมวันอังคารที่ 8 ธันวาคม) วาระคือการพิจารณาศึกษาและติดตามสถานการณ์และผลกระทบของสารพิษจากขยะอุตสาหกรรมต่อสุขภาพของประชาชน ทั้งในระยะสั้นและระยะยาว รวมถึงความเสี่ยงต่อการเกิดโรคและภาวะแทรกซ้อนจากการสัมผัสสารพิษในพื้นที่จังหวัดปราจีนบุรี โดยเชิญกรมการแพทย์และกรมควบคุมโรคเข้าร่วมประชุม สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "สถานการณ์และผลกระทบต่อสุขภาพของประชาชนจากสารพิษในขยะอุตสาหกรรม ทั้งระยะสั้นและระยะยาว ในพื้นที่จังหวัดปราจีนบุรี",
+    "วาระที่ 3",
+    "other"
+   ]
+  ],
+  "tags": [
+   "ขยะอุตสาหกรรม",
+   "สารพิษ",
+   "อนามัยสิ่งแวดล้อม"
+  ],
+  "places": [
+   "ปราจีนบุรี"
+  ],
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 33,
   "date": "2026-12-01",
   "time": "08.00",
@@ -7,11 +56,17 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TSV6270LyeZaj4Jc8VxAbUnkvcbL8MLlEen7fIFfoo0FEJme4AyDxnZ7SlUYo8lPYOoUpkAjHdzmutCC6xYoB7KZmnwbmuZkPYeXX5C7DGgCbOMvz5O2lo6X5Z90FmqIqQ4JbAovQtOJfwgnfGPowrEI3lgizGz3YXn79Q==&ref=11254123"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_FBKNaa10FYRc5DbsuqGuxkAcf2PUxGdW0DFik5qCJ2JHF7h944TWgwPa_BDiYHObhr_0QGDmM96nWOlAk7arymYgjFtuQSKWCjQ3L67TpyEIq42Nn7mJ033IWPFXPIDU3dj40NBkNOqUaW_aslY7kY7os1SuGkhlNpFAA==&ref=11254123",
+    "size": 134688
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m2WLoZVfAo82eujif3M7BgJyeIU_7KgfDjPDJoDNfB8bRh1900XJV7SKWV3Gv7LodrNpJ3V9fbTueQnLf8iXFiG2_RoQGEIb3xsfFTxkRby2ZzXi8Pyai-xvjLI_RVaWtCB3ektbm7p00ieHNso0JSjSl1VZBIY5SsNK9w==&ref=11305061",
+    "size": 4720936
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=o1qJ6HHWN1w1LkSRMAw"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=FrWy8LM31EJoD_8SqS8"
    }
   ],
   "media": {
@@ -42,27 +97,28 @@
   },
   "chair": "นายประพนธ์ ตั้งศรีเกียรติกุล",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
-  "headline": "การดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)",
-  "summary": "การประชุมวันอังคารที่ 1 ธันวาคม 2569 เวลา 08.00 น. ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา ตามหนังสือนัดประชุม วาระคือการพิจารณาศึกษาการดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.) ตามพระราชบัญญัติกองทุนสนับสนุนการสร้างเสริมสุขภาพ พ.ศ. 2544 เช่น เจตนารมณ์และบทบาทภารกิจของกองทุน ผลการดำเนินงานของโครงการ การบริหารรายได้และงบประมาณ การจัดสรรเงินสนับสนุนแก่หน่วยงานภายนอก การบริหารเงินสะสมและทรัพย์สิน กลไกกำกับดูแลและประเมินผล และแนวทางปรับปรุงกฎหมายหรือการบริหารกองทุน โดยเชิญผู้จัดการกองทุนสนับสนุนการสร้างเสริมสุขภาพเข้าร่วมประชุม สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "headline": "ศึกษาการบริหารงบประมาณของ สสส. และเลื่อนวันเสวนาบัตรทอง",
+  "summary": "การประชุมวันอังคารที่ 1 ธันวาคม 2569 คณะกรรมาธิการพิจารณาศึกษาการบริหารจัดการงบประมาณของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.) เพื่อให้เกิดผลลัพธ์ด้านสุขภาพที่ยั่งยืนและลดภาระค่าใช้จ่ายด้านสุขภาพของประเทศ ตามที่คณะกรรมาธิการวิสามัญกิจการวุฒิสภามีมติมอบหมายให้คณะกรรมาธิการศึกษาแนวทางการปฏิรูปการบริหารและระบบการเงินของ สสส. โดยเชิญผู้จัดการ สสส. และเจ้าหน้าที่ที่เกี่ยวข้องมาให้ข้อมูล ผู้แทน สสส. ชี้แจงว่า สสส. เป็นองค์การมหาชนตามพระราชบัญญัติกองทุนสนับสนุนการสร้างเสริมสุขภาพ พ.ศ. 2544 มุ่งเน้นการปรับเปลี่ยนพฤติกรรมสุขภาพของประชาชน และการปรับสภาพแวดล้อมและสังคมให้เอื้อต่อการมีสุขภาพที่ดี มีบทบาทสนับสนุนงบประมาณและขับเคลื่อนงานผ่านโครงการของภาคีเครือข่าย ไม่ได้เป็นหน่วยปฏิบัติการโดยตรงและไม่มีสถานพยาบาลของตนเอง งานแบ่งเป็นสามกลุ่มหลัก คือ งานเชิงประเด็น เช่น การควบคุมยาสูบ เครื่องดื่มแอลกอฮอล์ และอุบัติเหตุ งานเชิงพื้นที่และกลุ่มประชากร และงานสนับสนุนระบบ รายได้มาจากเงินบำรุงกองทุนที่จัดเก็บเพิ่มจากภาษีสรรพสามิตยาสูบและเครื่องดื่มแอลกอฮอล์ในอัตราร้อยละ 2 และเงินคืนจากโครงการที่ใช้จ่ายไม่หมด การจัดสรรทุนมีผู้ทรงคุณวุฒิกลั่นกรองโครงการ กำหนดอำนาจอนุมัติตามวงเงิน มีคณะกรรมการกองทุนกำกับ และมีคณะกรรมการประเมินผลซึ่งคณะรัฐมนตรีแต่งตั้งเป็นผู้ตรวจสอบ ผู้แทน สสส. ระบุข้อจำกัดว่า สสส. ไม่ใช่หน่วยงานบังคับใช้กฎหมาย และการวัดผลสัมฤทธิ์ต้องใช้เวลา พร้อมเสนอแนวทางปรับปรุงกฎระเบียบและยกระดับระบบงานของกองทุนใน 4 ด้าน ได้แก่ ยุทธศาสตร์ ระบบสนับสนุนทุนและภาคีเครือข่าย ธรรมาภิบาลและความรับผิดชอบ และการสื่อสารสร้างความเชื่อมั่น คณะกรรมาธิการมีข้อสังเกตและข้อเสนอแนะ เช่น ควรมุ่งเน้นผลลัพธ์ที่เป็นรูปธรรม เชื่อมงานวิจัยกับการตัดสินใจเชิงนโยบาย ติดตามผลตั้งแต่ผลผลิตจนถึงผลกระทบต่อสุขภาพประชากร จัดสรรทุนให้สอดคล้องกับเป้าหมายและหลักฐานเชิงประจักษ์ เสริมธรรมาภิบาล ความโปร่งใส และการประเมินผลโดยอิสระ วางแผนการเงินระยะยาว กำหนดหลักเกณฑ์การต่อ ปรับปรุง ยุติ หรือส่งต่อโครงการให้ชัดเจน ต่อยอดกลไกที่มีอยู่เดิมโดยไม่สร้างงานซ้ำซ้อน และบูรณาการกับกลไกระดับจังหวัดตามร่างข้อบังคับที่คณะกรรมการกองทุนเห็นชอบเมื่อวันที่ 24 พฤศจิกายน โดยนำร่องในสามถึงห้าจังหวัดในปี 2570 นอกจากนี้ ที่ประชุมเห็นชอบให้เลื่อนเสวนา “เรื่องจริง ร่าง พ.ร.บ. บัตรทอง | กมธ. ว่าไง?” ตอนที่ 5 จากวันพุธที่ 9 ธันวาคม เป็นวันพุธที่ 23 ธันวาคม เวลา 10.00–15.00 น. ห้องจัดประชุมสัมมนา B1-2 อาคารรัฐสภา เนื่องจากสัปดาห์เดิมมีการอภิปรายไม่ไว้วางใจคณะรัฐมนตรีตามรัฐธรรมนูญ มาตรา 151",
   "items": [
    [
-    "การดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.) ตามพระราชบัญญัติกองทุนสนับสนุนการสร้างเสริมสุขภาพ พ.ศ. 2544",
-    "วาระที่ 3",
+    "การบริหารจัดการงบประมาณของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.) เพื่อผลลัพธ์ด้านสุขภาพที่ยั่งยืน (มีข้อสังเกตและข้อเสนอแนะ)",
+    "พิจารณาศึกษา",
     "other"
+   ],
+   [
+    "การเลื่อนเสวนา “เรื่องจริง ร่าง พ.ร.บ. บัตรทอง | กมธ. ว่าไง?” ตอนที่ 5 เป็นวันพุธที่ 23 ธันวาคม 2569",
+    "เห็นชอบ",
+    "seminar"
    ]
   ],
   "tags": [
    "สสส.",
-   "สร้างเสริมสุขภาพ"
+   "สร้างเสริมสุขภาพ",
+   "ธรรมาภิบาล",
+   "บัตรทอง",
+   "เสวนา"
   ],
-  "places": [],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 429 ชั้น 4 อาคารรัฐสภา"
-  }
+  "places": []
  },
  {
   "n": 32,
@@ -72,21 +128,26 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2blgY_zP6y_EBm50qdIPjEhalBs3P18VcZmwbF-vGeSp_fC0YJjV2wXdg79KrjELuw6L0ECmNLsJ0_x6PYsUrF9htuivgeje9G26Zo3Dj82uNJPOxiFqaAWxKZDxtMIfe27mOD7d0z8hAOOUtq9DTTvN3QgKqsq-_7RrPA==&ref=11165792",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WuGustWyVQMDe8xZx2Ko4XXscY2NJYTKROKD3dHGp47c2O-Mt1L89gbq53IywGBUzbU75kxyhYyLm4EVbZhGd-uXCgpuBKfP3SEagqx4E5o2w65ghdRD5SSo8_wthmpPAketvrvGus0g-SBdTusEMM2D07PTJxXESmBdzA==&ref=11165792",
     "size": 135726
    },
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=OqIiR-asLHoGXweEsY46RG9mrWPuazcc65Y2Nn9UAXiDpiIYhPR3A1OaVTX0LNdIE9y9jyNtNoVQaGy2bWFcJTcgAMFGiBXZM440OZS98AbXu6oq3R0KCNJo77Xr26KrcF9qGimEZTivDCgDkiColgnMLzhP2W6X7IDtkQ==&ref=11194806",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_N4UfKLoGVSARLIriPwEmP3y2tZs9okGw6vjhOJxo9Z6ELefPZDt_EOkY1-jlZjy7_78HtlqBE2A9yx4VrOXWy0PNLfJITXv1aiL8S28Ch2efQyP2zf4fv9vjvznkpPy9isr4o39RqwnoxASCfDTArw8DlIgtBkdacBEsw==&ref=11194806",
     "size": 135726
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nxhrmutsTFn7LISjWHPC5jDJpLO5Ak28Qa2Y-VoaMCGjLFM2bqlqrwwgZbMoXv_B884VLO7GT37lS4AzbEflrqKQlBMJEAfquDochq-3eGgts9DTuiL0hry0iKhNzC3GGl_jYm6fgAd-sEkoSGdveJfBViH23K9gvZ3b6A==&ref=11253863"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p6XkONFBRW2-wMWoIKjvFJmdM0DUE6L2DQDtm-7-hVIhGd3mg_JBOzzCWadaKftLrKKyd9Fc9ugTgWuHUTBmmtiQpv15N1VYhHnG_L_ne3zbZiOaOFSpVUkcLoYyLQzeQtvvimGOyRWa3VHyP95-ijLMachOH00S6cHsMg==&ref=11253863",
+    "size": 974596
+   },
+   {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=FVjBwty9iao5ThdDeq7LBhPc_t7Wi3Vd6u5ZnkCjU42Nw0hqZk5tsomPH9Q-0IWe66AIDKch683Fr_joM9dILeC9JkXxHsYCEiUqR-J9idRwp9b-leN04EL-MH685sbOVVT8xPcmi1MC1wqd0xJiTkCj8anxhnSAY-zi7Q==&ref=11305069"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=8s-20DfRf3tPEa1NcaE"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=sZa-VHryEiL2ZNvDbNQ"
    }
   ],
   "media": {

@@ -7,11 +7,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZgnfsfVd_3MxiI12C2FhgTF-caPFBhEYF7Okm1D12cEU0B-t-xhhDl0MqSXkl4mmXBpk-rwaV-3akWb0PQQ5DkaGYEvLJYjHnflh0MpyclOjYqf4irxlzlQIFEPY2lDvEPAA9fuEj1Fu6pGJ0Vcs6L9Q8_44tXojaFPrOA==&ref=11265312"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bXFzk6XNlhV80FNEU0MrVDmrLtgeM7z7JB0wArTCUsDvnoQ71MzRyZOtzC3NWISt1OdoargHk7QLYurBVNb20NIawOxBYtHhyI3PryzxLP0Nc78dJ_XfTAvDaZQQLyB7WZcvACQdZyU95-yQRvio86bzzs_nY7Evb-ttlA==&ref=11265312"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hLgA-VqxnPl9Y1RXlh2bYSCVLbcDkY3DuW1SXvi3zSk0N_qscZrRQSc4lkpHVj_9ghFWyij7LQznnENmWdD16c7q7yEEQQmVhVeJimMRYnzccbzyzCwyfhAW3crVB5sYSXBCzdk6890VKMaYAKnvlHON69iIFVTu13fS4Q==&ref=11305951"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=EcvPD01NS_avIUiZlCU"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=CKs4pRjMn8qHepcTO9E"
    }
   ],
   "media": {
@@ -43,26 +47,29 @@
   "chair": "",
   "chair_role": "",
   "agenda_only": true,
-  "headline": "พิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
-  "summary": "ระเบียบวาระ: รับรองบันทึกการประชุมครั้งที่ 28/2569 (17 พฤศจิกายน 2569) และพิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการการกฎหมาย และการยุติธรรม วุฒิสภา วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม",
+  "headline": "กองบุญสวัสดิการชุมชนในจังหวัดสุรินทร์ และข้อเสนอเรื่องค่าตอบแทนอาสาสมัครคุมประพฤติ",
+  "summary": "ระเบียบวาระ: รับรองบันทึกการประชุมครั้งที่ 28/2569 (17 พฤศจิกายน 2569) พิจารณารวบรวมข้อมูลเบื้องต้นเกี่ยวกับเรื่องร้องเรียนขอให้ตรวจสอบการบริหารงานของกองบุญสวัสดิการชุมชนแห่งหนึ่งในจังหวัดสุรินทร์ และการจ่ายเงินอุดหนุนให้แก่สมาชิกว่าเป็นไปโดยชอบหรือไม่ ซึ่งเป็นข้อร้องเรียนที่ยังไม่มีการวินิจฉัย และพิจารณาความคิดเห็นและข้อเสนอแนะจากโครงการสมาชิกวุฒิสภาพบประชาชน กลุ่มภาคตะวันออกเฉียงเหนือ (ตอนบน) ที่เสนอให้กรมคุมประพฤติจัดสรรงบประมาณเป็นค่าตอบแทนแก่อาสาสมัครคุมประพฤติ เช่นเดียวกับอาสาสมัครสาธารณสุข และขอให้เพิ่มอาสาสมัครบังคับคดีและอาสาสมัครยุติธรรมชุมชน ซึ่งคณะกรรมาธิการมอบหมายให้คณะอนุกรรมาธิการพิจารณา (วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ ข้อความนี้จึงเป็นระเบียบวาระตามหนังสือนัดประชุม ไม่ใช่มติที่ประชุม)",
   "items": [
    [
-    "เรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
-    "พิจารณาตามระเบียบวาระ",
-    "law"
+    "เรื่องร้องเรียนขอให้ตรวจสอบการบริหารงานของกองบุญสวัสดิการชุมชนแห่งหนึ่งในจังหวัดสุรินทร์ และการจ่ายเงินอุดหนุนแก่สมาชิก",
+    "รวบรวมข้อมูลเบื้องต้น",
+    "complaint"
+   ],
+   [
+    "ข้อเสนอจากโครงการสมาชิกวุฒิสภาพบประชาชน: ค่าตอบแทนอาสาสมัครคุมประพฤติ และการเพิ่มอาสาสมัครบังคับคดีและอาสาสมัครยุติธรรมชุมชน",
+    "ได้รับมอบหมายจากคณะกรรมาธิการ",
+    "other"
    ]
   ],
   "tags": [
-   "เรื่องที่ได้รับมอบหมาย"
+   "สวัสดิการชุมชน",
+   "อาสาสมัครคุมประพฤติ",
+   "เรื่องร้องเรียน"
   ],
-  "places": [],
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุม 401 ชั้น 4 อาคารรัฐสภา"
-  }
+  "places": [
+   "สุรินทร์"
+  ],
+  "upcoming": false
  },
  {
   "n": 28,
