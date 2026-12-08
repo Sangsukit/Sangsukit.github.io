@@ -1,100 +1,8 @@
 {
- "updated": "2026-12-08T04:29:41Z",
+ "updated": "2026-12-08T18:48:39Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 1,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 23,
-    "date": "2026-12-02",
-    "url": "military/2569/sub-holistic.html#read-23"
-   },
-   "items": [
-    {
-     "title": "นายกฯ เปิดทำเนียบฯ ต้อนรับนายกฯ มาเลเซีย หารือความร่วมมือชายแดน-เศรษฐกิจ-พลังงาน",
-     "url": "https://www.matichon.co.th/politics/news_6006404",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T03:23:34Z"
-    },
-    {
-     "title": "นายกฯ มาเลเซียเยือนไทย วันนอร์ เชื่อราบรื่น แนะนำผู้อำนวยความสะดวกชายแดนใต้ จ่อเจรจารอบใหม่ต้น ม.ค.",
-     "url": "https://www.matichon.co.th/politics/news_6006383",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T03:11:04Z"
-    }
-   ]
-  },
-  {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
-   },
-   "items": [
-    {
-     "title": "นพดล เตือน เมื่อผู้โจมตีทางไซเบอร์ ใช้ซูเปอร์อินเทลลิเจนซ์โจมตี แต่ภาครัฐตอบโต้ด้วยความเร็วแบบราชการ",
-     "url": "https://www.matichon.co.th/article/news_6006444",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T03:46:12Z"
-    }
-   ]
-  },
   {
    "id": "disaster",
    "th": "น้ำท่วมและภัยพิบัติ",
@@ -109,8 +17,8 @@
     "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
     "alt_en": "A flooded street and houses"
    },
-   "outlets": 1,
-   "count": 1,
+   "outlets": 3,
+   "count": 4,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
     "en": "Subcommittee on National Disaster Management",
@@ -128,50 +36,220 @@
    },
    "items": [
     {
-     "title": "คปภ. จัดระเบียบขายประกันภัย ดัน e-Payment สกัดสวมสิทธิ ดีเดย์ 1 ม.ค. 70",
-     "url": "https://www.prachachat.net/finance/news-2108038",
+     "title": "ปภ. ประสาน 44 จังหวัด และ กทม. เฝ้าระวังฝนฟ้าคะนอง ลมกระโชกแรง ช่วง 9-11 ธ.ค.",
+     "url": "https://www.thairath.co.th/news/local/2977107",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-08T13:45:00Z"
+    },
+    {
+     "title": "คปภ. วางหมากประกันภัยไทย ดันเบี้ยแตะล้านล้าน มุ่งนำอาเซียน",
+     "url": "https://www.prachachat.net/finance/news-2108708",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-08T02:24:58Z"
+     "date": "2026-12-08T12:17:16Z"
+    },
+    {
+     "title": "ปภ. เตือน 44 จังหวัด เฝ้าระวังฝนตกหนัก-ลมแรงช่วง 9-11 ธ.ค.นี้ กทม.โดนด้วย",
+     "url": "https://www.matichon.co.th/local/news_6007299",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T11:28:15Z"
     }
    ]
   },
   {
-   "id": "rice",
-   "th": "ข้าวและชาวนา",
-   "en": "Rice and rice farmers",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
+   },
+   "outlets": 2,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
+   },
+   "items": [
+    {
+     "title": "ภัยไซเบอร์ป่วนจนธุรกิจทั่วโลกสะดุด จากโรงงานหยุดผลิตถึงดีล IPO เลื่อน ความเสี่ยงที่ไทยก็หนีไม่พ้น",
+     "url": "https://www.thairath.co.th/money/economics/global_economics/2977083",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-08T11:22:18Z"
+    },
+    {
+     "title": "เจ้าของธุรกิจสาว ร้องถูกแฟนหนุ่ม ตร.ไซเบอร์ หลอกยืมเงิน 1.5 ล้าน พบมีเหยื่อโดนอีกเพียบ",
+     "url": "https://www.matichon.co.th/local/news_6007258",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T10:53:09Z"
+    }
+   ]
+  },
+  {
+   "id": "livestock",
+   "th": "ปศุสัตว์และประมง",
+   "en": "Livestock and fisheries",
    "icon": "cs-agri",
    "photo": {
-    "src": "hot/img/rice",
-    "credit": "Eerin25",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
-    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
-    "alt_en": "Green rice paddies with a bamboo walkway"
+    "src": "hot/img/livestock",
+    "credit": "Love Krittaya",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "alt_th": "วัวกินหญ้าในทุ่งนา",
+    "alt_en": "A cow grazing in a rice field"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 3,
    "body": {
+    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
+    "en": "Subcommittee on Livestock and Fisheries Standards",
+    "url": "agriculture/2569/sub-livestock.html"
+   },
+   "parent": {
     "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
     "en": "Committee on Agriculture and Cooperatives",
     "url": "agriculture/2569/"
    },
-   "parent": null,
    "meeting": {
-    "n": 36,
-    "date": "2026-10-26",
-    "url": "agriculture/2569/#read-36"
+    "n": 7,
+    "date": "2026-07-15",
+    "url": "agriculture/2569/sub-livestock.html#read-7"
    },
    "items": [
     {
-     "title": "สนค. แนะปรับแผนรายกลุ่ม ตามราคาข้าว รับนโยบาย New Rice Economy",
-     "url": "https://www.matichon.co.th/economy/news_6003798",
+     "title": "มติครม. ตั้ง บอร์ดไนท์ซาฟารี มีชื่ออดีตอธิบดีกรมปศุสัตว์ พร้อมตั้งบอร์ดการศึกษาขั้นพื้นฐาน",
+     "url": "https://www.matichon.co.th/politics/news_6007284",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-05T06:40:01Z"
+     "date": "2026-12-08T11:13:32Z"
+    },
+    {
+     "title": "ครม.ไฟเขียว ความร่วมมือแม่โขง-ล้านช้าง หนุน 3 มหาวิทยาลัยไทย วิจัยปศุสัตว์คาร์บอนต่ำ เพื่อสวล.ยั่งยืน",
+     "url": "https://www.matichon.co.th/politics/news_6007260",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T10:52:15Z"
+    },
+    {
+     "title": "สุริยะ เผยข่าวดี มาเลเซียยอมในหลักการเปิดนำเข้ากุ้งจากไทยแล้ว เตรียมเร่งสรุปรายละเอียดทางปฏิบัติโดยเร็ว",
+     "url": "https://www.matichon.co.th/economy/news_6006909",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T08:25:14Z"
+    }
+   ]
+  },
+  {
+   "id": "drought",
+   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
+   "en": "Drought and water for farms",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/drought",
+    "credit": "NASA image created by Jesse Allen",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
+    "alt_en": "Satellite image of drought in Southeast Asia"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
+    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
+    "url": "agriculture/2569/sub-water.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 21,
+    "date": "2026-11-24",
+    "url": "agriculture/2569/sub-water.html#read-21"
+   },
+   "items": [
+    {
+     "title": "“เจเศรษฐ์” สั่ง ปภ.-ประปา เชื่อมข้อมูลแหล่งน้ำ แก้น้ำปนเปื้อนที่เชียงราย",
+     "url": "https://www.thairath.co.th/news/politic/2977116",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-08T13:38:28Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 23,
+    "date": "2026-12-02",
+    "url": "military/2569/sub-holistic.html#read-23"
+   },
+   "items": [
+    {
+     "title": "ครม.เห็นชอบ ปรับเกณฑ์ทุนนักศึกษาชายแดนใต้ ให้ยืดหยุ่น-ปลดล็อกรับทุนไม่กำหนดโควต้ารายกลุ่ม",
+     "url": "https://www.matichon.co.th/politics/news_6007256",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T11:00:56Z"
     }
    ]
   }
