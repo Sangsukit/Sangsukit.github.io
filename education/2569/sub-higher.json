@@ -1,5 +1,49 @@
 [
  {
+  "n": 43,
+  "date": "2026-12-14",
+  "time": "13.30",
+  "room": "ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yBoGcGaSJoR07kVGdF7iabKIh2GTfE7yuLOBPtbr5bL2SVDBsL8CHw28ySgL1NucX_xojujLeliI0pAJ7tWTl6rFIKkctuvhw_9ltbl9SYBk7PNbzBy3n2n-J9MBV1yC0ddTuwd2lyhzxZp4RPacSs61XUsL-pbmh2vVLQ==&ref=11337735"
+   },
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=PKCvnkFwgyti-QtZS4gRdYuWCMbsDEfQpQ5asFQWb7fOCtxj3f6jRqUvzX0uUNpjsp7injtqHhaSvaUefv89pItVDt9VJ4AoYFWeEUsmtLeZAuN-EQL8AVCqqdSz72ahhEnU8xShj_cqzuwBkussa5AacTm6Y0I7i8VZNw==&ref=11337761"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=IZmrIwGrAvfJMEOlHhU"
+   }
+  ],
+  "chair": "",
+  "chair_role": "",
+  "headline": "นัดประชุม: แนวนโยบายการอุดมศึกษารองรับจำนวนเด็กเกิดน้อยลงและนักศึกษาที่ออกจากระบบ",
+  "summary": "การประชุมวันจันทร์ที่ 14 ธันวาคม 2569 เวลา 13.30 น. ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือพิจารณาศึกษาเรื่อง “แนวนโยบายด้านการอุดมศึกษาเพื่อรองรับจำนวนเด็กเกิดน้อยลงและการออกจากระบบอุดมศึกษาของนักศึกษา” โดยเชิญผู้แทนกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม และผู้แทนที่ประชุมของผู้บริหารมหาวิทยาลัย มาให้ข้อมูล สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "พิจารณาศึกษาเรื่องแนวนโยบายด้านการอุดมศึกษาเพื่อรองรับจำนวนเด็กเกิดน้อยลงและการออกจากระบบอุดมศึกษาของนักศึกษา",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "อุดมศึกษา",
+   "เด็กเกิดน้อย",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุม 301 ชั้น 3 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์"
+  }
+ },
+ {
   "n": 42,
   "date": "2026-11-30",
   "time": "09.30",
