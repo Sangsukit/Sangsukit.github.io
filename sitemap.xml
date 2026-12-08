@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://parliamentx.com/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://parliamentx.com/committee-archive-2569/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://parliamentx.com/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://parliamentx.com/committee-archive-2569/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-central.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-dev-old.html</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://parliamentx.com/committee-archive-2569/sub-dev.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://parliamentx.com/committee-archive-2569/sub-dev.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-disaster-old.html</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/sub-disaster.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://parliamentx.com/public-admin-2567/</loc><lastmod>2026-11-14</lastmod></url>
@@ -53,7 +53,7 @@
   <url><loc>https://parliamentx.com/commerce/2568/sub-indproblem.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2568/sub-smemech.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2568/sub-smeup.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/commerce/2569/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/commerce/2569/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-border.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-digital.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-ecommerce.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -61,7 +61,7 @@
   <url><loc>https://parliamentx.com/commerce/2569/sub-indbarrier.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-indproblem.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-industry.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/commerce/2569/sub-smegov.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/commerce/2569/sub-smegov.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-smemech.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-smeup.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/sub-smeurgent.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -147,7 +147,7 @@
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-15.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-16.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-17.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-18.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-18.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-2.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-3.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/m/dev-4.html</loc><lastmod>2026-11-13</lastmod></url>
@@ -228,7 +228,7 @@
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-dev-16.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-dev-17-pre.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-dev-17.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://parliamentx.com/committee-archive-2569/s/v-dev-18-pre.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://parliamentx.com/committee-archive-2569/s/v-dev-18-pre.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-disaster-11-pre.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-disaster-11.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://parliamentx.com/committee-archive-2569/s/v-disaster-12-pre.html</loc><lastmod>2026-11-17</lastmod></url>
@@ -305,9 +305,9 @@
   <url><loc>https://parliamentx.com/health/2568/sub-service.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2568/sub-transfer.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2568/sub-workforce.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-consumer.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/sub-hospfin.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/sub-hospfin.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-nhso.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-primary.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/sub-service.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -350,12 +350,12 @@
   <url><loc>https://parliamentx.com/military/2568/sub-holistic1.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2568/sub-military.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2568/sub-military1.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/military/2569/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/military/2569/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/sub-cyber.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/sub-cyber1.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/sub-holistic.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/sub-holistic1.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/military/2569/sub-military.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/military/2569/sub-military.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/sub-military1.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/public-admin-2567/m/1.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/public-admin-2567/m/10.html</loc><lastmod>2026-11-13</lastmod></url>
@@ -1045,7 +1045,7 @@
   <url><loc>https://parliamentx.com/commerce/2569/m/33.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/34.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/35.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/commerce/2569/m/36.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/commerce/2569/m/36.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/4.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/5.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/6.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -1123,8 +1123,9 @@
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-16.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-17.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-18.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/commerce/2569/m/smegov-19.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/commerce/2569/m/smegov-19.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-2.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/commerce/2569/m/smegov-20.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-3.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-4.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/commerce/2569/m/smegov-5.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -2499,7 +2500,7 @@
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-1.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-10.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-11.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/health/2569/m/hospfin-12.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://parliamentx.com/health/2569/m/hospfin-12.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-2.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-3.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/health/2569/m/hospfin-4.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -3268,7 +3269,7 @@
   <url><loc>https://parliamentx.com/military/2569/m/military-30.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/m/military-31.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/m/military-32.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/military/2569/m/military-33.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/military/2569/m/military-33.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/m/military-34.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/m/military-4.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/m/military-5.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -3312,7 +3313,7 @@
   <url><loc>https://parliamentx.com/military/2569/s/v-military-31.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/s/v-military-32-pre.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/s/v-military-32.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://parliamentx.com/military/2569/s/v-military-33-pre.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://parliamentx.com/military/2569/s/v-military-33-pre.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://parliamentx.com/military/2569/s/v-military-34-pre.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://parliamentx.com/social/2567/m/1.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://parliamentx.com/social/2567/m/10.html</loc><lastmod>2026-11-13</lastmod></url>
