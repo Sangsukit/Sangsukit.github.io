@@ -1,54 +1,8 @@
 {
- "updated": "2026-12-07T13:50:54Z",
+ "updated": "2026-12-08T04:29:41Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 2,
-   "count": 2,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 41,
-    "date": "2026-11-30",
-    "url": "agriculture/2569/#read-41"
-   },
-   "items": [
-    {
-     "title": "วันที่ 2 ขนย้ายปุ๋ยขี้ไก่สอดไส้แคดเมียม 40 ตัน พ้นปราจีนฯ ชาวบ้านจี้เอาผิดเจ้าของพื้นที่",
-     "url": "https://www.matichon.co.th/region/news_6006064",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-07T11:37:28Z"
-    },
-    {
-     "title": "โจทย์ใหม่กองทุน FTA ช่วยเกษตรกรปรับตัว-เลิกเยียวยา",
-     "url": "https://www.prachachat.net/economic/news-2106988",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-07T05:22:12Z"
-    }
-   ]
-  },
   {
    "id": "border",
    "th": "ชายแดนและความมั่นคง",
@@ -64,7 +18,7 @@
     "alt_en": "A border checkpoint building"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 2,
    "body": {
     "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
     "en": "Subcommittee on Holistic Security",
@@ -82,35 +36,43 @@
    },
    "items": [
     {
-     "title": "มทภ.1 ตรวจชายแดนบ้านหนองจาน ครบ 1 ปีสู้รบ ชาวบ้านหวั่นกัมพูชาป่วนช่วงใกล้ลต.ปีหน้า ขอทหารตรึงกำลัง",
-     "url": "https://www.matichon.co.th/politics/news_6005855",
+     "title": "นายกฯ เปิดทำเนียบฯ ต้อนรับนายกฯ มาเลเซีย หารือความร่วมมือชายแดน-เศรษฐกิจ-พลังงาน",
+     "url": "https://www.matichon.co.th/politics/news_6006404",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-07T09:15:47Z"
+     "date": "2026-12-08T03:23:34Z"
+    },
+    {
+     "title": "นายกฯ มาเลเซียเยือนไทย วันนอร์ เชื่อราบรื่น แนะนำผู้อำนวยความสะดวกชายแดนใต้ จ่อเจรจารอบใหม่ต้น ม.ค.",
+     "url": "https://www.matichon.co.th/politics/news_6006383",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T03:11:04Z"
     }
    ]
   },
   {
-   "id": "armed",
-   "th": "กองทัพและกิจการทหาร",
-   "en": "Armed forces and military affairs",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
    "icon": "cs-security",
    "photo": {
-    "src": "hot/img/armed",
-    "credit": "Mobius1TH",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
-    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
-    "alt_en": "A Thai air force helicopter on the apron"
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
-    "en": "Subcommittee on Military Affairs",
-    "url": "military/2569/sub-military.html"
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
@@ -118,18 +80,60 @@
     "url": "military/2569/"
    },
    "meeting": {
-    "n": 32,
+    "n": 26,
     "date": "2026-11-18",
-    "url": "military/2569/sub-military.html#read-32"
+    "url": "military/2569/sub-cyber.html#read-26"
    },
    "items": [
     {
-     "title": "ศรีสุวรรณ ร้องเอาผิด โครงการดาต้าเซ็นเตอร์ บ้านฉาง อ้างสร้างในพื้นที่กองทัพ ไม่ได้รับอนุญาต",
-     "url": "https://www.matichon.co.th/region/news_6005830",
+     "title": "นพดล เตือน เมื่อผู้โจมตีทางไซเบอร์ ใช้ซูเปอร์อินเทลลิเจนซ์โจมตี แต่ภาครัฐตอบโต้ด้วยความเร็วแบบราชการ",
+     "url": "https://www.matichon.co.th/article/news_6006444",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-07T09:14:51Z"
+     "date": "2026-12-08T03:46:12Z"
+    }
+   ]
+  },
+  {
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 12,
+    "date": "2026-11-26",
+    "url": "committee-archive-2569/sub-disaster.html#read-12"
+   },
+   "items": [
+    {
+     "title": "คปภ. จัดระเบียบขายประกันภัย ดัน e-Payment สกัดสวมสิทธิ ดีเดย์ 1 ม.ค. 70",
+     "url": "https://www.prachachat.net/finance/news-2108038",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-08T02:24:58Z"
     }
    ]
   },
@@ -168,44 +172,6 @@
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
      "date": "2026-12-05T06:40:01Z"
-    }
-   ]
-  },
-  {
-   "id": "labour",
-   "th": "แรงงาน",
-   "en": "Labour",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/labour",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-    "lic": "CC BY 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
-    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
-    "alt_en": "A car assembly line"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 31,
-    "date": "2026-11-19",
-    "url": "labour/2569/#read-31"
-   },
-   "items": [
-    {
-     "title": "อุตฯ ปลดล็อกศักยภาพชิ้นส่วนยานยนต์ไทย 80% ป้อนห่วงโซ่ EV ดันมูลค่าเพิ่ม มอบ ‘ดีพร้อม’ ปั้นแรงงานทักษะสูง",
-     "url": "https://www.matichon.co.th/economy/news_6003486",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-04T19:45:51Z"
     }
    ]
   }
