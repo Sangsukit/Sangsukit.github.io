@@ -27,9 +27,15 @@ EN_SUB = {
           "The newborn child support grant of 600 baht a month, and the proposed universal scheme",
           "Early-childhood development, and more than 50,000 child development centres that assessed themselves against the national standard",
           "Revising the domestic violence law, leave to care for family, and support of up to 3,000 baht a year for low-income families"]),
-  26: dict(headline="Low birth rate: hearing from education agencies",
-   summary="Meeting on Tuesday 24 November 2569 at 13.30 hrs, Meeting Room 405, floor 4, Parliament House. The agenda is to consider " + LB[0].lower() + LB[1:] + ". The Office of the Basic Education Commission and the Equitable Education Fund are invited, as set out in the meeting notice. A summary will be added after the Senate publishes the meeting summary.",
-   items=[LB]),
+  26: dict(headline="Fewer births: poor and out-of-school children, small schools",
+   summary="The meeting considered " + LB[0].lower() + LB[1:] + ", with the Office of the Basic Education Commission (OBEC) and the Equitable Education Fund (EEF). EEF said about 8.1 million children aged 3–14 are in compulsory education, and 2.96 million of them live below the poverty line. The state's basic subsidy for poor students reaches about 1.8 million, so EEF gives extra equity grants of 4,200 baht a year to 1.39 million extremely poor children, which keeps more than 98% of them in school. Still, 18.5% of poor children who finish lower secondary school do not continue, and only 12.5% reach higher education, against about 32% for the whole country. Measures for out-of-school children (Thailand Zero Dropout) have cut the number of out-of-school children and young people from about 1.03 million at the end of 2566 to about 630,000, through local data, care for each child, flexible learning, and learning while earning. OBEC said it runs 28,834 schools, of which 16,219 (56.25%) are small schools with no more than 120 pupils, mainly because fewer children are born. Merging small schools into main schools within four kilometres has been done at 681 schools, and most of the rest are waiting for community consent. Small schools face teacher shortages, so OBEC has placed about 19,000 government employees to help teach. It is revising the per-pupil grant formula by remoteness, poverty and school size for fiscal year 2571, and developing a competency-based early-childhood curriculum.",
+   items=[LB,
+          "EEF's equity grants for extremely poor children, and measures to reduce out-of-school children (Thailand Zero Dropout)",
+          "Small schools, school mergers and teacher shortages (OBEC)",
+          "A new per-pupil grant formula by remoteness, poverty and school size, and a competency-based early-childhood curriculum"]),
+  27: dict(headline="Meeting No. 27 (moved to Tuesday 22 December)",
+   summary="Meeting on Tuesday 22 December 2569 at 09.00 hrs, Meeting Room 405, floor 4, Parliament House, according to the letter changing the date and time from Tuesday 15 December at 13.30 hrs, with the same agenda as before. The Senate has not yet published the earlier meeting notice that sets out the agenda. The original documents can be opened from the details page. A summary will be added after the Senate publishes the meeting summary.",
+   items=["The same agenda as in the earlier meeting notice"]),
  },
  "elderly": {
   22: dict(headline="Helping people live long, healthy lives with science and innovation",
@@ -97,7 +103,7 @@ EN_SUB = {
 }
 RESULTS = {"รับฟังข้อมูล": "Heard information", "วาระที่ 3": "Agenda item 3", "พิจารณา": "Considered", "พิจารณาศึกษา": "Under study",
            "เห็นชอบในหลักการ": "Approved in principle"}
-WORDS = {"แผนงาน": "work plan", "กองทุนผู้สูงอายุ": "Elderly Fund", "คนไร้บ้าน": "homeless people", "ความรุนแรงในครอบครัว": "domestic violence", "คุ้มครองเด็ก": "child protection", "นักสังคมสงเคราะห์": "social workers",
+WORDS = {"แผนงาน": "work plan", "ความเหลื่อมล้ำทางการศึกษา": "educational inequality", "โรงเรียนขนาดเล็ก": "small schools", "กองทุนผู้สูงอายุ": "Elderly Fund", "คนไร้บ้าน": "homeless people", "ความรุนแรงในครอบครัว": "domestic violence", "คุ้มครองเด็ก": "child protection", "นักสังคมสงเคราะห์": "social workers",
          "กลุ่มชาติพันธุ์": "ethnic groups", "เด็กเกิดน้อย": "low birth rates", "ศูนย์พัฒนาเด็กเล็ก": "child development centres",
          "เด็กปฐมวัย": "early childhood", "เงินอุดหนุนเด็กแรกเกิด": "newborn child support grant", "ครอบครัว": "families",
          "ผู้สูงอายุ": "older persons", "นวัตกรรมสุขภาพ": "health innovation", "สถานดูแลผู้สูงอายุ": "elderly care homes",

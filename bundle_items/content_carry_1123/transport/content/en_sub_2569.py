@@ -28,6 +28,10 @@ EN_SUB = {
    items=["Information from private operators of public buses in Chiang Mai, Phuket and Khon Kaen: problems, obstacles and proposals",
           "Observations: cooperation and existing operators, law reform and decentralisation, subsidies, and services that suit each area",
           "Outline of the study report: members to propose topics and share out responsibilities at the next meeting"]),
+  6: dict(headline="Business models, costs and income of public bus services",
+   summary="Meeting on Monday 14 December 2569 at 14.00 hrs, Meeting Room 203, floor 2, Parliament House, according to the meeting notice. The agenda is to consider business models, investment and the running of public bus services, their cost structure and income from fares and advertising, problems and obstacles, and ways for central government, local government and the private sector to work together. A private bus operator, the Bangkok Metropolitan Administration's Traffic and Transportation Department and other related BMA units are invited to give information. The meeting will also continue on the outline of the study report. A summary will be added after the Senate publishes the meeting summary.",
+   items=["Business models, investment, running costs, and income from fares and advertising: cooperation between central government, local government and the private sector",
+          "Outline of the study report (continued)"]),
  },
  "ridehail": {
   1: dict(headline="Setting the scope of the study: safety of ride-hailing cars booked through apps",
@@ -103,7 +107,7 @@ EN_SUB = {
    items=["Economic opportunities and jobs for local people, effects on livelihoods and the way of life of Andaman coastal communities, and participation of the public and local businesses"]),
  },
 }
-WORDS = {"โลจิสติกส์": "logistics", "สิ่งแวดล้อม": "environment", "รถโดยสารไฟฟ้า": "electric buses", "ท้องถิ่น": "Local government", "เส้นทางนำร่อง": "pilot routes", "กระจายอำนาจ": "decentralisation", "แลนด์บริดจ์": "Land Bridge", "รถรับจ้างผ่านแอป": "ride-hailing apps", "ความปลอดภัย": "safety", "คุ้มครองผู้โดยสาร": "passenger protection", "ประกันภัย": "insurance", "เรื่องร้องเรียน": "complaints",
+WORDS = {"โลจิสติกส์": "logistics", "รถโดยสาร": "buses", "สิ่งแวดล้อม": "environment", "รถโดยสารไฟฟ้า": "electric buses", "ท้องถิ่น": "Local government", "เส้นทางนำร่อง": "pilot routes", "กระจายอำนาจ": "decentralisation", "แลนด์บริดจ์": "Land Bridge", "รถรับจ้างผ่านแอป": "ride-hailing apps", "ความปลอดภัย": "safety", "คุ้มครองผู้โดยสาร": "passenger protection", "ประกันภัย": "insurance", "เรื่องร้องเรียน": "complaints",
  "ขนส่งสาธารณะ": "public transport", "เส้นทางเดินรถ": "bus routes", "ท่าเรือน้ำลึก": "deep-sea ports", "อันดามัน": "Andaman", "คลองไทย": "Thai Canal", "ท่าเรืออัจฉริยะ": "Smart Port", "ท่าเรือระนอง": "Ranong port", "ศุลกากร": "customs", "รถไฟชุมพร–ระนอง": "Chumphon–Ranong railway", "ท่าเรือแหลมฉบัง": "Laem Chabang port", "ชุมชนชายฝั่ง": "coastal communities", "ขอนแก่น": "Khon Kaen", "ชลบุรี": "Chon Buri",
  # page lines made from these meetings (numbers are examples; make_i18n turns them into {0}, {1}...)
  "3 วาระ ตามหนังสือนัดประชุม: งานคณะอนุกรรมาธิการ 2": "3 agenda items in the meeting notice: subcommittee work 2",
