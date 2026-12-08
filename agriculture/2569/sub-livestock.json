@@ -7,11 +7,19 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=uCwapHY-XlWhNTYMJeGG7JLaTFov24vOIzhZnr7Vx95Ai3Nab2quh_HCOJB6kpL-6Ot0mUFa1X0-PP7102aFEXPC_gR7IMAtiJ4pwcoYTr8-NSMhQMxk8SJMiPx5hzgos5LKXhpUktAWNNiY0S4DfXJKcof_bMluKO8EZQ==&ref=11274526"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=FDbyMaI6dUrqPKW3GBdBkb-A7ZjpPQ-q3jOojDqkcfuQfNg7YUyDX8xaFdpLJhA34wbuCJ7leuQVu1YPPwwpYFJHmWfIIcp4wKF_GR7-WRn0np7eDsU7TUXWrE4u9wOmmTg4VpvTtIKzbtxJJFut8Sg6KxC88PR5Sdnz9Q==&ref=11274526"
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wQ4XzVqH_capHh-2ktYDVxjzVOSr1MOVeosomwlOg3GL9AqxXGv7qh0bP-lAtFTW9FjLxsFO9ssQfFR5LQHcqeJNsE7AFtkLQzF0vmyQIjjW_wONBu7ECKdm3uJrnUdwtt1Rv2QPwmF9DM1nagpsV6hrhp3kD1DPUXSj7g==&ref=11315681"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zqBqQ07zMyMh8j0DxpcEd2lc-9vC7UfdvrIQZvdBc97hoPpaBYChSXjvK02SprV8Pk_XI5SQbY_jqUnGvFwWnm2PFavRcvsJ-GaMf_6kk49fBr8rWw7w1lyFXYEhaFkW0if8tf8xDW5a0jB3C6tWrmo-iM-amGvQ2_Ftcw==&ref=11315682"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=BeDKCCx45b1C0yUuxwM"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=pb3CL0cD4fIbRflmH00"
    }
   ],
   "media": {
@@ -40,40 +48,35 @@
     }
    ]
   },
-  "chair": "",
-  "chair_role": "",
-  "headline": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
-  "summary": "ระเบียบวาระตามหนังสือนัดประชุม: รับรองบันทึกการประชุมครั้งที่ 21/2569 (วันพุธที่ 25 พฤศจิกายน 2569) และพิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "chair": "นายฤชุ แก้วลาย",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้า: บทสรุปผู้บริหาร และ 6 แนวทางสู่สังคมปลอดโรค",
+  "summary": "ที่ประชุมพิจารณาร่างรายงานการพิจารณาศึกษา เรื่อง การบูรณาการเพื่อการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน ในส่วนที่แก้ไขปรับปรุงเพิ่มเติมจากครั้งก่อน พร้อมพิจารณาบทสรุปผู้บริหาร และข้อมูลภาพรวมสำหรับนำเสนอรายงานต่อคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา และพิจารณา 6 แนวทางในการขับเคลื่อนไปสู่สังคมปลอดโรคพิษสุนัขบ้าอย่างยั่งยืน ได้แก่ ด้านกฎหมาย ด้านฐานข้อมูลกลาง ด้านมาตรฐานศูนย์พักพิงและสถานกักกันสัตว์ ด้านการมีส่วนร่วมและการมีจิตสำนึก ด้านการจัดสรรงบประมาณ และด้านการบูรณาการร่วมกันของหน่วยงานที่เกี่ยวข้อง ฝ่ายเลขานุการจะนำข้อเสนอแนะของที่ประชุมไปปรับปรุงรายงานให้สมบูรณ์ยิ่งขึ้น",
   "items": [
    [
-    "รับรองบันทึกการประชุม ครั้งที่ 21/2569 (วันพุธที่ 25 พฤศจิกายน 2569)",
-    "วาระที่ 2",
+    "ร่างรายงานการพิจารณาศึกษา เรื่อง การบูรณาการเพื่อการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน ในส่วนที่แก้ไขปรับปรุงเพิ่มเติม",
+    "พิจารณา",
     "other"
    ],
    [
-    "พิจารณา (ร่าง) รายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
-    "วาระที่ 3",
+    "บทสรุปผู้บริหาร และข้อมูลภาพรวมการนำเสนอรายงานต่อคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา",
+    "พิจารณา",
     "other"
    ],
    [
-    "กำหนดวันและเวลาในการประชุมครั้งต่อไป",
-    "วาระที่ 4",
+    "6 แนวทางสู่สังคมปลอดโรคพิษสุนัขบ้าอย่างยั่งยืน: กฎหมาย ฐานข้อมูลกลาง มาตรฐานศูนย์พักพิงและสถานกักกันสัตว์ การมีส่วนร่วมและจิตสำนึก การจัดสรรงบประมาณ และการบูรณาการของหน่วยงาน",
+    "พิจารณา",
     "other"
    ]
   ],
   "tags": [
+   "โรคพิษสุนัขบ้า",
+   "สุนัขจรจัด",
    "รายงานการศึกษา",
-   "วาระการประชุม"
+   "นโยบาย"
   ],
   "places": [],
-  "agenda_only": true,
-  "upcoming": true,
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 319 ชั้น 3 อาคารรัฐสภา"
-  }
+  "upcoming": false
  },
  {
   "n": 21,
@@ -83,11 +86,15 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rQ4D2FEvAZSjZ82k7SmXvAdMW0b90DB_l94klv1VLewGXLbdSfQ__K-bPNblX1XOTrOD_9aXEtMdc4Ww4LEnJljOfmz-tds-r7bvR7Eh-_8ok28O15BxO4GFJJ7BI1HiS0jn8Xe3NY68po0s5n2K6eQ976yDb90yqr6L4g==&ref=11216523"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KMaAXqJXwy3YB29gCROGI84J-lAU81t0bLivIXr416X516HwQsvKIWlQMZXgIkiq4Y0DO7zksHjCM4H5jiWV4ImTeHVd9Rhi8Z4JMaUlQ8MpAydNEcjKbIiYf5XbIuOewLW24vwDUz9eDTqnT-y7rcwxBpJLccNXWpAOvw==&ref=11315691"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=eNQ7I_VPNk5zFmQzWtU"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=jeCNZzR_gWoHFS2SwQg"
    }
   ],
   "media": {
@@ -116,33 +123,28 @@
     }
    ]
   },
-  "chair": "",
-  "chair_role": "",
-  "headline": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
-  "summary": "ระเบียบวาระตามหนังสือนัดประชุม: รับรองบันทึกการประชุมครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569) และพิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "chair": "นายฤชุ แก้วลาย",
+  "chair_role": "ประธานคณะอนุกรรมาธิการ",
+  "headline": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน บทที่ 1–5 และเตรียมนำเสนอต่อคณะกรรมาธิการ",
+  "summary": "ที่ประชุมพิจารณาข้อสังเกตและข้อเสนอแนะแนวทางแก้ไขปัญหาสุนัขและแมวจรจัดอย่างยั่งยืน โดยพิจารณาร่างรายงานการพิจารณาศึกษา เรื่อง การบูรณาการเพื่อการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน ครอบคลุมเนื้อหาตั้งแต่บทที่ 1 ถึงบทที่ 5 อย่างละเอียด พร้อมเสนอข้อคิดเห็นและข้อเสนอแนะเพื่อปรับปรุงรายงานในบางส่วนให้ครบถ้วน ถูกต้อง และสมบูรณ์ยิ่งขึ้น และเตรียมรูปแบบการนำเสนอรายงานการศึกษาต่อคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา เพื่อเสนอผลการศึกษา ข้อค้นพบ และข้อเสนอแนะเชิงนโยบายในการป้องกันและกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน",
   "items": [
    [
-    "รับรองบันทึกการประชุม ครั้งที่ 20/2569 (วันพุธที่ 18 พฤศจิกายน 2569)",
-    "วาระที่ 2",
+    "ร่างรายงานการพิจารณาศึกษา เรื่อง การบูรณาการเพื่อการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน บทที่ 1–5: เสนอข้อคิดเห็นและข้อเสนอแนะเพื่อปรับปรุงรายงาน",
+    "พิจารณา",
     "other"
    ],
    [
-    "พิจารณา (ร่าง) รายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
-    "วาระที่ 3",
-    "other"
-   ],
-   [
-    "กำหนดวันและเวลาในการประชุมครั้งต่อไป",
-    "วาระที่ 4",
+    "เตรียมรูปแบบการนำเสนอรายงานการศึกษาต่อคณะกรรมาธิการการเกษตรและสหกรณ์ วุฒิสภา",
+    "เตรียมการ",
     "other"
    ]
   ],
   "tags": [
-   "รายงานการศึกษา",
-   "วาระการประชุม"
+   "โรคพิษสุนัขบ้า",
+   "สุนัขจรจัด",
+   "รายงานการศึกษา"
   ],
   "places": [],
-  "agenda_only": true,
   "upcoming": false
  },
  {
@@ -152,18 +154,48 @@
   "room": "ห้องประชุมกรรมาธิการ CA 319 ชั้น 3 อาคารรัฐสภา",
   "docs": [
    {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=F5MdPu03IK4ms_ND5GwRr9tkpi3fMBzshKMPH9iKc5JcNuThr3Jlcg3SKPoVDhgNHq16g_kMGiwBL8sSxLbupsPbtbbj7a6F2jxZIJTQr8v58nAH6ojySh7eNh2dDjEkIz12d6BgCa_29xnz03tgcOlsGCbW1iEDLNBTww==&ref=11156901"
+   },
+   {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pEgnHi8ba9lCoQVfdVglAokJIsQeO5wdIUhUlESNV21QCibIsXhQ9gWHgz79Rcn-009lfQd986hsc7xln3IsdhBn2qIcHVi0a74YntBupQEhq4oIfCWUrh2zHCkhofvQgeQVRn2pcjaSTPw07FGuZ2ARH_yMk7kvQOlDJw==&ref=11216509"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yGEu1zZC1quweJGkDu5y57-uOa6MoY0iG102a_P6Ng_F6xt-GIiCuq0qYwJKOMo4dAPFvgooZsI0-Fj3RVb5_EKUq8ABAeO20lND5zy1Y9pdEmnVx83QRg72t2D1Zh1dXuoXm-8lEZNPPquDUbb-Cv_nfIWvEDYg7OehMQ==&ref=11216509"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=OVYMYFEjZNawzWZbI--06_NCu-DN54WqwukLuFPaXliKshyQ-OZETaiQG4G4Qg4lrqmAPOBHYeg5T5szdCnGW0B11wy9XHBEHfjxbGZoA_lFTBMT2wVqr8aBNK6G2MJyA261i8J379Fp4PPqviGEwHSNnkCMx2Cx7K9pXw==&ref=11216511"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=r4bbBA2ICGIQCKYVG0KP0rZs-WFkPMMOn-rzMAr7aFH8pQLji1ekC7r0ey40H2FzRsz7VaNBRVu8vBmgwJ8M2IYTCiwRHO-v8j_fAr5vPHJ8osfV9q-5jY6leQIv0NzK5RuLBWrC5DPv7HyovtmlKSXGFEnR9IpdonUE0w==&ref=11216511"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=bOLQcQxrruoJ3BzZk6g"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=9e05qXNyng8EqgqTL2Q"
    }
   ],
+  "media": {
+   "video": {
+    "src": "/video-2/agriculture/2569/media/sub-livestock-v20.mp4",
+    "poster": "img/poster-sub-livestock-20.jpg",
+    "vtt": "media/sub-livestock-v20.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "2:31",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "livestock-20",
+    "size": 6087262
+   },
+   "videos": [
+    {
+     "src": "/video-2/agriculture/2569/media/sub-livestock-v20.mp4",
+     "poster": "img/poster-sub-livestock-20.jpg",
+     "vtt": "media/sub-livestock-v20.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "2:31",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "livestock-20",
+     "size": 6087262
+    }
+   ]
+  },
   "chair": "นายฤชุ แก้วลาย",
   "chair_role": "ประธานคณะอนุกรรมาธิการ",
   "headline": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน: ข้อเสนอแนะ 6 ด้าน และข้อเสนอเพิ่มเติมหลังดูงานอุทัยธานี",
@@ -190,33 +222,7 @@
    "อุทัยธานี",
    "กรุงเทพมหานคร"
   ],
-  "upcoming": false,
-  "media": {
-   "video": {
-    "src": "/video-2/agriculture/2569/media/sub-livestock-v20.mp4",
-    "poster": "img/poster-sub-livestock-20.jpg",
-    "vtt": "media/sub-livestock-v20.th.vtt",
-    "kind": "post",
-    "label": "วิดีโอสรุปผลการประชุม",
-    "dur": "2:31",
-    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "livestock-20",
-    "size": 6087262
-   },
-   "videos": [
-    {
-     "src": "/video-2/agriculture/2569/media/sub-livestock-v20.mp4",
-     "poster": "img/poster-sub-livestock-20.jpg",
-     "vtt": "media/sub-livestock-v20.th.vtt",
-     "kind": "post",
-     "label": "วิดีโอสรุปผลการประชุม",
-     "dur": "2:31",
-     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-     "ck": "livestock-20",
-     "size": 6087262
-    }
-   ]
-  }
+  "upcoming": false
  },
  {
   "n": 19,
@@ -225,13 +231,21 @@
   "room": "",
   "docs": [
    {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qqTM__lONgdC9dKvIgI6owsPMjkKIjVRyT1wJbutWDuL6RKILPU7zaIlNQHvZ0scD2DVCoem4z7K1sgkIHOlyshZ4vVKXVsYh8qu5YOh-hi7nW_JUEGvbcJ-hcn5es-sEQcQO6f8Z6K3N2ZF87BC3LKb0OVRAY-XTFVJXQ==&ref=11118067"
+   },
+   {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n3K2AB29zYJVPLuf_3oR9nbluzw_ldmFV9bL5yNx7SKvEfb8RwnwByJOAw2vqSaCBAw9DCk9onHVGFKJ1zywdHw30W6w0N1Aztj3a7hUrzZ5yg0XvF1TLc94B330n9Dfm8cp4UD5yD9WgI2pNhdOxBgYtdOsYyyHzcViRQ==&ref=11156924",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CrnGDv50eTlqGARf9KFKsuqkeupOCyrMEl77T3jrDz413Ss-lZFHUFwCWFgIZOQ3rxLxdbagw_u3Gejcj2kgPvPM0WBHmy113HHMAFtBrmt0tL_PXlY_Q7jowKZHhAh_bk4GtW3BeHZbPFJmM3z2kyhIU7DxGGVAKkXHeA==&ref=11156924",
     "size": 582838
    },
    {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KjUQ4gRgn-pAxz3Po3p_dqR0TP2OUOp0LF_l5pAjmnz_frUGUjWstVEQTlnSPEZGVLdjSE4WduoLwiMrPLDzc_910Mn7zkbwsVJAsJhFk2EiGuHDMH49hTOYqfWRXuH5hv9AGM0KPnzCtDOkW10GgT9kfWQBlSkekxxBpg==&ref=11315710"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=zz_GXFFpEuT2fJrOVaQ"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=Dx1uuDJ-42OFcBcAjIk"
    }
   ],
   "media": {

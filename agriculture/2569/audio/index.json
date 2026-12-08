@@ -4,41 +4,47 @@
   "h": "333296f2",
   "d": 178.3,
   "v": "Nook",
-  "at": "2026-11-23"
+  "at": "2026-11-23",
+  "u": "/video-3/agriculture/2569/audio/index-37-333296f2.mp3"
  },
  "sub-livestock#18": {
   "f": "audio/sub-livestock-18-ff0a2952.mp3",
   "h": "ff0a2952",
   "d": 81.4,
   "v": "Nook",
-  "at": "2026-11-11"
+  "at": "2026-11-11",
+  "u": "/video-3/agriculture/2569/audio/sub-livestock-18-ff0a2952.mp3"
  },
  "sub-livestock#19": {
   "f": "audio/sub-livestock-19-39c5fa92.mp3",
   "h": "39c5fa92",
   "d": 79.7,
   "v": "Nook",
-  "at": "2026-11-11"
+  "at": "2026-11-11",
+  "u": "/video-3/agriculture/2569/audio/sub-livestock-19-39c5fa92.mp3"
  },
  "sub-water#20": {
   "f": "audio/sub-water-20-a442737f.mp3",
   "h": "a442737f",
   "d": 118.6,
   "v": "Nook",
-  "at": "2026-11-12"
+  "at": "2026-11-12",
+  "u": "/video-3/agriculture/2569/audio/sub-water-20-a442737f.mp3"
  },
  "index#39": {
   "f": "audio/index-39-e78bdff6.mp3",
   "h": "e78bdff6",
   "d": 207.6,
   "v": "Nook",
-  "at": "2026-11-23"
+  "at": "2026-11-23",
+  "u": "/video-3/agriculture/2569/audio/index-39-e78bdff6.mp3"
  },
  "index#38": {
   "f": "audio/index-38-21d72fe7.mp3",
   "h": "21d72fe7",
   "d": 214.0,
   "v": "Nook",
-  "at": "2026-11-23"
+  "at": "2026-11-23",
+  "u": "/video-3/agriculture/2569/audio/index-38-21d72fe7.mp3"
  }
 }

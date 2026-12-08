@@ -1,5 +1,36 @@
 [
  {
+  "n": 20,
+  "date": "2026-12-09",
+  "time": "13.30",
+  "room": "ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา",
+  "docs": [
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=F3AbWClgVBkNd1kyZFc"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "การประชุมครั้งที่ 20/2569",
+  "summary": "การประชุมวันพุธที่ 9 ธันวาคม 2569 เวลา 13.30 น. ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา ตามหน้าระเบียบวาระการประชุมในระบบของรัฐสภา ยังไม่มีหนังสือนัดประชุมหรือเอกสารระเบียบวาระในระบบของวุฒิสภา รายละเอียดวาระจะเพิ่มเมื่อวุฒิสภาเผยแพร่",
+  "items": [],
+  "tags": [
+   "SMEs",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "pending": true,
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุมกรรมาธิการ CA 330 ชั้น 3 อาคารรัฐสภา"
+  }
+ },
+ {
   "n": 19,
   "date": "2026-12-01",
   "time": "10.00",
@@ -9,6 +40,11 @@
     "k": "notice",
     "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=cPasrTVjqj0QJuNoxbGtec6ae9KaL8yAKR04ZQgNTQ8cA87PMz-CEY52QTkdZQ1SPBnN6WDop6EiySvleh22C4L0BqwGF6EvN34qDzRyuXqRqlBbInkTUF26AP8vzgTH1e-XGZUdjejYliV0IMDIAQRD68QRE517NOz6Ig==&ref=11254314",
     "size": 118168
+   },
+   {
+    "k": "doc",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Uf7NrtGeWbXegbAvIrzim2epF6fb4DmzZFZYpAm2NFSG5Maf_W7iTf4ZeHQWSyDY7n2nh3bTZ9ryonQkrtUYlq8UmYu0CorXJr61fgcVU36mlOoq3pPdx40p97o5WyszT6l0fRlY2j6FhO258HPqMjnsaWijxqT0ylh98w==&ref=11325447",
+    "size": 119354
    },
    {
     "k": "agenda",
@@ -61,7 +97,7 @@
    "กาญจนบุรี"
   ],
   "pending": false,
-  "upcoming": true,
+  "upcoming": false,
   "map": {
    "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
    "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",

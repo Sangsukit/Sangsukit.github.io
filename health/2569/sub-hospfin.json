@@ -1,16 +1,57 @@
 [
  {
   "n": 12,
+  "date": "2026-12-14",
+  "time": "13.00",
+  "room": "ห้องประชุม 202 ชั้น 2 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qn31SZIUDy9vOKFDccPHEAb0_XaA8yqLZqL4G8FDgN3GrOcBntEWUptw9e513ZV5EPAkYihS7GfUHDREp9gDdlZiDe8tzbExe-EP0CavmuVcvEkEtyjB9bd7in3B4mCKrpx-T-VAm1XdgjvksdEWVX3U2lCSWaPJtiyIQw==&ref=11337151"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=-JlQ_IHpLursw5wIuT4"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "พิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ (นัดใหม่แทนวันที่ 8 ธันวาคม)",
+  "summary": "นัดประชุมวันจันทร์ที่ 14 ธันวาคม 2569 เวลา 13.00 น. ห้องประชุม 202 ชั้น 2 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ (Zoom) แทนนัดเดิมวันอังคารที่ 8 ธันวาคม ซึ่งงดประชุม วาระคือการพิจารณาร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ เรื่องการพัฒนาประสิทธิภาพและความยั่งยืนทางการเงินของโรงพยาบาลภาครัฐ ตามหนังสือนัดประชุม บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
+  "items": [
+   [
+    "ร่างรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "โรงพยาบาลภาครัฐ",
+   "การเงินการคลังสุขภาพ"
+  ],
+  "places": [],
+  "upcoming": true,
+  "map": {
+   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
+   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
+   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
+   "t": "ห้องประชุม 202 ชั้น 2 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์"
+  }
+ },
+ {
+  "n": 12,
   "date": "2026-12-08",
   "cancelled": true,
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XDY7DDjkgvD63FRz8fhAXvfj1wCSlDc4rEGlKNbKFfY-CEBdQB40x1eUGIh9bV8YS6dHOPuSAKCaVhYliiFQ3Rk92Drod6tD_QGWjkLIJ6RkshVcsE6uWN7UTiCSWDgPeavF4-mqxZa2CiKObY2610DPL_V2BhZRDjxubw==&ref=11283810"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vgo7XK4WPY5kIXUEzLfmmyEtqszZKTtQkcikUJIOol-tlsquDLm3uyo1i6LK8bExCRvHwyXE-XVRC7ZIU6vS0UQmfSBeD08mLOOt9bt2Z9CVLSGUZqjDx5xzNDTBlU-gSNKl_APKx3wO4STPhwPkNPu8JqGODfpYzgF48A==&ref=11283810",
+    "size": 113759
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=toDWnZ_Z_aA-MzBSCc3arxMbas8jOtUW99C51VCTdOu8zyOcjGdDzOqmJ9Rm0Si-XjJ9kvrE0wisw-L2cOWe2zX2YitZPXqa9StEu7XdRjHJcAAd0Ah5eQ-PxCMkPWvTfj7pwDL7G8yLAke3HgOtX3nSRERrI3uBjxJz0Q==&ref=11284701"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6CBKX8Nr0YD8ljnP-Dair_na2gTUOT--oIn-QDyf6XKIkyvHieIyec74kuG8wlN6fLJjcXg-YlC5rAJ6kCi9p2wbjyDxh0HjkZQf0P0wXVYh9_ByAlYXH6jVzeFsRx3x3e2OqEM8-Q0JSvHrmRQv3dxlleWo0x7YGfun3Q==&ref=11284701"
    }
   ],
   "time": "",
