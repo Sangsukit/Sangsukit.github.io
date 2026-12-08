@@ -1,28 +1,280 @@
 {
  "items": [
   {
-   "id": "s413-sdg-2569-32-video_pre",
-   "topic": "s413-sdg",
-   "kind": "video_pre",
-   "n": 32,
+   "id": "s427-2569-39-pre",
+   "topic": "s427",
+   "kind": "pre",
+   "n": 39,
    "year": 2569,
-   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
-   "title": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
-   "page": "https://parliamentx.com/foreign/2569/s/v-sdg-32-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qAS_-mQyRwsqG5wvX0R7lH6cQQ3ciLV3V-1nxcTsXqvvBqiO3EBwlQSDvVxTYzKOhpuasINUDKFzV2QQvn-1mW3AzxyU8EJwsb-rg73Gie3psY79KGnQq1GSU48PWHdr3uACuj7YKYU83mBH8GZvEQAc6MTMMZAg9SZE6g==&ref=11284504",
-   "published": "2026-12-01T00:12:32Z"
+   "date_th": "พฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 09.00 น.",
+   "title": "สรุปโครงการเทิดพระเกียรติพ่อของแผ่นดิน และเตรียมลงพื้นที่เชียงใหม่ ลำปาง และลำพูน",
+   "page": "https://parliamentx.com/social/2569/s/39.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ikp5xzw_zkxuuy2BcZXb95muXl8a4I-ISxexpgmhuq1mBk5YL-yzXkqHGeQidCNbInvZWlLB-lnTtyjqilrSsEY282Q0BILZTUDlDdd8Fy4rZUiQ4FquoC8rtOyv6bSFzu3RIYH2Z9tUClxJW1551yXJ4L6qRHhbujMbaQ==&ref=11324841",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
-   "id": "s413-sdg-2569-32-pre",
-   "topic": "s413-sdg",
+   "id": "s423-2569-33-video_pre",
+   "topic": "s423",
+   "kind": "video_pre",
+   "n": 33,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 13.00 น.",
+   "title": "ร่างกฎหมายวิธีพิจารณาคดีแรงงานและคดีค้ามนุษย์: พิจารณาศึกษาร่วมกับผู้แทนหน่วยงานที่เกี่ยวข้อง",
+   "page": "https://parliamentx.com/labour/2569/s/v-33-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zqtjmZpGCS6LM9GstJlVlETJOjioIQLofXJK2Li2KnJVeKDjIUmiFXqw6Z03rXsf2cWcJ9urqPWk2qt7YX6WCLt8u6ZuyBo_49u8Pd00DIfzS0c8_n20XoxGPEEYjI01N43SS8O1OJqyYj3SitWtg-7Fx86vuVBo5nlAvw==&ref=11324956",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s423-2569-33-pre",
+   "topic": "s423",
    "kind": "pre",
-   "n": 32,
+   "n": 33,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 13.00 น.",
+   "title": "ร่างกฎหมายวิธีพิจารณาคดีแรงงานและคดีค้ามนุษย์: พิจารณาศึกษาร่วมกับผู้แทนหน่วยงานที่เกี่ยวข้อง",
+   "page": "https://parliamentx.com/labour/2569/s/33.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zqtjmZpGCS6LM9GstJlVlETJOjioIQLofXJK2Li2KnJVeKDjIUmiFXqw6Z03rXsf2cWcJ9urqPWk2qt7YX6WCLt8u6ZuyBo_49u8Pd00DIfzS0c8_n20XoxGPEEYjI01N43SS8O1OJqyYj3SitWtg-7Fx86vuVBo5nlAvw==&ref=11324956",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s414-2569-40-pre",
+   "topic": "s414",
+   "kind": "pre",
+   "n": 40,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "รับรองบันทึกครั้งที่ 39 ผลงานคณะอนุฯ และเรื่องร้องเรียนจากประชาชน",
+   "page": "https://parliamentx.com/committee-archive-2569/s/40.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Z2pZlNyh1N_v7P2gWL1MWFi-SCXoN3Upy-lNUsyO7pPAMtkJMQ3e3LqX47yvhnwNfIDFDAhQFLpfAjbFvORjJB6ENsAPlC2ejtCmaJoE3qx4eLRlO8WJe07K-Ti6rUeFG3mcb98Y3eqIv4VqFKqheqjBywvzg7ipdTWcJA==&ref=11315880",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s425-vocational-2569-36-pre",
+   "topic": "s425-vocational",
+   "kind": "pre",
+   "n": 36,
+   "year": 2569,
+   "date_th": "อังคารที่ 15 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "นัดประชุม: ข้อเสนอแนะเรื่องการส่งเสริมความสามารถในการแข่งขันตามการประเมิน PISA",
+   "page": "https://parliamentx.com/education/2569/s/vocational-36.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dPHtqUEC2kktHv7v2NvAnDucG1whmHlPq0eNndgxxnfMDega0McPPER4CfmmwayI2KWWPF6R9idPntR-PaZYQq5i2ibKUdM-unIspJjYoAe-2vb40uEddpDAOoQytTzcMjh1OwKp1HWDAoyyBCz24lY3p_ocKp6Ge7bokA==&ref=11314989",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s424-2569-34-pre",
+   "topic": "s424",
+   "kind": "pre",
+   "n": 34,
+   "year": 2569,
+   "date_th": "อังคารที่ 15 ธันวาคม 2569 เวลา 08.00 น.",
+   "title": "ผลกระทบต่อสุขภาพจากสารพิษในขยะอุตสาหกรรม จังหวัดปราจีนบุรี",
+   "page": "https://parliamentx.com/health/2569/s/34.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Uv18UkX4LNqHVZ2GM-7IcxWBtWGASvWQ8vPZFlsXT1qHKD-qAj9_wAqRk2JaarsWslJCgcBuigjX9nPNOr2VWnB-IgJZm9UBbVkHyBWzq3KP609XvEDtcICIKV98MG3ZqPI4xg5oE3u-se5ImPuntK0BdiPRAdxDcDUWAw==&ref=11305423",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s421-2569-28-pre",
+   "topic": "s421",
+   "kind": "pre",
+   "n": 28,
+   "year": 2569,
+   "date_th": "อังคารที่ 15 ธันวาคม 2569 เวลา 13.00 น.",
+   "title": "แนวทางส่งเสริมสายการบินขนาดเล็ก เพื่อเชื่อมโยงโครงข่ายการคมนาคมทางอากาศ",
+   "page": "https://parliamentx.com/transport/2569/s/28.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KJzREcixEKL3v4Epjn9SE0PdHWoXxw4EVJ8VJmXfEYCDUTX1lhTlF-nre9QQBu1pByRpJxuYD05lw86KU0n6WMRx7IA8xcOJUFYUuTXiBc3fSffogWefTWit9b6XYMtGoLywH8UNg2NDrJ2iwUOso7MLfVmUbcTKb9FkIQ==&ref=11324588",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s420-2569-54-pre",
+   "topic": "s420",
+   "kind": "pre",
+   "n": 54,
+   "year": 2569,
+   "date_th": "อังคารที่ 15 ธันวาคม 2569 เวลา 15.00 น.",
+   "title": "ความคืบหน้าการดำเนินงานของคณะอนุกรรมาธิการและคณะทำงาน",
+   "page": "https://parliamentx.com/energy/2569/s/54.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=w9Enfdh0PfRtp6Ard700x_JXCXCz5LT7C_YEiEAL9AZpqfoIQG5i_zGvGnBXj1rIbK2SpwdWEDB68Dj-9LPxO_uoqB_zWSTZJmNGlQ_aXb-Lu6SV7CToRQFc93mu6QPb3GWIjcSJMEGyq7stfXiySR5bh8K5PtstyAB6GA==&ref=11309804",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s428-2569-42-pre",
+   "topic": "s428",
+   "kind": "pre",
+   "n": 42,
+   "year": 2569,
+   "date_th": "จันทร์ที่ 14 ธันวาคม 2569 เวลา 15.00 น.",
+   "title": "ปัญหาความเดือดร้อนของเกษตรกรชาวไร่อ้อย และร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน",
+   "page": "https://parliamentx.com/agriculture/2569/s/42.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7hitNmN4_i3zR28n8K2ZfxKV1z1yH2qYQBzqGE2R5Dd7LE4aio4xc_Ojm5fR7LiLgfbkWUonFsRNNN8TNqVWlRk2_hZHGL7DQo9zJWuksvfkK6tTzM1pI8zK1YOOeabwyQhiYuIr6hbH_X59MxzJKXW_kKh7dRPpIlXwJA==&ref=11325417",
+   "published": "2026-12-06T20:21:58Z"
+  },
+  {
+   "id": "s427-elderly-2569-27-video_pre",
+   "topic": "s427-elderly",
+   "kind": "video_pre",
+   "n": 27,
    "year": 2569,
    "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
-   "title": "ติดตามการดำเนินการตามเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)",
-   "page": "https://parliamentx.com/foreign/2569/s/sdg-32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qAS_-mQyRwsqG5wvX0R7lH6cQQ3ciLV3V-1nxcTsXqvvBqiO3EBwlQSDvVxTYzKOhpuasINUDKFzV2QQvn-1mW3AzxyU8EJwsb-rg73Gie3psY79KGnQq1GSU48PWHdr3uACuj7YKYU83mBH8GZvEQAc6MTMMZAg9SZE6g==&ref=11284504",
-   "published": "2026-11-30T12:17:13Z"
+   "title": "กองทุนผู้สูงอายุ ร่างรายงานการศึกษา และคนไร้บ้านและคนขอทาน",
+   "page": "https://parliamentx.com/social/2569/s/v-elderly-27-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j3rjIZbAdJEf8mjFAuf7tkJgecMx-25bB9osp6itE19yvuD_rLZRIRivhDucsySt7aWIhRaMc4nvnJCQDMWjCHdO8xZZK6J2RJguk0dFem2sDWkpFBy_Vpb3uyLMQM_EEJQ5aEmzEAb2PtM8YW2_S7WJrHw47q4Ag9Wn8g==&ref=11315982",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s427-elderly-2569-27-pre",
+   "topic": "s427-elderly",
+   "kind": "pre",
+   "n": 27,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "กองทุนผู้สูงอายุ ร่างรายงานการศึกษา และคนไร้บ้านและคนขอทาน",
+   "page": "https://parliamentx.com/social/2569/s/elderly-27.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j3rjIZbAdJEf8mjFAuf7tkJgecMx-25bB9osp6itE19yvuD_rLZRIRivhDucsySt7aWIhRaMc4nvnJCQDMWjCHdO8xZZK6J2RJguk0dFem2sDWkpFBy_Vpb3uyLMQM_EEJQ5aEmzEAb2PtM8YW2_S7WJrHw47q4Ag9Wn8g==&ref=11315982",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s425-2569-49-video_pre",
+   "topic": "s425",
+   "kind": "video_pre",
+   "n": 49,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.30 น.",
+   "title": "ประชุมออนไลน์: พิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ",
+   "page": "https://parliamentx.com/education/2569/s/v-49-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NOkTz5CXcc7G-20J-ADJKXVdXVffQE_457M-4h2s9uVkXDoHNMhJdg3frXj4vv_j2vqK7HmFwuBfBv_skTqOmNSU6MdiWvJMdqabsw5jJX25IeajtmXvuRd6r5K8YMQKV_fN65ofx2d9OghqRKpyHQkS76PjVCLB8keoTg==&ref=11315807",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s425-2569-49-pre",
+   "topic": "s425",
+   "kind": "pre",
+   "n": 49,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.30 น.",
+   "title": "ประชุมออนไลน์: พิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ",
+   "page": "https://parliamentx.com/education/2569/s/49.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NOkTz5CXcc7G-20J-ADJKXVdXVffQE_457M-4h2s9uVkXDoHNMhJdg3frXj4vv_j2vqK7HmFwuBfBv_skTqOmNSU6MdiWvJMdqabsw5jJX25IeajtmXvuRd6r5K8YMQKV_fN65ofx2d9OghqRKpyHQkS76PjVCLB8keoTg==&ref=11315807",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s421-andamanport-2569-8-video_pre",
+   "topic": "s421-andamanport",
+   "kind": "video_pre",
+   "n": 8,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "โอกาสทางเศรษฐกิจ การจ้างงาน และวิถีชีวิตชุมชนชายฝั่งอันดามัน กับการพัฒนาท่าเรืออัจฉริยะ",
+   "page": "https://parliamentx.com/transport/2569/s/v-andamanport-8-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5LzpCB9mQMI7RQ6baraJ-OpG0qUyWt2Y9xowEJ0YGczsVXv7rJDUvVxgVRUACCjHmRXl7obNjPWEaCCuo2x8rxLn8JvKFH8OOuQBdOpf9W1jR2YvIS74xccEKz1brCez9oTQjMONa52CttSHbgnmO_EHjVo_7U86T912CA==&ref=11328433",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s421-andamanport-2569-8-pre",
+   "topic": "s421-andamanport",
+   "kind": "pre",
+   "n": 8,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "โอกาสทางเศรษฐกิจ การจ้างงาน และวิถีชีวิตชุมชนชายฝั่งอันดามัน กับการพัฒนาท่าเรืออัจฉริยะ",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-8.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5LzpCB9mQMI7RQ6baraJ-OpG0qUyWt2Y9xowEJ0YGczsVXv7rJDUvVxgVRUACCjHmRXl7obNjPWEaCCuo2x8rxLn8JvKFH8OOuQBdOpf9W1jR2YvIS74xccEKz1brCez9oTQjMONa52CttSHbgnmO_EHjVo_7U86T912CA==&ref=11328433",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s417-land-2569-7-video_pre",
+   "topic": "s417-land",
+   "kind": "video_pre",
+   "n": 7,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "เรื่องร้องเรียนขอให้ตรวจสอบกรณีกล่าวอ้างว่ามีการบุกรุกพื้นที่ป่า อำเภอตะกั่วทุ่ง จังหวัดพังงา",
+   "page": "https://parliamentx.com/environment/2569/s/v-land-7-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xLOkTZCqIncMU_ah3pG5OuY83ClVYAuodl_pw3E_dJ2h7PomNfC7zsKUO752fiL2IdzHYIpDPpXRpz7JCO3ui1jHbd_EtHHxipVI4V1SuObLnb8kfBtc3JeU7hFRw8VJ5STNF37VABcXytnD5VdPGD0QUQ9uFYnhQzzpQA==&ref=11315604",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s417-land-2569-7-pre",
+   "topic": "s417-land",
+   "kind": "pre",
+   "n": 7,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "เรื่องร้องเรียนขอให้ตรวจสอบกรณีกล่าวอ้างว่ามีการบุกรุกพื้นที่ป่า อำเภอตะกั่วทุ่ง จังหวัดพังงา",
+   "page": "https://parliamentx.com/environment/2569/s/land-7.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xLOkTZCqIncMU_ah3pG5OuY83ClVYAuodl_pw3E_dJ2h7PomNfC7zsKUO752fiL2IdzHYIpDPpXRpz7JCO3ui1jHbd_EtHHxipVI4V1SuObLnb8kfBtc3JeU7hFRw8VJ5STNF37VABcXytnD5VdPGD0QUQ9uFYnhQzzpQA==&ref=11315604",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s412-police-2569-23-video_pre",
+   "topic": "s412-police",
+   "kind": "video_pre",
+   "n": 23,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "เรื่องร้องเรียนเกี่ยวกับการประกอบธุรกิจของเอกชนรายหนึ่ง: เชิญกองบังคับการปราบปรามการกระทำความผิดเกี่ยวกับอาชญากรรมทางเศรษฐกิจ",
+   "page": "https://parliamentx.com/law/2569/s/v-police-23-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=kkfbSoABUPTGRmwLpPTTCCw6_3-s_q7BadmYwwmz8Wu8-x5LRIhCGwjMeklc83Tzni5-ehtrcauA_9n5l1aRgaeWyZXTUucyxa-WMKlti3kPUWT62E4sady0wBXD3U18U0lPaEike5d3rMBYPB0j1-hrR1Fbbu_7tfUOHQ==&ref=11323098",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s412-police-2569-23-pre",
+   "topic": "s412-police",
+   "kind": "pre",
+   "n": 23,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "เรื่องร้องเรียนเกี่ยวกับการประกอบธุรกิจของเอกชนรายหนึ่ง: เชิญกองบังคับการปราบปรามการกระทำความผิดเกี่ยวกับอาชญากรรมทางเศรษฐกิจ",
+   "page": "https://parliamentx.com/law/2569/s/police-23.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=kkfbSoABUPTGRmwLpPTTCCw6_3-s_q7BadmYwwmz8Wu8-x5LRIhCGwjMeklc83Tzni5-ehtrcauA_9n5l1aRgaeWyZXTUucyxa-WMKlti3kPUWT62E4sady0wBXD3U18U0lPaEike5d3rMBYPB0j1-hrR1Fbbu_7tfUOHQ==&ref=11323098",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s410-military-2569-34-video_pre",
+   "topic": "s410-military",
+   "kind": "video_pre",
+   "n": 34,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 13.00 น.",
+   "title": "เชิญหน่วยงานของกองทัพให้ข้อมูลเรื่องภัยพิบัติจากภาวะโลกร้อนและภัยแล้ง และพิจารณาเรื่องที่ดินทำกินของทหารผ่านศึก",
+   "page": "https://parliamentx.com/military/2569/s/v-military-34-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vQWZLPJBBMoEqx4zZyAxgkrDGOUILEiBC2o69xoJhtuQLAwx8iF4yLb129ybzogJig4NbZwiGCKdFAHeKqHYVszSgSIrPMKDcKFZrsmean-yjfrnNNs5FL174gha3gJT0Xr9Z84wz7Bf6NyXVR1OdmezGvDyVEcFH55kJw==&ref=11316009",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s410-military-2569-34-pre",
+   "topic": "s410-military",
+   "kind": "pre",
+   "n": 34,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 13.00 น.",
+   "title": "เชิญหน่วยงานของกองทัพให้ข้อมูลเรื่องภัยพิบัติจากภาวะโลกร้อนและภัยแล้ง และพิจารณาเรื่องที่ดินทำกินของทหารผ่านศึก",
+   "page": "https://parliamentx.com/military/2569/s/military-34.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vQWZLPJBBMoEqx4zZyAxgkrDGOUILEiBC2o69xoJhtuQLAwx8iF4yLb129ybzogJig4NbZwiGCKdFAHeKqHYVszSgSIrPMKDcKFZrsmean-yjfrnNNs5FL174gha3gJT0Xr9Z84wz7Bf6NyXVR1OdmezGvDyVEcFH55kJw==&ref=11316009",
+   "published": "2026-12-06T20:21:58Z"
+  },
+  {
+   "id": "s410-cyber-2569-27-video_pre",
+   "topic": "s410-cyber",
+   "kind": "video_pre",
+   "n": 27,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "ผลประโยชน์ของชาติทางอากาศและอวกาศ: เชิญสภาความมั่นคงแห่งชาติและกระทรวงกลาโหมให้ข้อมูล",
+   "page": "https://parliamentx.com/military/2569/s/v-cyber-27-pre.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6cWPe-Q2oE8dLoDaSFcSOUxbNtrbgT-bK3OMyveJmtz0yTLcGmYXoK62OBAzB9mlTwa1pug3MvO1eJ1J_GaTCIrpR2gj9hhm18V_Dt-BlVHsur1sDyS6ZggMTZPUee6v4sKz82c7AEH2lvKMWEcFmuAV7tAFAVKzao_YaA==&ref=11305239",
+   "published": "2026-12-06T23:06:00Z"
+  },
+  {
+   "id": "s410-cyber-2569-27-pre",
+   "topic": "s410-cyber",
+   "kind": "pre",
+   "n": 27,
+   "year": 2569,
+   "date_th": "พุธที่ 9 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "ผลประโยชน์ของชาติทางอากาศและอวกาศ: เชิญสภาความมั่นคงแห่งชาติและกระทรวงกลาโหมให้ข้อมูล",
+   "page": "https://parliamentx.com/military/2569/s/cyber-27.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6cWPe-Q2oE8dLoDaSFcSOUxbNtrbgT-bK3OMyveJmtz0yTLcGmYXoK62OBAzB9mlTwa1pug3MvO1eJ1J_GaTCIrpR2gj9hhm18V_Dt-BlVHsur1sDyS6ZggMTZPUee6v4sKz82c7AEH2lvKMWEcFmuAV7tAFAVKzao_YaA==&ref=11305239",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s426-2569-36-video_pre",
@@ -79,9 +331,9 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
-   "title": "บทเรียนการเดินรถโดยสารสาธารณะในเชียงใหม่ ขอนแก่น และภูเก็ต",
+   "title": "บทเรียนจากภาคเอกชนที่เดินรถโดยสารสาธารณะในเชียงใหม่ ภูเก็ต และขอนแก่น",
    "page": "https://parliamentx.com/transport/2569/s/v-isantransit-5-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=oZizdBmx2LgE-rO8j8KLvHh3yX_uqLm-nI7S4IWJXuGrJVcL7LaRA2lTZFW1Ho9aZsZBN01u4QCSKHlTDaIbxaSakVgIBNxxoS5EFU6t8MVRI9Js5EdnegC0Tvkd6G6acGbKpk_ypbbu5uiwaRKEGNORKIFv0AnpDJg1vg==&ref=11236134",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Un2XsN0QkhPK8juRuTthaOvP9MY6cXf5S0UNBacPWOUrZx8pQTKHs9SLPF4VDOa9WAVCOyZxSyLtffgfmUT_8sVrhe6fmz8FztJNqhYvISARmhZiucBxpKd1gPF12wPB-hr8dv6q-7WTz9An4V3sjFgxUSvoB1vObdlAPQ==&ref=11236134",
    "published": "2026-11-23T12:21:24Z"
   },
   {
@@ -91,10 +343,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
-   "title": "บทเรียนการเดินรถโดยสารสาธารณะในเชียงใหม่ ขอนแก่น และภูเก็ต",
+   "title": "บทเรียนจากภาคเอกชนที่เดินรถโดยสารสาธารณะในเชียงใหม่ ภูเก็ต และขอนแก่น",
    "page": "https://parliamentx.com/transport/2569/s/isantransit-5.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=oZizdBmx2LgE-rO8j8KLvHh3yX_uqLm-nI7S4IWJXuGrJVcL7LaRA2lTZFW1Ho9aZsZBN01u4QCSKHlTDaIbxaSakVgIBNxxoS5EFU6t8MVRI9Js5EdnegC0Tvkd6G6acGbKpk_ypbbu5uiwaRKEGNORKIFv0AnpDJg1vg==&ref=11236134",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Un2XsN0QkhPK8juRuTthaOvP9MY6cXf5S0UNBacPWOUrZx8pQTKHs9SLPF4VDOa9WAVCOyZxSyLtffgfmUT_8sVrhe6fmz8FztJNqhYvISARmhZiucBxpKd1gPF12wPB-hr8dv6q-7WTz9An4V3sjFgxUSvoB1vObdlAPQ==&ref=11236134",
    "published": "2026-11-23T12:21:24Z"
+  },
+  {
+   "id": "s421-isantransit-2569-5-post",
+   "topic": "s421-isantransit",
+   "kind": "post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
+   "title": "บทเรียนจากภาคเอกชนที่เดินรถโดยสารสาธารณะในเชียงใหม่ ภูเก็ต และขอนแก่น",
+   "page": "https://parliamentx.com/transport/2569/s/isantransit-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1CTD2-cQpo66H4R-nuL4g23RI2PcDr66q6aW8fEQ0NEd5bTqn-PqSTUynFHfpmxprTMdK5Eq00qXOTSqwucIlxilyoPK27EonG-bMRmhrLqFFuG64yZ7cyn-dhs8xG-u-S_M9AMxFoV0TiU09altQdl97_H24pyL8ZIQsQ==&ref=11324619",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s421-andamanport-2569-7-video_pre",
@@ -105,7 +369,7 @@
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
    "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-7-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5jpwk3neOE9QgdNNLpE5qpvdSMUW7BL2Yirx9WMyf-YlzRzbE18b_2hoZ2An9qn9DhwpVdqHFbeGJnQQy0jXmoPOTIZZ8XVgBfEevvmUe4-yonVWM1nJNLlQGJlHozVXYXaPLhgKvNW7sYS4jO5njqtZqx5g_QC1UYgTAw==&ref=11284271",
    "published": "2026-12-01T00:12:32Z"
   },
   {
@@ -117,7 +381,7 @@
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 09.30 น.",
    "title": "พื้นที่อนุรักษ์ทางทะเลและชายฝั่ง และมาตรการด้านสิ่งแวดล้อม กับการพัฒนาท่าเรือฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-7.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=C0Z9UXlCo194lwFyqfxLUKJ5xoM6FJ1Y6tOUoorqGU1JYAC6zC9a2NljoYZNMJnQbgG5JfiSxXS--mSpw9tE7xEw8nI94lhKqV79WPXeIgIkF8SO2t1N_rTnuZqFggs74r8DMBYG-0-FoqvxOYUrW0bUca4xmoZg0t0mAA==&ref=11284271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5jpwk3neOE9QgdNNLpE5qpvdSMUW7BL2Yirx9WMyf-YlzRzbE18b_2hoZ2An9qn9DhwpVdqHFbeGJnQQy0jXmoPOTIZZ8XVgBfEevvmUe4-yonVWM1nJNLlQGJlHozVXYXaPLhgKvNW7sYS4jO5njqtZqx5g_QC1UYgTAw==&ref=11284271",
    "published": "2026-11-30T12:17:13Z"
   },
   {
@@ -127,9 +391,9 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
-   "title": "แนวทางขับเคลื่อนนโยบายด้านการเปลี่ยนแปลงสภาพภูมิอากาศ ตามการประชุม COP 31",
+   "title": "รับทราบผลการประชุม COP 31 และกำหนดศึกษาดูงานคาร์บอนเครดิตป่าชายเลนที่จังหวัดตราด",
    "page": "https://parliamentx.com/environment/2569/s/v-climate-5-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=9MznUsImSvBYgFE9R42AZxQUNW8IpEeo7bJX4pwQY0EZINCrg55XK67QfwjdnTIj4aWmSALIiliBQEemmX1x6NnorseR9v9mdcaGwHS1KWth3_kDNxyzO3D6qsviGHnOkGUBjdzzdYXpg-q94KTN9EREUkoO4mY9sR4CRg==&ref=11274014",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fVzGcnUFEAqvqGYDhTKy37TleTPyeBtr7jqS9BCNO1Eo1V6Cc0yu75Xi83E4T46uwd2GY4_kXwF4kjnlDEfTzdZxa3uDckbIgv9XERLRbgzHQ9QN3L_Ybu20WdMrKfL9rrv4Kxw-vyzCVue5LYj2AqANHf_FF9RcQKwjtg==&ref=11274014",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -139,10 +403,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
-   "title": "แนวทางขับเคลื่อนนโยบายด้านการเปลี่ยนแปลงสภาพภูมิอากาศ ตามการประชุม COP 31",
+   "title": "รับทราบผลการประชุม COP 31 และกำหนดศึกษาดูงานคาร์บอนเครดิตป่าชายเลนที่จังหวัดตราด",
    "page": "https://parliamentx.com/environment/2569/s/climate-5.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=9MznUsImSvBYgFE9R42AZxQUNW8IpEeo7bJX4pwQY0EZINCrg55XK67QfwjdnTIj4aWmSALIiliBQEemmX1x6NnorseR9v9mdcaGwHS1KWth3_kDNxyzO3D6qsviGHnOkGUBjdzzdYXpg-q94KTN9EREUkoO4mY9sR4CRg==&ref=11274014",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fVzGcnUFEAqvqGYDhTKy37TleTPyeBtr7jqS9BCNO1Eo1V6Cc0yu75Xi83E4T46uwd2GY4_kXwF4kjnlDEfTzdZxa3uDckbIgv9XERLRbgzHQ9QN3L_Ybu20WdMrKfL9rrv4Kxw-vyzCVue5LYj2AqANHf_FF9RcQKwjtg==&ref=11274014",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s417-climate-2569-5-post",
+   "topic": "s417-climate",
+   "kind": "post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "รับทราบผลการประชุม COP 31 และกำหนดศึกษาดูงานคาร์บอนเครดิตป่าชายเลนที่จังหวัดตราด",
+   "page": "https://parliamentx.com/environment/2569/s/climate-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5NW3y7BK4Wl6ZT5j2Mk7fTlvZUvF2T6Oldz7ncuncgFzyb9Qt4BRgQXpmSYD1_K1MaA0w9qu0jT_17u4HCaHk1s6pwjZshwIuP3_uQobIhZ9590s_PqWE8pA0CZwvD3KPqtITYdWRirG7NaQh8yGCfaHN9J4WA_fo6OtRw==&ref=11325879",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s414-central-2569-33-video_pre",
@@ -199,9 +475,9 @@
    "n": 24,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
-   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: เชิญหน่วยงานด้านพลังงานให้ข้อมูล",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังหน่วยงานด้านพลังงาน",
    "page": "https://parliamentx.com/military/2569/s/v-holistic-24-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vJyUtd46qqtJ6QAsykzfTsMwE2Jqsmr4ryupan6v26kuVBiOn5om1FsglMpQy9nUtep7mSY-RsyoE4cvzfOaCuh1kAHex2ggsK0Dl21kdcGYO5BH6X0krtDunBUSqnO-Wed6djtrjitECtK6vSQSV1jJLE0ecAsymqDCtA==&ref=11274512",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hZsaQJ-8mJEQoKHWSWK85RWV_v_h1g3Z5JU0q6wbpG0i5B3eXZc2owMY6oH3BIbi6Zi52lMQ3nIUsuz_YkHDE26cF2lYDJHW23k1fBes3uTfeXKJ_gTqlzp93ELd4hlRT3gh_fK_6rm-Sdb8Ibp96vj-o1z7J9x7XcM-Rg==&ref=11315567",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -211,10 +487,22 @@
    "n": 24,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
-   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: เชิญหน่วยงานด้านพลังงานให้ข้อมูล",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังหน่วยงานด้านพลังงาน",
    "page": "https://parliamentx.com/military/2569/s/holistic-24.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vJyUtd46qqtJ6QAsykzfTsMwE2Jqsmr4ryupan6v26kuVBiOn5om1FsglMpQy9nUtep7mSY-RsyoE4cvzfOaCuh1kAHex2ggsK0Dl21kdcGYO5BH6X0krtDunBUSqnO-Wed6djtrjitECtK6vSQSV1jJLE0ecAsymqDCtA==&ref=11274512",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hZsaQJ-8mJEQoKHWSWK85RWV_v_h1g3Z5JU0q6wbpG0i5B3eXZc2owMY6oH3BIbi6Zi52lMQ3nIUsuz_YkHDE26cF2lYDJHW23k1fBes3uTfeXKJ_gTqlzp93ELd4hlRT3gh_fK_6rm-Sdb8Ibp96vj-o1z7J9x7XcM-Rg==&ref=11315567",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s410-holistic-2569-24-post",
+   "topic": "s410-holistic",
+   "kind": "post",
+   "n": 24,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 3 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังหน่วยงานด้านพลังงาน",
+   "page": "https://parliamentx.com/military/2569/s/holistic-24.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n-e6hIXNrxBXkOAY8rS6ePqCBsnSn9J21s79qzmGvWrKJOmaYJiMB0yrlJjd7WsDe8Bh5jVcBzVmx3eXstAUgrrpisAu2ORcHkt31DH2DncTwJsFd2Z4iNKx13ROhpGBUyv3XpXSA1lUeqUCQyM7vDKViRtRn7_MvpqQMg==&ref=11318309",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s410-2569-33-video_pre",
@@ -247,9 +535,9 @@
    "n": 22,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้า: บทสรุปผู้บริหาร และ 6 แนวทางสู่สังคมปลอดโรค",
    "page": "https://parliamentx.com/agriculture/2569/s/v-livestock-22-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=uCwapHY-XlWhNTYMJeGG7JLaTFov24vOIzhZnr7Vx95Ai3Nab2quh_HCOJB6kpL-6Ot0mUFa1X0-PP7102aFEXPC_gR7IMAtiJ4pwcoYTr8-NSMhQMxk8SJMiPx5hzgos5LKXhpUktAWNNiY0S4DfXJKcof_bMluKO8EZQ==&ref=11274526",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=FDbyMaI6dUrqPKW3GBdBkb-A7ZjpPQ-q3jOojDqkcfuQfNg7YUyDX8xaFdpLJhA34wbuCJ7leuQVu1YPPwwpYFJHmWfIIcp4wKF_GR7-WRn0np7eDsU7TUXWrE4u9wOmmTg4VpvTtIKzbtxJJFut8Sg6KxC88PR5Sdnz9Q==&ref=11274526",
    "published": "2026-11-30T09:04:30Z"
   },
   {
@@ -259,10 +547,22 @@
    "n": 22,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้า: บทสรุปผู้บริหาร และ 6 แนวทางสู่สังคมปลอดโรค",
    "page": "https://parliamentx.com/agriculture/2569/s/livestock-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=uCwapHY-XlWhNTYMJeGG7JLaTFov24vOIzhZnr7Vx95Ai3Nab2quh_HCOJB6kpL-6Ot0mUFa1X0-PP7102aFEXPC_gR7IMAtiJ4pwcoYTr8-NSMhQMxk8SJMiPx5hzgos5LKXhpUktAWNNiY0S4DfXJKcof_bMluKO8EZQ==&ref=11274526",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=FDbyMaI6dUrqPKW3GBdBkb-A7ZjpPQ-q3jOojDqkcfuQfNg7YUyDX8xaFdpLJhA34wbuCJ7leuQVu1YPPwwpYFJHmWfIIcp4wKF_GR7-WRn0np7eDsU7TUXWrE4u9wOmmTg4VpvTtIKzbtxJJFut8Sg6KxC88PR5Sdnz9Q==&ref=11274526",
    "published": "2026-11-30T06:05:16Z"
+  },
+  {
+   "id": "s428-livestock-2569-22-post",
+   "topic": "s428-livestock",
+   "kind": "post",
+   "n": 22,
+   "year": 2569,
+   "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 14.00 น.",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้า: บทสรุปผู้บริหาร และ 6 แนวทางสู่สังคมปลอดโรค",
+   "page": "https://parliamentx.com/agriculture/2569/s/livestock-22.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zqBqQ07zMyMh8j0DxpcEd2lc-9vC7UfdvrIQZvdBc97hoPpaBYChSXjvK02SprV8Pk_XI5SQbY_jqUnGvFwWnm2PFavRcvsJ-GaMf_6kk49fBr8rWw7w1lyFXYEhaFkW0if8tf8xDW5a0jB3C6tWrmo-iM-amGvQ2_Ftcw==&ref=11315682",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s425-2569-48-video_pre",
@@ -273,7 +573,7 @@
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 10.30 น.",
    "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
    "page": "https://parliamentx.com/education/2569/s/v-48-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=O57ecmPUtrVxZjxo36QWGXlx8Fru4XIZG_ucDcQaceI0Zq7j7c7UxhK4iRozh2AOwTbzEJDTTAZeiAoPJG8lMdqKR3lbDfmyzn387dP2EKYxcIiYub9sZTIKjwurrKF6vCR0GOEqj1L6x2wh_xjQj-0ZmvRyonuhS9lA-g==&ref=11254742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N1mDmkdDQ_I_KIp5eHxnM4ezyKePK-2uzuQ4xgkLwNLT8eLUxEF5wXy3dtUzN6e1X-5P7uLDMVmpyIkkaH3i_kWKatbVmqEjoQZrsE8MSNf4WGSn9P-9OOgLG5pEmDAw7acKgrtxeXOJTdEPgj6--WhJYs74TG41-IUxSQ==&ref=11254742",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -285,7 +585,7 @@
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 10.30 น.",
    "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
    "page": "https://parliamentx.com/education/2569/s/48.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=O57ecmPUtrVxZjxo36QWGXlx8Fru4XIZG_ucDcQaceI0Zq7j7c7UxhK4iRozh2AOwTbzEJDTTAZeiAoPJG8lMdqKR3lbDfmyzn387dP2EKYxcIiYub9sZTIKjwurrKF6vCR0GOEqj1L6x2wh_xjQj-0ZmvRyonuhS9lA-g==&ref=11254742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N1mDmkdDQ_I_KIp5eHxnM4ezyKePK-2uzuQ4xgkLwNLT8eLUxEF5wXy3dtUzN6e1X-5P7uLDMVmpyIkkaH3i_kWKatbVmqEjoQZrsE8MSNf4WGSn9P-9OOgLG5pEmDAw7acKgrtxeXOJTdEPgj6--WhJYs74TG41-IUxSQ==&ref=11254742",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -343,9 +643,9 @@
    "n": 23,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 09.00 น.",
-   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: เชิญกลาโหม สมช. กอ.รมน. และมหาดไทย",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังกลาโหม กอ.รมน. มหาดไทย และสภาความมั่นคงแห่งชาติ",
    "page": "https://parliamentx.com/military/2569/s/v-holistic-23-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j8ZNdsAfIyYvKx49CxK3s9pphPGv9hR4LYIKkQsBJsh8aixSuR6YZMMLxLHb1UFm_9lfqs0gE5gR8XojzzFd7dlN7i37pFlZaC_uQKgef59hT1_zep5RINU3kDYfsWbyhrPC8fXSdja1BwK7dYrnu-ZgMQlCftYCDA1I0w==&ref=11274507",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jJlZuj8I6shIZCoBT-aJAjx2yfsheRzJdY9MbL6Hv7OFGBPouh3NmCgD-UepMWqb34v5j4-SQQGaEXPt9a-tjy9dM6R6xITiKELi4LNwDeINqNcQS1SCsokRhmlNqTUBLon1ArtQ1XNLlzkj6fMLIZjKPa5ESoykELVynQ==&ref=11274507",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -355,10 +655,22 @@
    "n": 23,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 09.00 น.",
-   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: เชิญกลาโหม สมช. กอ.รมน. และมหาดไทย",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังกลาโหม กอ.รมน. มหาดไทย และสภาความมั่นคงแห่งชาติ",
    "page": "https://parliamentx.com/military/2569/s/holistic-23.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j8ZNdsAfIyYvKx49CxK3s9pphPGv9hR4LYIKkQsBJsh8aixSuR6YZMMLxLHb1UFm_9lfqs0gE5gR8XojzzFd7dlN7i37pFlZaC_uQKgef59hT1_zep5RINU3kDYfsWbyhrPC8fXSdja1BwK7dYrnu-ZgMQlCftYCDA1I0w==&ref=11274507",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jJlZuj8I6shIZCoBT-aJAjx2yfsheRzJdY9MbL6Hv7OFGBPouh3NmCgD-UepMWqb34v5j4-SQQGaEXPt9a-tjy9dM6R6xITiKELi4LNwDeINqNcQS1SCsokRhmlNqTUBLon1ArtQ1XNLlzkj6fMLIZjKPa5ESoykELVynQ==&ref=11274507",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s410-holistic-2569-23-post",
+   "topic": "s410-holistic",
+   "kind": "post",
+   "n": 23,
+   "year": 2569,
+   "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 09.00 น.",
+   "title": "เตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก: รับฟังกลาโหม กอ.รมน. มหาดไทย และสภาความมั่นคงแห่งชาติ",
+   "page": "https://parliamentx.com/military/2569/s/holistic-23.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q1Izm5c0C2CGalXoion74Jii7VlwvYiwNhLw8lb_Co6OHuorYhy6mcn_227tJRN9IInNpG1RRfy2OTvr2bpJzmAw9S39SpC3HLy3qdTlCwQQdL_M04if9YNhFdbnkfsWRDh_NDCU-4iBGXYjYj4Lps3_3mEysTbFZgVSMw==&ref=11317667",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s426-smegov-2569-19-video_pre",
@@ -391,9 +703,9 @@
    "n": 33,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 08.00 น.",
-   "title": "การดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)",
+   "title": "ศึกษาการบริหารงบประมาณของ สสส. และเลื่อนวันเสวนาบัตรทอง",
    "page": "https://parliamentx.com/health/2569/s/v-33-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TSV6270LyeZaj4Jc8VxAbUnkvcbL8MLlEen7fIFfoo0FEJme4AyDxnZ7SlUYo8lPYOoUpkAjHdzmutCC6xYoB7KZmnwbmuZkPYeXX5C7DGgCbOMvz5O2lo6X5Z90FmqIqQ4JbAovQtOJfwgnfGPowrEI3lgizGz3YXn79Q==&ref=11254123",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_FBKNaa10FYRc5DbsuqGuxkAcf2PUxGdW0DFik5qCJ2JHF7h944TWgwPa_BDiYHObhr_0QGDmM96nWOlAk7arymYgjFtuQSKWCjQ3L67TpyEIq42Nn7mJ033IWPFXPIDU3dj40NBkNOqUaW_aslY7kY7os1SuGkhlNpFAA==&ref=11254123",
    "published": "2026-11-29T20:07:15Z"
   },
   {
@@ -403,10 +715,22 @@
    "n": 33,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 08.00 น.",
-   "title": "การดำเนินงานของกองทุนสนับสนุนการสร้างเสริมสุขภาพ (สสส.)",
+   "title": "ศึกษาการบริหารงบประมาณของ สสส. และเลื่อนวันเสวนาบัตรทอง",
    "page": "https://parliamentx.com/health/2569/s/33.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TSV6270LyeZaj4Jc8VxAbUnkvcbL8MLlEen7fIFfoo0FEJme4AyDxnZ7SlUYo8lPYOoUpkAjHdzmutCC6xYoB7KZmnwbmuZkPYeXX5C7DGgCbOMvz5O2lo6X5Z90FmqIqQ4JbAovQtOJfwgnfGPowrEI3lgizGz3YXn79Q==&ref=11254123",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_FBKNaa10FYRc5DbsuqGuxkAcf2PUxGdW0DFik5qCJ2JHF7h944TWgwPa_BDiYHObhr_0QGDmM96nWOlAk7arymYgjFtuQSKWCjQ3L67TpyEIq42Nn7mJ033IWPFXPIDU3dj40NBkNOqUaW_aslY7kY7os1SuGkhlNpFAA==&ref=11254123",
    "published": "2026-11-25T06:11:23Z"
+  },
+  {
+   "id": "s424-2569-33-post",
+   "topic": "s424",
+   "kind": "post",
+   "n": 33,
+   "year": 2569,
+   "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 08.00 น.",
+   "title": "ศึกษาการบริหารงบประมาณของ สสส. และเลื่อนวันเสวนาบัตรทอง",
+   "page": "https://parliamentx.com/health/2569/s/33.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=m2WLoZVfAo82eujif3M7BgJyeIU_7KgfDjPDJoDNfB8bRh1900XJV7SKWV3Gv7LodrNpJ3V9fbTueQnLf8iXFiG2_RoQGEIb3xsfFTxkRby2ZzXi8Pyai-xvjLI_RVaWtCB3ektbm7p00ieHNso0JSjSl1VZBIY5SsNK9w==&ref=11305061",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s417-2569-43-video_pre",
@@ -415,9 +739,9 @@
    "n": 43,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "อุทกภัยในจังหวัดปราจีนบุรี และมลพิษทางน้ำจากโรงงานกำจัดขยะอุตสาหกรรมในพื้นที่ป่าสงวนแห่งชาติ",
+   "title": "โรงงานกำจัดกากอุตสาหกรรมในเขตป่าสงวนแห่งชาติ จังหวัดปราจีนบุรี และเห็นชอบศึกษาดูงานพลังงานหมุนเวียน",
    "page": "https://parliamentx.com/environment/2569/s/v-43-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=HTHyo5nD7cy_A7e7nabPU9HKmgGU7QAV9FpuAGX40NsmBLkM67Si0-iAx0CkZrwjL9YqhXYSAq_Y89U1SyQUnvgP1lgsqRcWY5nUBx8tJ8Kx3a3OpcrAvh6AOmlarSn952RaaFZ8CeRD0MvbcFe1FDsMwbx9fQr8mPPBlA==&ref=11274345",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GoSlw-FRAOWeSjzhtZVALAV23r4O40LbvKZTo0qub8KcjGu3xBlb9E5Lgr1rgyMK-MnAIehgutaB8jrvVMIhp-CvfUe-Yap597snhLlktWL753DDudJr4gT7cdHw7giogcf0fqvc-WkjxTPXlNx0AZQXyHT4LJbYUdt9WQ==&ref=11274345",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -427,10 +751,22 @@
    "n": 43,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "อุทกภัยในจังหวัดปราจีนบุรี และมลพิษทางน้ำจากโรงงานกำจัดขยะอุตสาหกรรมในพื้นที่ป่าสงวนแห่งชาติ",
+   "title": "โรงงานกำจัดกากอุตสาหกรรมในเขตป่าสงวนแห่งชาติ จังหวัดปราจีนบุรี และเห็นชอบศึกษาดูงานพลังงานหมุนเวียน",
    "page": "https://parliamentx.com/environment/2569/s/43.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=HTHyo5nD7cy_A7e7nabPU9HKmgGU7QAV9FpuAGX40NsmBLkM67Si0-iAx0CkZrwjL9YqhXYSAq_Y89U1SyQUnvgP1lgsqRcWY5nUBx8tJ8Kx3a3OpcrAvh6AOmlarSn952RaaFZ8CeRD0MvbcFe1FDsMwbx9fQr8mPPBlA==&ref=11274345",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GoSlw-FRAOWeSjzhtZVALAV23r4O40LbvKZTo0qub8KcjGu3xBlb9E5Lgr1rgyMK-MnAIehgutaB8jrvVMIhp-CvfUe-Yap597snhLlktWL753DDudJr4gT7cdHw7giogcf0fqvc-WkjxTPXlNx0AZQXyHT4LJbYUdt9WQ==&ref=11274345",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s417-2569-43-post",
+   "topic": "s417",
+   "kind": "post",
+   "n": 43,
+   "year": 2569,
+   "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น.",
+   "title": "โรงงานกำจัดกากอุตสาหกรรมในเขตป่าสงวนแห่งชาติ จังหวัดปราจีนบุรี และเห็นชอบศึกษาดูงานพลังงานหมุนเวียน",
+   "page": "https://parliamentx.com/environment/2569/s/43.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4K00uDC3vCe6i9fMqdjo336CSn7VpTFm5v98OdMnYUT--9UsJasUhHjJnGKreX0WYEE52GGPkFzTMby4VyuTFnLMADokwwXqj0PPUlt76Jib1fQqXAVUVV3Pph1Z0E__BLxwwE9bp-u8GJ4rTObQciuWpJsbi0WsqrP2KQ==&ref=11315480",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s412-justice-2569-29-video_pre",
@@ -439,9 +775,9 @@
    "n": 29,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "พิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
+   "title": "กองบุญสวัสดิการชุมชนในจังหวัดสุรินทร์ และข้อเสนอเรื่องค่าตอบแทนอาสาสมัครคุมประพฤติ",
    "page": "https://parliamentx.com/law/2569/s/v-justice-29-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZgnfsfVd_3MxiI12C2FhgTF-caPFBhEYF7Okm1D12cEU0B-t-xhhDl0MqSXkl4mmXBpk-rwaV-3akWb0PQQ5DkaGYEvLJYjHnflh0MpyclOjYqf4irxlzlQIFEPY2lDvEPAA9fuEj1Fu6pGJ0Vcs6L9Q8_44tXojaFPrOA==&ref=11265312",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bXFzk6XNlhV80FNEU0MrVDmrLtgeM7z7JB0wArTCUsDvnoQ71MzRyZOtzC3NWISt1OdoargHk7QLYurBVNb20NIawOxBYtHhyI3PryzxLP0Nc78dJ_XfTAvDaZQQLyB7WZcvACQdZyU95-yQRvio86bzzs_nY7Evb-ttlA==&ref=11265312",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -451,9 +787,9 @@
    "n": 29,
    "year": 2569,
    "date_th": "อังคารที่ 1 ธันวาคม 2569 เวลา 14.00 น.",
-   "title": "พิจารณาเรื่องที่ได้รับมอบหมายจากคณะกรรมาธิการ",
+   "title": "กองบุญสวัสดิการชุมชนในจังหวัดสุรินทร์ และข้อเสนอเรื่องค่าตอบแทนอาสาสมัครคุมประพฤติ",
    "page": "https://parliamentx.com/law/2569/s/justice-29.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZgnfsfVd_3MxiI12C2FhgTF-caPFBhEYF7Okm1D12cEU0B-t-xhhDl0MqSXkl4mmXBpk-rwaV-3akWb0PQQ5DkaGYEvLJYjHnflh0MpyclOjYqf4irxlzlQIFEPY2lDvEPAA9fuEj1Fu6pGJ0Vcs6L9Q8_44tXojaFPrOA==&ref=11265312",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=bXFzk6XNlhV80FNEU0MrVDmrLtgeM7z7JB0wArTCUsDvnoQ71MzRyZOtzC3NWISt1OdoargHk7QLYurBVNb20NIawOxBYtHhyI3PryzxLP0Nc78dJ_XfTAvDaZQQLyB7WZcvACQdZyU95-yQRvio86bzzs_nY7Evb-ttlA==&ref=11265312",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -465,7 +801,7 @@
    "date_th": "จันทร์ที่ 30 พฤศจิกายน 2569 เวลา 15.00 น.",
    "title": "แต่งตั้งคณะอนุกรรมาธิการ 3 คณะ เรื่องร้องเรียนอ่างน้ำที่ระยอง และข้อเสนอจากการพบประชาชน",
    "page": "https://parliamentx.com/agriculture/2569/s/v-41-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=gxTAxme8_qFaJkO3W0VqqbNel3h9zDeMk4hIKAY3XCxdQINw3p-BeMjmIH2hQBbV7kznXsNr3qKGSxV36pavzOfAzE3_2nsRSfbFbtMpiaSxUKkvBC_Dqv0vrkbt3DBaRnK3GLlj3i_Q7UYdnArZe5iuFquKzo8Izui42A==&ref=11274532",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SuopCTKLMq1ukhFTcL27eEaaz7ITqW06MSS6NeOkdqqkfOI6iivq536WTqTtlWgQXrUvnkro6Uy2q1I-Vn0xtQmcJ6CpJW-M8szzBgW4wHdgwEx7gr8OxTlhaZp5D7YiYQtU7OzOkmO4prLElO-bqCD_3iSFXgF0VA3Uyw==&ref=11274532",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -477,8 +813,20 @@
    "date_th": "จันทร์ที่ 30 พฤศจิกายน 2569 เวลา 15.00 น.",
    "title": "แต่งตั้งคณะอนุกรรมาธิการ 3 คณะ เรื่องร้องเรียนอ่างน้ำที่ระยอง และข้อเสนอจากการพบประชาชน",
    "page": "https://parliamentx.com/agriculture/2569/s/41.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=gxTAxme8_qFaJkO3W0VqqbNel3h9zDeMk4hIKAY3XCxdQINw3p-BeMjmIH2hQBbV7kznXsNr3qKGSxV36pavzOfAzE3_2nsRSfbFbtMpiaSxUKkvBC_Dqv0vrkbt3DBaRnK3GLlj3i_Q7UYdnArZe5iuFquKzo8Izui42A==&ref=11274532",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SuopCTKLMq1ukhFTcL27eEaaz7ITqW06MSS6NeOkdqqkfOI6iivq536WTqTtlWgQXrUvnkro6Uy2q1I-Vn0xtQmcJ6CpJW-M8szzBgW4wHdgwEx7gr8OxTlhaZp5D7YiYQtU7OzOkmO4prLElO-bqCD_3iSFXgF0VA3Uyw==&ref=11274532",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s425-higher-2569-42-post",
+   "topic": "s425-higher",
+   "kind": "post",
+   "n": 42,
+   "year": 2569,
+   "date_th": "จันทร์ที่ 30 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "ผลกระทบของปัญญาประดิษฐ์ (AI) ต่อการอุดมศึกษา: ข้อมูลจากกลุ่มอธิการบดีมหาวิทยาลัย",
+   "page": "https://parliamentx.com/education/2569/s/higher-42.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=EOuO6gm0_SAgVPEEZpQMKvghgFWdl3GY9dxi_esQNYdvxWZl0frVILvXBVjSVMm71Hl1V4GvqFfgK1kDGZSWopwhK5TvYtlg3sLnN9mZVFiCl2OzyNm0YD9KReCzZmSqjObXSR8haM-B0J-jc3YLxx6m5KSOldWUZGtILA==&ref=11324957",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s427-2569-37-video_pre",
@@ -489,7 +837,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "พิจารณารายงานการศึกษา 2 ฉบับ: กลุ่มชาติพันธุ์ และเด็กเกิดน้อย",
    "page": "https://parliamentx.com/social/2569/s/v-37-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GyUcZXz2xjlafyk_yK1eAfsuy4g-Y0tjkHqKkG2V_au5MZfq2mp6Acxk7rqwagXPXqfJ3UXKDU3mMl7OVlkep2mrnvUZ0GQEPmgXDhIz-CXP2XWl0kgCpzpFBgnvoPx9Xx0--qoex93FKCjEkp-JvVBS8MpUO4_lwaNkjQ==&ref=11225916",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=f78phRtY6TF-W_G3RTWHPrvsbNFyK2c1476rVXB6cWsfje0O8xFtcpoU2HlCIWd3APIACvlfilJ_pQjJ8OpVOCpOeV0rhXxcSDUYmNIqFzb6Zod4xOpmUhyHjfIKLWd8RZ50OF_3npQ2Wy9zPg8GppZVp3hIqiuU3nntjg==&ref=11225916",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -501,7 +849,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "พิจารณารายงานการศึกษา 2 ฉบับ: กลุ่มชาติพันธุ์ และเด็กเกิดน้อย",
    "page": "https://parliamentx.com/social/2569/s/37.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GyUcZXz2xjlafyk_yK1eAfsuy4g-Y0tjkHqKkG2V_au5MZfq2mp6Acxk7rqwagXPXqfJ3UXKDU3mMl7OVlkep2mrnvUZ0GQEPmgXDhIz-CXP2XWl0kgCpzpFBgnvoPx9Xx0--qoex93FKCjEkp-JvVBS8MpUO4_lwaNkjQ==&ref=11225916",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=f78phRtY6TF-W_G3RTWHPrvsbNFyK2c1476rVXB6cWsfje0O8xFtcpoU2HlCIWd3APIACvlfilJ_pQjJ8OpVOCpOeV0rhXxcSDUYmNIqFzb6Zod4xOpmUhyHjfIKLWd8RZ50OF_3npQ2Wy9zPg8GppZVp3hIqiuU3nntjg==&ref=11225916",
    "published": "2026-11-22T20:46:32Z"
   },
   {
@@ -511,9 +859,9 @@
    "n": 6,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-6-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fBHZnvBEbovcLEO3lF7IjyPJwzyJ8ZjElzbX7bkPCF9AVEFTkJEUL0x_XIk7BUAWONGEXkUav8PPs4NGYEVsQZ_JzRVWjvkpBDTXDsLcZkok_do-i7c2wzqaXPIK8L-NFJbZ6bOyHLBC3BWJHQEiMLBbFc17yeWBnTDIVg==&ref=11225635",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -523,10 +871,22 @@
    "n": 6,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และท่าเรืออัจฉริยะ",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-6.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=I7TKAF0EfM0P4duNBEDoA9IA7fVIjxhUI7CV5uU5pVaaG6kNHdGTBkkdKMbd6POp6mRNzDmJieKnwweVgb32SlZeOnwL8HEq2f63yXCsk4s0MIvMY5Y8AFxBSOlu_9wiQMdKzvj-aezagqfkGksW4FP-VpTbpYKwnl3A0g==&ref=11225635",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=fBHZnvBEbovcLEO3lF7IjyPJwzyJ8ZjElzbX7bkPCF9AVEFTkJEUL0x_XIk7BUAWONGEXkUav8PPs4NGYEVsQZ_JzRVWjvkpBDTXDsLcZkok_do-i7c2wzqaXPIK8L-NFJbZ6bOyHLBC3BWJHQEiMLBbFc17yeWBnTDIVg==&ref=11225635",
    "published": "2026-11-22T20:46:32Z"
+  },
+  {
+   "id": "s421-andamanport-2569-6-post",
+   "topic": "s421-andamanport",
+   "kind": "post",
+   "n": 6,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "ความต้องการขนส่งสินค้าทางทะเลของภาคอุตสาหกรรม และระบบจัดคิวรถบรรทุกที่ท่าเรือแหลมฉบัง",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-6.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=XeydfqmxpSHGDrENKJB5XSGqlOoTEkFAIzdfJr9lWI2SbhfFSJjfFa5r94poc3Th7Z4hIX3yCJeh7_KBATldIYKf-ZRxcMaN5lwjZrQjQVwphcAzjTnaKW4pP4vTMjXEmKXM2cjk542wuUODDZy3KUc02pUOKH-6W2RCEQ==&ref=11299825",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s417-water-2569-5-video_pre",
@@ -561,7 +921,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "ระบบบัญชาการและการบูรณาการการบริหารจัดการอุทกภัย",
    "page": "https://parliamentx.com/committee-archive-2569/s/v-disaster-12-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=s3FfZShlktwqRNZ18FTqAfYLIw4VNEBUJXbwlVZ-HwOc-0PotcgyWila8memdKkj1UQTb-bD3mWFb-Y7YB0Ka3q5TR5DNnwd_qPwjbZvOIK6N_iboT4ClgTG7G9AD5_kijSaic7edfCR8hVYF71jGpxKOx27_w3cyTGM3g==&ref=11194636",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=QPBDpRufz2NxR-PMOlf1WK4q1I_3cvYRyAMVqrb7qVdOs6qeBq4mObR_a5sbo3KfKWqE97iJOiMWeh37SEjrL9c-6a21xW4GPNjhRyo1EyLDG1EsPWC1j9uzjf7UTo68DDf7DylkQagaN-_EgCZO-sTuhaZEMcVCrA0lyQ==&ref=11194636",
    "published": "2026-11-17T08:40:57Z"
   },
   {
@@ -573,8 +933,20 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "ระบบบัญชาการและการบูรณาการการบริหารจัดการอุทกภัย",
    "page": "https://parliamentx.com/committee-archive-2569/s/disaster-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=s3FfZShlktwqRNZ18FTqAfYLIw4VNEBUJXbwlVZ-HwOc-0PotcgyWila8memdKkj1UQTb-bD3mWFb-Y7YB0Ka3q5TR5DNnwd_qPwjbZvOIK6N_iboT4ClgTG7G9AD5_kijSaic7edfCR8hVYF71jGpxKOx27_w3cyTGM3g==&ref=11194636",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=QPBDpRufz2NxR-PMOlf1WK4q1I_3cvYRyAMVqrb7qVdOs6qeBq4mObR_a5sbo3KfKWqE97iJOiMWeh37SEjrL9c-6a21xW4GPNjhRyo1EyLDG1EsPWC1j9uzjf7UTo68DDf7DylkQagaN-_EgCZO-sTuhaZEMcVCrA0lyQ==&ref=11194636",
    "published": "2026-11-17T08:26:13Z"
+  },
+  {
+   "id": "s414-disaster-2569-12-post",
+   "topic": "s414-disaster",
+   "kind": "post",
+   "n": 12,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 13.30 น.",
+   "title": "ระบบบัญชาการและการบูรณาการการบริหารจัดการอุทกภัย",
+   "page": "https://parliamentx.com/committee-archive-2569/s/disaster-12.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=BTeq7wccQ-B0nrXpIJWYt1-ZBpJJ72hrCzqkzhJvTgkMBHY40PyfhqVFAyBxB5KvXQiGsMS-MBIHw9wk3_D7lZdkBJoxDPzqQ7SyZusj9Qd4CK3e29GXXudgelvxhxtlKLyuGysUXhmPL7iYvqWc6gJke7Gg0ifEVnvFpw==&ref=11324968",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s412-law-2569-21-video_pre",
@@ -607,9 +979,9 @@
    "n": 21,
    "year": 2569,
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 14.00 น.",
-   "title": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน บทที่ 1–5 และเตรียมนำเสนอต่อคณะกรรมาธิการ",
    "page": "https://parliamentx.com/agriculture/2569/s/v-livestock-21-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rQ4D2FEvAZSjZ82k7SmXvAdMW0b90DB_l94klv1VLewGXLbdSfQ__K-bPNblX1XOTrOD_9aXEtMdc4Ww4LEnJljOfmz-tds-r7bvR7Eh-_8ok28O15BxO4GFJJ7BI1HiS0jn8Xe3NY68po0s5n2K6eQ976yDb90yqr6L4g==&ref=11216523",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -619,10 +991,22 @@
    "n": 21,
    "year": 2569,
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 14.00 น.",
-   "title": "พิจารณาร่างรายงานการศึกษาของคณะอนุกรรมาธิการ",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน บทที่ 1–5 และเตรียมนำเสนอต่อคณะกรรมาธิการ",
    "page": "https://parliamentx.com/agriculture/2569/s/livestock-21.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VXoxnnDnukzp-C7MBEiDZChfQWpaaOhyLWhQuunxhQBph5yQ7eP1a9Sev-RTboBpodjgQt5g84Dlfabau-Bt85SHed1C8F1-XD8htLP1ikZT0N2jUof0WcpVvATyXaaESBT2D-3r3gpFRLRq8ylfQXBI5l0BpF4gyY8OYA==&ref=11216523",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rQ4D2FEvAZSjZ82k7SmXvAdMW0b90DB_l94klv1VLewGXLbdSfQ__K-bPNblX1XOTrOD_9aXEtMdc4Ww4LEnJljOfmz-tds-r7bvR7Eh-_8ok28O15BxO4GFJJ7BI1HiS0jn8Xe3NY68po0s5n2K6eQ976yDb90yqr6L4g==&ref=11216523",
    "published": "2026-11-22T20:29:48Z"
+  },
+  {
+   "id": "s428-livestock-2569-21-post",
+   "topic": "s428-livestock",
+   "kind": "post",
+   "n": 21,
+   "year": 2569,
+   "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 14.00 น.",
+   "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน บทที่ 1–5 และเตรียมนำเสนอต่อคณะกรรมาธิการ",
+   "page": "https://parliamentx.com/agriculture/2569/s/livestock-21.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KMaAXqJXwy3YB29gCROGI84J-lAU81t0bLivIXr416X516HwQsvKIWlQMZXgIkiq4Y0DO7zksHjCM4H5jiWV4ImTeHVd9Rhi8Z4JMaUlQ8MpAydNEcjKbIiYf5XbIuOewLW24vwDUz9eDTqnT-y7rcwxBpJLccNXWpAOvw==&ref=11315691",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s427-elderly-2569-26-video_pre",
@@ -633,7 +1017,7 @@
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 10.00 น.",
    "title": "ร่างรายงานการศึกษา กองทุนผู้สูงอายุ และคนไร้บ้านและคนขอทาน",
    "page": "https://parliamentx.com/social/2569/s/v-elderly-26-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=cEVPSyf8b3WrP2JJcN9WPVysxy8OGLQg8JuaicZU1bQ_zNfdO2fziMW4X1TIo7jCUX2_biAq74bj-62wV7jsQb_KqAzxsFsuNkjotkC8BBprx_G61sTJXtRIAaQ1_aip77x9SQ8OPvllASDoiTyTikafIFkwAGzamUbhDw==&ref=11226520",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5ClYk-qsszP_R74_RAuYsApOm_u6IH7NbfrPJKzxWsF0DPbaDxcruO549duAmebZ9S0oio15XQqJShkuBDFIY_qZA7EEFcjpQuLR7bCMSFlkP_xl7Y5WfPm83D8oad5BBU4AHS6l8fDnirEsWxgtfjtA1mcQC1ZHb3ME6A==&ref=11226520",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -645,7 +1029,7 @@
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 10.00 น.",
    "title": "ร่างรายงานการศึกษา กองทุนผู้สูงอายุ และคนไร้บ้านและคนขอทาน",
    "page": "https://parliamentx.com/social/2569/s/elderly-26.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=cEVPSyf8b3WrP2JJcN9WPVysxy8OGLQg8JuaicZU1bQ_zNfdO2fziMW4X1TIo7jCUX2_biAq74bj-62wV7jsQb_KqAzxsFsuNkjotkC8BBprx_G61sTJXtRIAaQ1_aip77x9SQ8OPvllASDoiTyTikafIFkwAGzamUbhDw==&ref=11226520",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5ClYk-qsszP_R74_RAuYsApOm_u6IH7NbfrPJKzxWsF0DPbaDxcruO549duAmebZ9S0oio15XQqJShkuBDFIY_qZA7EEFcjpQuLR7bCMSFlkP_xl7Y5WfPm83D8oad5BBU4AHS6l8fDnirEsWxgtfjtA1mcQC1ZHb3ME6A==&ref=11226520",
    "published": "2026-11-22T20:46:32Z"
   },
   {
@@ -1063,9 +1447,9 @@
    "n": 22,
    "year": 2569,
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 09.00 น.",
-   "title": "รับฟังกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราด เรื่องเขตแดนและความมั่นคงตามแนวชายแดน",
+   "title": "รับฟังกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราด: เขตแดน รั้วชายแดน และการเยียวยาประชาชน",
    "page": "https://parliamentx.com/military/2569/s/v-holistic-22-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=iIQommaeC7eOmCow2pbPTNR7phOq1r6rv-KeBQZmHW3OctpDkZXEPRdnwboh4DSVjn7-YBxsN2xCKQKIreI9umBcofWOU1J5kxHygTYhFXZpdhJyho7W0s3OXQ4OmiW3qvaYLjlbi45nCop3zYMmsKAK3-tdB82CvWqgeA==&ref=11225951",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vNOPrgisqHV3I-UqFqSNJDEgzhHEQadP8pt7h6qA6tCz3Q2Ro_fXSkfEIN4FFmFw6mL2f3KkLripd2EDQsTFMcEjVzy7pV7x6GsHRqYK-FeLeXqz2mFJPKV1__a65Njm9XJQ55c1AtBmU8Hh457EYJBrpEBI24UlAlrr6A==&ref=11225951",
    "published": "2026-11-23T01:48:35Z"
   },
   {
@@ -1075,10 +1459,22 @@
    "n": 22,
    "year": 2569,
    "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 09.00 น.",
-   "title": "รับฟังกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราด เรื่องเขตแดนและความมั่นคงตามแนวชายแดน",
+   "title": "รับฟังกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราด: เขตแดน รั้วชายแดน และการเยียวยาประชาชน",
    "page": "https://parliamentx.com/military/2569/s/holistic-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=iIQommaeC7eOmCow2pbPTNR7phOq1r6rv-KeBQZmHW3OctpDkZXEPRdnwboh4DSVjn7-YBxsN2xCKQKIreI9umBcofWOU1J5kxHygTYhFXZpdhJyho7W0s3OXQ4OmiW3qvaYLjlbi45nCop3zYMmsKAK3-tdB82CvWqgeA==&ref=11225951",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vNOPrgisqHV3I-UqFqSNJDEgzhHEQadP8pt7h6qA6tCz3Q2Ro_fXSkfEIN4FFmFw6mL2f3KkLripd2EDQsTFMcEjVzy7pV7x6GsHRqYK-FeLeXqz2mFJPKV1__a65Njm9XJQ55c1AtBmU8Hh457EYJBrpEBI24UlAlrr6A==&ref=11225951",
    "published": "2026-11-22T20:29:48Z"
+  },
+  {
+   "id": "s410-holistic-2569-22-post",
+   "topic": "s410-holistic",
+   "kind": "post",
+   "n": 22,
+   "year": 2569,
+   "date_th": "พุธที่ 25 พฤศจิกายน 2569 เวลา 09.00 น.",
+   "title": "รับฟังกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราด: เขตแดน รั้วชายแดน และการเยียวยาประชาชน",
+   "page": "https://parliamentx.com/military/2569/s/holistic-22.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Iv47cmE-sAR9z4Vzwn5dLRMSuDjwNZOUORHHbWyUPg1GHJ_DZvj3-M2fErzsnf4XafAE7GY4Q1HOxnYeqda8n-R690JGov-7MY-jb7rM0n30KtbfJknDVq82x4bEUc1dva7VcEqeSe8E03BWfw1cKEg6mQXV2vy1ahE4_g==&ref=11317109",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s428-water-2569-21-video_pre",
@@ -1185,7 +1581,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 08.00 น.",
    "title": "เห็นชอบในหลักการตั้งคณะอนุกรรมาธิการด้านสุขภาพผู้สูงอายุและสวัสดิภาพสังคม",
    "page": "https://parliamentx.com/health/2569/s/v-32-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2blgY_zP6y_EBm50qdIPjEhalBs3P18VcZmwbF-vGeSp_fC0YJjV2wXdg79KrjELuw6L0ECmNLsJ0_x6PYsUrF9htuivgeje9G26Zo3Dj82uNJPOxiFqaAWxKZDxtMIfe27mOD7d0z8hAOOUtq9DTTvN3QgKqsq-_7RrPA==&ref=11165792",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WuGustWyVQMDe8xZx2Ko4XXscY2NJYTKROKD3dHGp47c2O-Mt1L89gbq53IywGBUzbU75kxyhYyLm4EVbZhGd-uXCgpuBKfP3SEagqx4E5o2w65ghdRD5SSo8_wthmpPAketvrvGus0g-SBdTusEMM2D07PTJxXESmBdzA==&ref=11165792",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -1197,7 +1593,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 08.00 น.",
    "title": "เห็นชอบในหลักการตั้งคณะอนุกรรมาธิการด้านสุขภาพผู้สูงอายุและสวัสดิภาพสังคม",
    "page": "https://parliamentx.com/health/2569/s/v-32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nxhrmutsTFn7LISjWHPC5jDJpLO5Ak28Qa2Y-VoaMCGjLFM2bqlqrwwgZbMoXv_B884VLO7GT37lS4AzbEflrqKQlBMJEAfquDochq-3eGgts9DTuiL0hry0iKhNzC3GGl_jYm6fgAd-sEkoSGdveJfBViH23K9gvZ3b6A==&ref=11253863",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p6XkONFBRW2-wMWoIKjvFJmdM0DUE6L2DQDtm-7-hVIhGd3mg_JBOzzCWadaKftLrKKyd9Fc9ugTgWuHUTBmmtiQpv15N1VYhHnG_L_ne3zbZiOaOFSpVUkcLoYyLQzeQtvvimGOyRWa3VHyP95-ijLMachOH00S6cHsMg==&ref=11253863",
    "published": "2026-11-29T20:07:15Z"
   },
   {
@@ -1209,7 +1605,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 08.00 น.",
    "title": "เห็นชอบในหลักการตั้งคณะอนุกรรมาธิการด้านสุขภาพผู้สูงอายุและสวัสดิภาพสังคม",
    "page": "https://parliamentx.com/health/2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2blgY_zP6y_EBm50qdIPjEhalBs3P18VcZmwbF-vGeSp_fC0YJjV2wXdg79KrjELuw6L0ECmNLsJ0_x6PYsUrF9htuivgeje9G26Zo3Dj82uNJPOxiFqaAWxKZDxtMIfe27mOD7d0z8hAOOUtq9DTTvN3QgKqsq-_7RrPA==&ref=11165792",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WuGustWyVQMDe8xZx2Ko4XXscY2NJYTKROKD3dHGp47c2O-Mt1L89gbq53IywGBUzbU75kxyhYyLm4EVbZhGd-uXCgpuBKfP3SEagqx4E5o2w65ghdRD5SSo8_wthmpPAketvrvGus0g-SBdTusEMM2D07PTJxXESmBdzA==&ref=11165792",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -1221,7 +1617,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 08.00 น.",
    "title": "เห็นชอบในหลักการตั้งคณะอนุกรรมาธิการด้านสุขภาพผู้สูงอายุและสวัสดิภาพสังคม",
    "page": "https://parliamentx.com/health/2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nxhrmutsTFn7LISjWHPC5jDJpLO5Ak28Qa2Y-VoaMCGjLFM2bqlqrwwgZbMoXv_B884VLO7GT37lS4AzbEflrqKQlBMJEAfquDochq-3eGgts9DTuiL0hry0iKhNzC3GGl_jYm6fgAd-sEkoSGdveJfBViH23K9gvZ3b6A==&ref=11253863",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p6XkONFBRW2-wMWoIKjvFJmdM0DUE6L2DQDtm-7-hVIhGd3mg_JBOzzCWadaKftLrKKyd9Fc9ugTgWuHUTBmmtiQpv15N1VYhHnG_L_ne3zbZiOaOFSpVUkcLoYyLQzeQtvvimGOyRWa3VHyP95-ijLMachOH00S6cHsMg==&ref=11253863",
    "published": "2026-11-25T06:11:23Z"
   },
   {
@@ -1231,10 +1627,22 @@
    "n": 52,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
-   "title": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
    "page": "https://parliamentx.com/energy/2569/s/v-52-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ClKRXZbTZ0C3-jz1gF2KyGOJXNJCKew36ExNdFeS_cM9MCIvOzycnnllRHchuQ0g08Ps88fozMRd9MpjV_flm8ovSDDTmg2ABL3CzSMbtIpShoxLSsNpPMyDJOW5-NfK2d0fMMfvGyKRlsXr8oK8WytPQ0U7MfA3CVk6DA==&ref=11236375",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
    "published": "2026-11-22T23:36:23Z"
+  },
+  {
+   "id": "s420-2569-52-video_post",
+   "topic": "s420",
+   "kind": "video_post",
+   "n": 52,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
+   "page": "https://parliamentx.com/energy/2569/s/v-52.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s420-2569-52-pre",
@@ -1243,9 +1651,9 @@
    "n": 52,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 15.30 น.",
-   "title": "พิจารณาความคืบหน้าของคณะอนุกรรมาธิการและคณะทำงาน",
+   "title": "ความคืบหน้า: SMR จากฝรั่งเศส ปรากฏการณ์ Duck Curve ข้อเสนอลดค่าไฟฟ้า และบทเรียนการจัดการขยะภูเก็ต",
    "page": "https://parliamentx.com/energy/2569/s/52.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ClKRXZbTZ0C3-jz1gF2KyGOJXNJCKew36ExNdFeS_cM9MCIvOzycnnllRHchuQ0g08Ps88fozMRd9MpjV_flm8ovSDDTmg2ABL3CzSMbtIpShoxLSsNpPMyDJOW5-NfK2d0fMMfvGyKRlsXr8oK8WytPQ0U7MfA3CVk6DA==&ref=11236375",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N-I_3dCdOcrPyxU2YwQwQqtH6QZQtjNVtkzAEkNaSi_ldnFfrlIMbT4-Bc_E8ioeE5hoPzFC2KW5NK2qQ92XTAvnHHtexaPou0-JpoJ2C1n56GI0yE_ZfnY3awlnD9rQbfOscFrNAxyRLeEXmJU9mkudlUWfBgFqHB4NZQ==&ref=11236375",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1257,7 +1665,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการเฝ้าระวังสารหนูในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
    "page": "https://parliamentx.com/environment/2569/s/v-42-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7sgnsiMW8GgpVOs1_LPVLJFvWzUnkLaC-xi405VCHhq7dxaK-7YptTj8iDUEBXryfUOPve0LKb9ToDWs5ufMr6hLMZwk8uLz3mqV14URqefV5pKtHK6WcTwHrjBgK_4hiaFkX6Fjwh4XDfBZm05CX9XTx4UfdS2uuU5TQQ==&ref=11227765",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lfx-0Qs7ZlnUp3fs35nu_f3aRRzKTRaLMOCfWs3IbEecVRDZrgZ7_cQGdA3k4xA3WaurpxUwmezK4pP8MeiUdC7-fWMJZvJLySVmyAx9gcyj1YZZg0C8i95MMp7aZ1UB_QJiA8J02z8mpmQ6cFc8OXOB9B26Cj_JrEedTw==&ref=11227765",
    "published": "2026-11-22T23:41:32Z"
   },
   {
@@ -1269,7 +1677,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการเฝ้าระวังสารหนูในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
    "page": "https://parliamentx.com/environment/2569/s/v-42.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=8_4FDrBE081AtgjMkNSx3hpR7llvzquD5pM7SH8Ngw8Z48V8RQomMetxyUQFcFrv8KkwLJ_1-OMmbzmA7_lZkjjtWzFotD4NxffAry54cgnHdjSL4iMSF3raJ2M-y5PXvN16-sGI0KZQX4FLDlz6FoNiWEkBjl86BqrbCw==&ref=11274504",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=07pVBsC6x4y8O1WJX3ujiYBzsOSnPFkjZdEJ-uNMDrGTSu5hirMexFsxfWpgMGTpbzzzW68Zh020nPqNhmq7m-6zAn5A6xVkwYhiACYvMvA5c-o0V_9IweHtUQqVk-cfSBTzruK-QDn8eJToxQIE6ojkR9Kf9AHzA-EKSw==&ref=11274504",
    "published": "2026-12-01T00:34:08Z"
   },
   {
@@ -1281,7 +1689,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการเฝ้าระวังสารหนูในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
    "page": "https://parliamentx.com/environment/2569/s/42.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7sgnsiMW8GgpVOs1_LPVLJFvWzUnkLaC-xi405VCHhq7dxaK-7YptTj8iDUEBXryfUOPve0LKb9ToDWs5ufMr6hLMZwk8uLz3mqV14URqefV5pKtHK6WcTwHrjBgK_4hiaFkX6Fjwh4XDfBZm05CX9XTx4UfdS2uuU5TQQ==&ref=11227765",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lfx-0Qs7ZlnUp3fs35nu_f3aRRzKTRaLMOCfWs3IbEecVRDZrgZ7_cQGdA3k4xA3WaurpxUwmezK4pP8MeiUdC7-fWMJZvJLySVmyAx9gcyj1YZZg0C8i95MMp7aZ1UB_QJiA8J02z8mpmQ6cFc8OXOB9B26Cj_JrEedTw==&ref=11227765",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1293,7 +1701,7 @@
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "เรื่องร้องเรียนการบุกรุกป่าต้นน้ำเพื่อปลูกขิง และการเฝ้าระวังสารหนูในแม่น้ำกก แม่น้ำสาย แม่น้ำรวก และแม่น้ำโขง",
    "page": "https://parliamentx.com/environment/2569/s/42.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=8_4FDrBE081AtgjMkNSx3hpR7llvzquD5pM7SH8Ngw8Z48V8RQomMetxyUQFcFrv8KkwLJ_1-OMmbzmA7_lZkjjtWzFotD4NxffAry54cgnHdjSL4iMSF3raJ2M-y5PXvN16-sGI0KZQX4FLDlz6FoNiWEkBjl86BqrbCw==&ref=11274504",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=07pVBsC6x4y8O1WJX3ujiYBzsOSnPFkjZdEJ-uNMDrGTSu5hirMexFsxfWpgMGTpbzzzW68Zh020nPqNhmq7m-6zAn5A6xVkwYhiACYvMvA5c-o0V_9IweHtUQqVk-cfSBTzruK-QDn8eJToxQIE6ojkR9Kf9AHzA-EKSw==&ref=11274504",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -1327,10 +1735,22 @@
    "n": 32,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
-   "title": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
    "page": "https://parliamentx.com/military/2569/s/v-32-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
    "published": "2026-11-23T01:48:35Z"
+  },
+  {
+   "id": "s410-2569-32-video_post",
+   "topic": "s410",
+   "kind": "video_post",
+   "n": 32,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
+   "page": "https://parliamentx.com/military/2569/s/v-32.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4FDvIHkkTHng3RUN0XKnOb8HD8W3c_NCTYiwq0v6xnUGr0UToTRy2ZJgnTEgEBh53MCMWkToHLFqIldaBu1LU_saL8rbyEHMh-AkvFz7SKWnDPJzzpidEASVgHzmE2lKza8_LiGp29tlcg0CGw8ghN-rNS8bkbfOAVLP9g==&ref=11295422",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s410-2569-32-pre",
@@ -1339,10 +1759,22 @@
    "n": 32,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
-   "title": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
    "page": "https://parliamentx.com/military/2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
    "published": "2026-11-22T20:29:48Z"
+  },
+  {
+   "id": "s410-2569-32-post",
+   "topic": "s410",
+   "kind": "post",
+   "n": 32,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น.",
+   "title": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
+   "page": "https://parliamentx.com/military/2569/s/32.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4FDvIHkkTHng3RUN0XKnOb8HD8W3c_NCTYiwq0v6xnUGr0UToTRy2ZJgnTEgEBh53MCMWkToHLFqIldaBu1LU_saL8rbyEHMh-AkvFz7SKWnDPJzzpidEASVgHzmE2lKza8_LiGp29tlcg0CGw8ghN-rNS8bkbfOAVLP9g==&ref=11295422",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s428-2569-40-video_pre",
@@ -1519,9 +1951,9 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "โครงข่ายขนส่งและโลจิสติกส์เชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/v-andamanport-5-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1-9C0dNRoW3rdIdC7FXTt7eTs6j43VUh62FMoSTiIkJp05dKGKzTv00wAcmNTazKFi2Q1dYj9JpNDA8pfM8yBYHz3LFnaUejiNR98j8gEI8k-IOjOFxYzwTU_DKrQls_Js03RtsKhYe3yACfqdYOA5rYqhqqOEkjBkVkZw==&ref=11175784",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q-o08OSQmj-tGxsX5joZkZYTxN9UhD4E98oMDONGKnK-bRWxjhEEREAa4343TEa2phJo6U8skSig6u_d93JFB_qzk9SZKnHnwfdJYD-QQjP8IBX2l7tmc0jnYQoqKBVsKKQxlH_2dqyEXGQkOA6hPHnt4rIxeIF__fPE8w==&ref=11175784",
    "published": "2026-11-15T20:08:27Z"
   },
   {
@@ -1531,10 +1963,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "โครงข่ายขนส่งและโลจิสติกส์เชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
    "page": "https://parliamentx.com/transport/2569/s/andamanport-5.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1-9C0dNRoW3rdIdC7FXTt7eTs6j43VUh62FMoSTiIkJp05dKGKzTv00wAcmNTazKFi2Q1dYj9JpNDA8pfM8yBYHz3LFnaUejiNR98j8gEI8k-IOjOFxYzwTU_DKrQls_Js03RtsKhYe3yACfqdYOA5rYqhqqOEkjBkVkZw==&ref=11175784",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Q-o08OSQmj-tGxsX5joZkZYTxN9UhD4E98oMDONGKnK-bRWxjhEEREAa4343TEa2phJo6U8skSig6u_d93JFB_qzk9SZKnHnwfdJYD-QQjP8IBX2l7tmc0jnYQoqKBVsKKQxlH_2dqyEXGQkOA6hPHnt4rIxeIF__fPE8w==&ref=11175784",
    "published": "2026-11-15T20:08:27Z"
+  },
+  {
+   "id": "s421-andamanport-2569-5-post",
+   "topic": "s421-andamanport",
+   "kind": "post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "รถไฟและถนนเชื่อมท่าเรือน้ำลึกฝั่งอันดามัน",
+   "page": "https://parliamentx.com/transport/2569/s/andamanport-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=d5dAG2jEbSuWAkUyNJxMCDk8JyBWwcTgS4b15XU9L-Bm01e3r4XWFenEuBuM8QPGD431cXkYQ8yR4uDjoOScLbaEbRBsmy3a2NoqJLD_CVu-vBRaYYxQxg9Mg1mlpsPA31gO42BWW7uv0u_MtJQXKcU138rmtE7iAfECQA==&ref=11299805",
+   "published": "2026-12-06T20:21:58Z"
   },
   {
    "id": "s417-climate-2569-4-video_pre",
@@ -1545,7 +1989,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เลื่อนการศึกษาดูงานคาร์บอนเครดิตภาคป่าชายเลนที่จังหวัดตราด และเตรียมประเด็นรายงานฝุ่น PM2.5 ต่อวุฒิสภา",
    "page": "https://parliamentx.com/environment/2569/s/v-climate-4-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JH1nxgrsCRTfpeTnhsmza26E7af56frsjKoxpPNjYp7-a-iQJnp-RzNow1cSi-vU8P0OF5iSZo-ohdz7bysXSX-d5iIWukMn9OVUYNcTXLdBnIYX84yEh6eycDp1GH_d78DE8PeWUudNW9VIUAI8oiopnGnU1Kw1TeFmxg==&ref=11185271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=F9y_aR_R_A4rXnvJKuhyOtdO32qVEX6zC4odcK3ssmMdbhjBZCXyaIDJR5GMc6u0eNXPw-mnyqHjGjrL-lZSxD7MS46YBrquDaRYkkjgD3heAcbLPu-EwMJwf1Zm0cI3SAzW2wGu0r9-owSgwovLchpcS9Uj6iix15QP0A==&ref=11185271",
    "published": "2026-11-16T12:31:44Z"
   },
   {
@@ -1557,7 +2001,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เลื่อนการศึกษาดูงานคาร์บอนเครดิตภาคป่าชายเลนที่จังหวัดตราด และเตรียมประเด็นรายงานฝุ่น PM2.5 ต่อวุฒิสภา",
    "page": "https://parliamentx.com/environment/2569/s/v-climate-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xDLoW4uloDzXYAbA4qhjqopxMyRCWG83ivi4w-pgMmQzJSEZCF374k_41dTzeds3S-1XQwy9aoZ76q-71TdT_xFmeKaACB32FQa66dxvB994K4kHAeXRyNWeqqeCs9sYOERCPesLLlY72dTYDjEH12mnUKN1W933iLNBtA==&ref=11227922",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sbvmodp90_wRI2rbVC54jjHxd3kafEODF3DootA9uZD7wHNgUIm8aD35qmnPycl7x1GV8xvfMy0WB0jt0Mb5Zr2yaYDIaFuOXqoMm9cvVCAmxvqrWt_hSXYtK-n69rLS561GE6BtbbP4H8a_VFUEf32NtE1ONWOrvkKO7A==&ref=11227922",
    "published": "2026-11-22T23:41:32Z"
   },
   {
@@ -1569,7 +2013,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เลื่อนการศึกษาดูงานคาร์บอนเครดิตภาคป่าชายเลนที่จังหวัดตราด และเตรียมประเด็นรายงานฝุ่น PM2.5 ต่อวุฒิสภา",
    "page": "https://parliamentx.com/environment/2569/s/climate-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JH1nxgrsCRTfpeTnhsmza26E7af56frsjKoxpPNjYp7-a-iQJnp-RzNow1cSi-vU8P0OF5iSZo-ohdz7bysXSX-d5iIWukMn9OVUYNcTXLdBnIYX84yEh6eycDp1GH_d78DE8PeWUudNW9VIUAI8oiopnGnU1Kw1TeFmxg==&ref=11185271",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=F9y_aR_R_A4rXnvJKuhyOtdO32qVEX6zC4odcK3ssmMdbhjBZCXyaIDJR5GMc6u0eNXPw-mnyqHjGjrL-lZSxD7MS46YBrquDaRYkkjgD3heAcbLPu-EwMJwf1Zm0cI3SAzW2wGu0r9-owSgwovLchpcS9Uj6iix15QP0A==&ref=11185271",
    "published": "2026-11-16T10:31:05Z"
   },
   {
@@ -1581,7 +2025,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เลื่อนการศึกษาดูงานคาร์บอนเครดิตภาคป่าชายเลนที่จังหวัดตราด และเตรียมประเด็นรายงานฝุ่น PM2.5 ต่อวุฒิสภา",
    "page": "https://parliamentx.com/environment/2569/s/climate-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xDLoW4uloDzXYAbA4qhjqopxMyRCWG83ivi4w-pgMmQzJSEZCF374k_41dTzeds3S-1XQwy9aoZ76q-71TdT_xFmeKaACB32FQa66dxvB994K4kHAeXRyNWeqqeCs9sYOERCPesLLlY72dTYDjEH12mnUKN1W933iLNBtA==&ref=11227922",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sbvmodp90_wRI2rbVC54jjHxd3kafEODF3DootA9uZD7wHNgUIm8aD35qmnPycl7x1GV8xvfMy0WB0jt0Mb5Zr2yaYDIaFuOXqoMm9cvVCAmxvqrWt_hSXYtK-n69rLS561GE6BtbbP4H8a_VFUEf32NtE1ONWOrvkKO7A==&ref=11227922",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1665,7 +2109,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน: ข้อเสนอแนะ 6 ด้าน และข้อเสนอเพิ่มเติมหลังดูงานอุทัยธานี",
    "page": "https://parliamentx.com/agriculture/2569/s/v-livestock-20.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=OVYMYFEjZNawzWZbI--06_NCu-DN54WqwukLuFPaXliKshyQ-OZETaiQG4G4Qg4lrqmAPOBHYeg5T5szdCnGW0B11wy9XHBEHfjxbGZoA_lFTBMT2wVqr8aBNK6G2MJyA261i8J379Fp4PPqviGEwHSNnkCMx2Cx7K9pXw==&ref=11216511",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=r4bbBA2ICGIQCKYVG0KP0rZs-WFkPMMOn-rzMAr7aFH8pQLji1ekC7r0ey40H2FzRsz7VaNBRVu8vBmgwJ8M2IYTCiwRHO-v8j_fAr5vPHJ8osfV9q-5jY6leQIv0NzK5RuLBWrC5DPv7HyovtmlKSXGFEnR9IpdonUE0w==&ref=11216511",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -1677,7 +2121,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 14.00 น.",
    "title": "ร่างรายงานการกำจัดโรคพิษสุนัขบ้าอย่างยั่งยืน: ข้อเสนอแนะ 6 ด้าน และข้อเสนอเพิ่มเติมหลังดูงานอุทัยธานี",
    "page": "https://parliamentx.com/agriculture/2569/s/livestock-20.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=OVYMYFEjZNawzWZbI--06_NCu-DN54WqwukLuFPaXliKshyQ-OZETaiQG4G4Qg4lrqmAPOBHYeg5T5szdCnGW0B11wy9XHBEHfjxbGZoA_lFTBMT2wVqr8aBNK6G2MJyA261i8J379Fp4PPqviGEwHSNnkCMx2Cx7K9pXw==&ref=11216511",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=r4bbBA2ICGIQCKYVG0KP0rZs-WFkPMMOn-rzMAr7aFH8pQLji1ekC7r0ey40H2FzRsz7VaNBRVu8vBmgwJ8M2IYTCiwRHO-v8j_fAr5vPHJ8osfV9q-5jY6leQIv0NzK5RuLBWrC5DPv7HyovtmlKSXGFEnR9IpdonUE0w==&ref=11216511",
    "published": "2026-11-22T20:40:51Z"
   },
   {
@@ -1977,7 +2421,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "นครราชสีมา: โครงข่ายรถโดยสาร 16 เส้นทาง กับเส้นทางเดิม 172 เส้นทาง",
    "page": "https://parliamentx.com/transport/2569/s/v-isantransit-4-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qdFGMvzhYOwLbBd7CeyC7Figf-pehzexvoJehQ-WF_uBal4QOlkVSfOBNvtUEbU5_abZEW89iPjUX1qTIzSxXXAy1SGX_h49abei2utJcOU0_5MoMuE6_0gBu0uGJTYf53Fuk943o3xBZwDR8qpMsbo293sPP-lWlZHb8A==&ref=11174785",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=l-SphxPzS__n-1N8jAzN5Xve5TKS89CDymRgOkxEze3TO_GYeUkAIXi4Qr2Ib85HL6f8xY_R1reREpnsGf67NM2qdv9-ujacidrKmYk-e5xT5tDNpG8-78ipFJiE7snnqO6-isiZZxA0yx7X44EgxeNA8v8SDgcwZ5bj7g==&ref=11174785",
    "published": "2026-11-15T20:08:27Z"
   },
   {
@@ -1989,7 +2433,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "นครราชสีมา: โครงข่ายรถโดยสาร 16 เส้นทาง กับเส้นทางเดิม 172 เส้นทาง",
    "page": "https://parliamentx.com/transport/2569/s/v-isantransit-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lh_We3Vw7jBRF4HiPuntWRnhkGkim-Kc2ACpBappx8qlg8N6nDbFAtaXc08vtU89ckoqDR9Shykn1-cKJnbs_H7Snn-j6WClnlSKAIvTA6hMe6Qpk_YAcS-bnJHlboeVNAiuLZB1Lk_kWeVSQDINGqUJ6juY7U7BvKn8fg==&ref=11216864",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=mW6nAWkvXMNaPEe42MCCtJxc_StAGir2sfFswxJnpffPPXUV-RcrAC7jKtfKJCXXBwvV_bEQdAhT8dl1s_Hqatg6QW286CNuhdUtmQfoN4vk46P6vaH6kTGC5Ant1cZDKa3kWPW8K8AfBoC_NFpQCeJh5rNfCwe61jqo7A==&ref=11216864",
    "published": "2026-11-23T07:25:01Z"
   },
   {
@@ -2001,7 +2445,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "นครราชสีมา: โครงข่ายรถโดยสาร 16 เส้นทาง กับเส้นทางเดิม 172 เส้นทาง",
    "page": "https://parliamentx.com/transport/2569/s/isantransit-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qdFGMvzhYOwLbBd7CeyC7Figf-pehzexvoJehQ-WF_uBal4QOlkVSfOBNvtUEbU5_abZEW89iPjUX1qTIzSxXXAy1SGX_h49abei2utJcOU0_5MoMuE6_0gBu0uGJTYf53Fuk943o3xBZwDR8qpMsbo293sPP-lWlZHb8A==&ref=11174785",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=l-SphxPzS__n-1N8jAzN5Xve5TKS89CDymRgOkxEze3TO_GYeUkAIXi4Qr2Ib85HL6f8xY_R1reREpnsGf67NM2qdv9-ujacidrKmYk-e5xT5tDNpG8-78ipFJiE7snnqO6-isiZZxA0yx7X44EgxeNA8v8SDgcwZ5bj7g==&ref=11174785",
    "published": "2026-11-15T20:08:27Z"
   },
   {
@@ -2013,7 +2457,7 @@
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.30 น.",
    "title": "นครราชสีมา: โครงข่ายรถโดยสาร 16 เส้นทาง กับเส้นทางเดิม 172 เส้นทาง",
    "page": "https://parliamentx.com/transport/2569/s/isantransit-4.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lh_We3Vw7jBRF4HiPuntWRnhkGkim-Kc2ACpBappx8qlg8N6nDbFAtaXc08vtU89ckoqDR9Shykn1-cKJnbs_H7Snn-j6WClnlSKAIvTA6hMe6Qpk_YAcS-bnJHlboeVNAiuLZB1Lk_kWeVSQDINGqUJ6juY7U7BvKn8fg==&ref=11216864",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=mW6nAWkvXMNaPEe42MCCtJxc_StAGir2sfFswxJnpffPPXUV-RcrAC7jKtfKJCXXBwvV_bEQdAhT8dl1s_Hqatg6QW286CNuhdUtmQfoN4vk46P6vaH6kTGC5Ant1cZDKa3kWPW8K8AfBoC_NFpQCeJh5rNfCwe61jqo7A==&ref=11216864",
    "published": "2026-11-22T20:46:32Z"
   },
   {
@@ -2311,9 +2755,9 @@
    "n": 21,
    "year": 2569,
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.00 น.",
-   "title": "รับฟังกองกำลังผาเมืองและกองกำลังนเรศวร เรื่องเขตแดนและความมั่นคงตามแนวชายแดน",
+   "title": "รับฟังกองกำลังผาเมืองและกองกำลังนเรศวร: เขตแดนและความมั่นคงตามแนวชายแดนไทย–เมียนมาและไทย–ลาว",
    "page": "https://parliamentx.com/military/2569/s/v-holistic-21-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=skF8GHM4Wqf1buECKEhQE6H_Ycfrekp7v0-Rtq7XtGrKpEx0RrTn4fC6FrHp9v_sDzguFU8rSN4qvu_ceYDmhB4esxTaoV68sT_-Dd79q3VVK-JcFBrVnM9Ngo11nRwe_uyouMbyXHs4ImD3mgOjK5XeiCxRqrLavzHr9A==&ref=11175768",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=b5bSlt9k59g-9l_01djZeE1gdcRnloBK5isIRHek_7byXnTGijD-XCwxCX-roZElUywyIN8QsvxsUNeL78hBmVTQ6kJtevOL0jz0aRr5nAtC4pWBLGjUsnWy0UxGTANkLX0QPUVhTjWm61idy6sIo6aBrmdMDXzt1KkYWw==&ref=11175768",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -2323,10 +2767,22 @@
    "n": 21,
    "year": 2569,
    "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.00 น.",
-   "title": "รับฟังกองกำลังผาเมืองและกองกำลังนเรศวร เรื่องเขตแดนและความมั่นคงตามแนวชายแดน",
+   "title": "รับฟังกองกำลังผาเมืองและกองกำลังนเรศวร: เขตแดนและความมั่นคงตามแนวชายแดนไทย–เมียนมาและไทย–ลาว",
    "page": "https://parliamentx.com/military/2569/s/holistic-21.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=skF8GHM4Wqf1buECKEhQE6H_Ycfrekp7v0-Rtq7XtGrKpEx0RrTn4fC6FrHp9v_sDzguFU8rSN4qvu_ceYDmhB4esxTaoV68sT_-Dd79q3VVK-JcFBrVnM9Ngo11nRwe_uyouMbyXHs4ImD3mgOjK5XeiCxRqrLavzHr9A==&ref=11175768",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=b5bSlt9k59g-9l_01djZeE1gdcRnloBK5isIRHek_7byXnTGijD-XCwxCX-roZElUywyIN8QsvxsUNeL78hBmVTQ6kJtevOL0jz0aRr5nAtC4pWBLGjUsnWy0UxGTANkLX0QPUVhTjWm61idy6sIo6aBrmdMDXzt1KkYWw==&ref=11175768",
    "published": "2026-11-13T15:59:54Z"
+  },
+  {
+   "id": "s410-holistic-2569-21-post",
+   "topic": "s410-holistic",
+   "kind": "post",
+   "n": 21,
+   "year": 2569,
+   "date_th": "พุธที่ 18 พฤศจิกายน 2569 เวลา 09.00 น.",
+   "title": "รับฟังกองกำลังผาเมืองและกองกำลังนเรศวร: เขตแดนและความมั่นคงตามแนวชายแดนไทย–เมียนมาและไทย–ลาว",
+   "page": "https://parliamentx.com/military/2569/s/holistic-21.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NcI7l_iwNr6TeFhjHTG8c4Ug3oFAzfTifxQCTClhCRuZiYtGrX-mCg_UgHJ7FqD7s1tr_u_9KQ9jROGA9u5MNjcE2Tny2aRqM_weE-J99uuoDJW7XbtkF4nJFb7MJEEXyaz2Qc2Ev-gcVS6iedFaM2iDM_RHLY8IwIRVXw==&ref=11317080",
+   "published": "2026-12-06T23:06:00Z"
   },
   {
    "id": "s410-cyber-2569-26-video_pre",
@@ -2649,7 +3105,7 @@
    "date_th": "จันทร์ที่ 16 พฤศจิกายน 2569 เวลา 13.00 น.",
    "title": "ความคืบหน้ารายงานการพิจารณาศึกษา และการเตรียมจัดเสวนา",
    "page": "https://parliamentx.com/commerce/2569/s/v-industry-18-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KYvxMcmh0P1Y7Z7OrxdkdtQCUgQSnEZukbk4gYMSdd6lYWiCQtk0JonUdihONypTPIVD8jmQMmoSV1iM2OK0r81jfWGDdyQGT9kv16QkpFXFVtvVKH7nA6T_PUeZhbPZNRyC9orssF4z9rF5GtNuASz_flKkP_OFs_iyxA==&ref=11175313",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p_7TyOcxHHZhfS-GAPZqeXDjXIMuq0N6yWrO7qDaENcYTns1i-XdcU-wnO7i9JTWGhesRJWLTnckP62jpkKWWeeldxs3dRwawAq515K7XaBL5-ZOPYrGmpwGW0GGTO6ZvZE1GfRfQUkuexbqy7fD85dxaf29q2RVQzXvGA==&ref=11294026",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -2661,7 +3117,7 @@
    "date_th": "จันทร์ที่ 16 พฤศจิกายน 2569 เวลา 13.00 น.",
    "title": "ความคืบหน้ารายงานการพิจารณาศึกษา และการเตรียมจัดเสวนา",
    "page": "https://parliamentx.com/commerce/2569/s/industry-18.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=KYvxMcmh0P1Y7Z7OrxdkdtQCUgQSnEZukbk4gYMSdd6lYWiCQtk0JonUdihONypTPIVD8jmQMmoSV1iM2OK0r81jfWGDdyQGT9kv16QkpFXFVtvVKH7nA6T_PUeZhbPZNRyC9orssF4z9rF5GtNuASz_flKkP_OFs_iyxA==&ref=11175313",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p_7TyOcxHHZhfS-GAPZqeXDjXIMuq0N6yWrO7qDaENcYTns1i-XdcU-wnO7i9JTWGhesRJWLTnckP62jpkKWWeeldxs3dRwawAq515K7XaBL5-ZOPYrGmpwGW0GGTO6ZvZE1GfRfQUkuexbqy7fD85dxaf29q2RVQzXvGA==&ref=11294026",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -2829,7 +3285,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เตรียมนำเสนอรายงานการศึกษาปัญหาฝุ่น PM2.5 และอนุมัติการศึกษาดูงานคาร์บอนเครดิตป่าชายเลน",
    "page": "https://parliamentx.com/environment/2569/s/v-climate-3.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=H4c_2X_ihmZ0o_wRrvs5vASmLfjybS1OA7zDhz6srXGBOeXu_oXgcRo8Z6UPiLX5-emk7qoVutBw1axfCa_kehnaIirX0hJhmuAduaews127_O0C93mKMUfHnVnB0ybTYDvP3W6v7rGi8XwRyN00ElucG5adGFqGxl30UA==&ref=11175742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TiMmL367qoDUoXfLGxCoXOD0nxpTN5dr79YaiA7rmvUm4y6ypyVUffsjZpo-clCkuYcGW1XtAmCwcRf3xvTWlVtYl-A-XAusJ7B_PE_izqjiYOZXjs8cbUYZDMCt41fhXHaZs_OJvATL3xhhPxHMEwVhdCMBECnoUcoiyQ==&ref=11175742",
    "published": "2026-11-12T00:00:00Z"
   },
   {
@@ -2841,7 +3297,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 13.30 น.",
    "title": "เตรียมนำเสนอรายงานการศึกษาปัญหาฝุ่น PM2.5 และอนุมัติการศึกษาดูงานคาร์บอนเครดิตป่าชายเลน",
    "page": "https://parliamentx.com/environment/2569/s/climate-3.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=H4c_2X_ihmZ0o_wRrvs5vASmLfjybS1OA7zDhz6srXGBOeXu_oXgcRo8Z6UPiLX5-emk7qoVutBw1axfCa_kehnaIirX0hJhmuAduaews127_O0C93mKMUfHnVnB0ybTYDvP3W6v7rGi8XwRyN00ElucG5adGFqGxl30UA==&ref=11175742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TiMmL367qoDUoXfLGxCoXOD0nxpTN5dr79YaiA7rmvUm4y6ypyVUffsjZpo-clCkuYcGW1XtAmCwcRf3xvTWlVtYl-A-XAusJ7B_PE_izqjiYOZXjs8cbUYZDMCt41fhXHaZs_OJvATL3xhhPxHMEwVhdCMBECnoUcoiyQ==&ref=11175742",
    "published": "2026-11-12T00:00:00Z"
   },
   {
@@ -2901,7 +3357,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/v-30-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -2913,7 +3369,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/v-30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
    "published": "2026-11-24T08:34:17Z"
   },
   {
@@ -2925,7 +3381,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -2937,7 +3393,7 @@
    "date_th": "พฤหัสบดีที่ 12 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "ความมั่นคงแบบองค์รวม: 8 หน่วยงานให้ข้อมูลเรื่องชาวต่างชาติที่อาจกระทบความมั่นคง",
    "page": "https://parliamentx.com/military/2569/s/30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
    "published": "2026-11-24T06:17:14Z"
   },
   {
@@ -3441,7 +3897,7 @@
    "date_th": "อังคารที่ 10 พฤศจิกายน 2569",
    "title": "ข้อเสนอในร่างรายงาน: ยกปัญหาสัตว์จรจัดเป็นวาระแห่งชาติ วางยุทธศาสตร์ 15 ปี",
    "page": "https://parliamentx.com/agriculture/2569/s/v-livestock-19.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n3K2AB29zYJVPLuf_3oR9nbluzw_ldmFV9bL5yNx7SKvEfb8RwnwByJOAw2vqSaCBAw9DCk9onHVGFKJ1zywdHw30W6w0N1Aztj3a7hUrzZ5yg0XvF1TLc94B330n9Dfm8cp4UD5yD9WgI2pNhdOxBgYtdOsYyyHzcViRQ==&ref=11156924",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CrnGDv50eTlqGARf9KFKsuqkeupOCyrMEl77T3jrDz413Ss-lZFHUFwCWFgIZOQ3rxLxdbagw_u3Gejcj2kgPvPM0WBHmy113HHMAFtBrmt0tL_PXlY_Q7jowKZHhAh_bk4GtW3BeHZbPFJmM3z2kyhIU7DxGGVAKkXHeA==&ref=11156924",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -3453,7 +3909,7 @@
    "date_th": "อังคารที่ 10 พฤศจิกายน 2569",
    "title": "ข้อเสนอในร่างรายงาน: ยกปัญหาสัตว์จรจัดเป็นวาระแห่งชาติ วางยุทธศาสตร์ 15 ปี",
    "page": "https://parliamentx.com/agriculture/2569/s/livestock-19.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n3K2AB29zYJVPLuf_3oR9nbluzw_ldmFV9bL5yNx7SKvEfb8RwnwByJOAw2vqSaCBAw9DCk9onHVGFKJ1zywdHw30W6w0N1Aztj3a7hUrzZ5yg0XvF1TLc94B330n9Dfm8cp4UD5yD9WgI2pNhdOxBgYtdOsYyyHzcViRQ==&ref=11156924",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CrnGDv50eTlqGARf9KFKsuqkeupOCyrMEl77T3jrDz413Ss-lZFHUFwCWFgIZOQ3rxLxdbagw_u3Gejcj2kgPvPM0WBHmy113HHMAFtBrmt0tL_PXlY_Q7jowKZHhAh_bk4GtW3BeHZbPFJmM3z2kyhIU7DxGGVAKkXHeA==&ref=11156924",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -4293,7 +4749,7 @@
    "date_th": "พฤหัสบดีที่ 29 ตุลาคม 2569 เวลา 09.00 น.",
    "title": "ติดตามด่านสิงขร จ.ประจวบคีรีขันธ์ ในมิติความมั่นคง และเตรียมพบผู้บัญชาการทหารสูงสุด",
    "page": "https://parliamentx.com/military/2569/s/v-28.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pAhuvRBVfy6tiAex3B687Pohbrw5LeAR1GH3jKXFGpkAFNfRpqQnCL9JNQAqux3uXZw-boyr_O_933O_XdbRM7iC1D3vUHF5MnFf1OxfzkjfyhhOxkx5_sMw_2lQPKa7pHd8InPTofdSdlZ1T-MvCZJ7FXzq9VwRMt18uQ==&ref=11078825",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SlW17zwuR5al0uHOBjE6SxZTzZe0haGAJra9Tg_bzg6JmlRw01-Uoga_m3hxWc0c2JwSVK3qRNz-zZJa8Cp5xAfGPudxm-g3vl_M4EFgx75zCkcF3E3HvoR9w2dT5Jh7BCVET_TYJRB9C1_yhg176lN7oTbcmEPhd42cUw==&ref=11078825",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -4305,7 +4761,7 @@
    "date_th": "พฤหัสบดีที่ 29 ตุลาคม 2569 เวลา 09.00 น.",
    "title": "ติดตามด่านสิงขร จ.ประจวบคีรีขันธ์ ในมิติความมั่นคง และเตรียมพบผู้บัญชาการทหารสูงสุด",
    "page": "https://parliamentx.com/military/2569/s/28.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pAhuvRBVfy6tiAex3B687Pohbrw5LeAR1GH3jKXFGpkAFNfRpqQnCL9JNQAqux3uXZw-boyr_O_933O_XdbRM7iC1D3vUHF5MnFf1OxfzkjfyhhOxkx5_sMw_2lQPKa7pHd8InPTofdSdlZ1T-MvCZJ7FXzq9VwRMt18uQ==&ref=11078825",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SlW17zwuR5al0uHOBjE6SxZTzZe0haGAJra9Tg_bzg6JmlRw01-Uoga_m3hxWc0c2JwSVK3qRNz-zZJa8Cp5xAfGPudxm-g3vl_M4EFgx75zCkcF3E3HvoR9w2dT5Jh7BCVET_TYJRB9C1_yhg176lN7oTbcmEPhd42cUw==&ref=11078825",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -4869,7 +5325,7 @@
    "date_th": "พฤหัสบดีที่ 22 ตุลาคม 2569 เวลา 09.30 น.",
    "title": "รายงานผลการดำเนินงานปี 2569 ข้อเสนอฟื้นฟูชายแดนใต้ และการจัดหาเรือฟริเกตของกองทัพเรือ",
    "page": "https://parliamentx.com/military/2569/s/v-27.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=a8ANZ_hUYGt-chz7FIasSzTP6p9qxrpYXSa0Liv8ZDXAWOISMIE7h5MucwOXRN-hOgS_vGRQECns_5RBWIEI8Zv14ntu1h5gjKXaf7tcbnG47-eL2D4J4llFzlPg3s3-Tgt9quAWhVckkq7LE78zwPD-BVpgk-6o2Bp71g==&ref=11059404",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=0vy4WtyVrjulD66WD19N-bL3Yp8Gp_Namq7M6CZcDUFX0V93mkslw-j3BhSNvgBG_QoBPXoA9IQP64UiXJU5bMdB52tjCUTENLeKcx6e9vHuDHBYjMZFUiAOPP3q9JM4eEWb038PuR76ZpuCzbiQ08sm-q1Ri3U5UjZoag==&ref=11059404",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -4881,7 +5337,7 @@
    "date_th": "พฤหัสบดีที่ 22 ตุลาคม 2569 เวลา 09.30 น.",
    "title": "รายงานผลการดำเนินงานปี 2569 ข้อเสนอฟื้นฟูชายแดนใต้ และการจัดหาเรือฟริเกตของกองทัพเรือ",
    "page": "https://parliamentx.com/military/2569/s/27.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=a8ANZ_hUYGt-chz7FIasSzTP6p9qxrpYXSa0Liv8ZDXAWOISMIE7h5MucwOXRN-hOgS_vGRQECns_5RBWIEI8Zv14ntu1h5gjKXaf7tcbnG47-eL2D4J4llFzlPg3s3-Tgt9quAWhVckkq7LE78zwPD-BVpgk-6o2Bp71g==&ref=11059404",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=0vy4WtyVrjulD66WD19N-bL3Yp8Gp_Namq7M6CZcDUFX0V93mkslw-j3BhSNvgBG_QoBPXoA9IQP64UiXJU5bMdB52tjCUTENLeKcx6e9vHuDHBYjMZFUiAOPP3q9JM4eEWb038PuR76ZpuCzbiQ08sm-q1Ri3U5UjZoag==&ref=11059404",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -5661,7 +6117,7 @@
    "date_th": "พฤหัสบดีที่ 8 ตุลาคม 2569 เวลา 09.30 น.",
    "title": "เริ่มปีงบประมาณ 2570: ฟื้นฟูเยียวยาผู้ได้รับผลกระทบชายแดนใต้ รายงานของคณะอนุกรรมาธิการ และผลการดูงาน 3 แห่ง",
    "page": "https://parliamentx.com/military/2569/s/v-26.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p4tLzqTL-cVELMrtCkLKe94DNVeaFgH5gj06naphqLG958KpjMKjfk8N7bRXQJ_FSn38jCxtuVNOjl7R8BNDmdN9GvWSryeGssNMpgHc5LyWaVOP2mVlgkhFdvYyzVG6rZhqWU90WK5lXs39e3vnL2nqqLofbPgfnkI0iA==&ref=11010964",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JxD6bXkZgSJbL6P_k1NstCg8mwPZZZGWq9Xr8SjFfpprjyr4Fs3FFnAQ0ppJOOlKE1e5veSV5Rs0Xj7HbPeRXA0qYuH0fmAuyYSb1L0_6LzOQ8FMUzn42ZdJ39du56T6vErH0jLjkn0Hx7IJNuXVZQTqt7EOse0r8Yhymg==&ref=11010964",
    "published": "2026-11-11T19:21:52Z"
   },
   {
@@ -5673,535 +6129,7 @@
    "date_th": "พฤหัสบดีที่ 8 ตุลาคม 2569 เวลา 09.30 น.",
    "title": "เริ่มปีงบประมาณ 2570: ฟื้นฟูเยียวยาผู้ได้รับผลกระทบชายแดนใต้ รายงานของคณะอนุกรรมาธิการ และผลการดูงาน 3 แห่ง",
    "page": "https://parliamentx.com/military/2569/s/26.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p4tLzqTL-cVELMrtCkLKe94DNVeaFgH5gj06naphqLG958KpjMKjfk8N7bRXQJ_FSn38jCxtuVNOjl7R8BNDmdN9GvWSryeGssNMpgHc5LyWaVOP2mVlgkhFdvYyzVG6rZhqWU90WK5lXs39e3vnL2nqqLofbPgfnkI0iA==&ref=11010964",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s427-elderly-2569-22-video_post",
-   "topic": "s427-elderly",
-   "kind": "video_post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "ส่งเสริมการมีอายุยืนอย่างมีคุณภาพด้วยวิทยาศาสตร์และนวัตกรรม",
-   "page": "https://parliamentx.com/social/2569/s/v-elderly-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NrbWSD-tualEeczqU9yD-k1DsSnrtXKKg2AG5U5dJVFLkOGtoUsrpXduWXBsOWCsJ4q_kW8tqX32GCTfWmztpnLlKWhA4iES1Y1XeJ_YAWy-1sqsuIgNElCt6uxFraxSqyPk62al4R21asuCV3LbeOE9j2Do16cMSSUgtg==&ref=10972072",
-   "published": "2026-11-13T17:29:52Z"
-  },
-  {
-   "id": "s427-elderly-2569-22-post",
-   "topic": "s427-elderly",
-   "kind": "post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "ส่งเสริมการมีอายุยืนอย่างมีคุณภาพด้วยวิทยาศาสตร์และนวัตกรรม",
-   "page": "https://parliamentx.com/social/2569/s/elderly-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NrbWSD-tualEeczqU9yD-k1DsSnrtXKKg2AG5U5dJVFLkOGtoUsrpXduWXBsOWCsJ4q_kW8tqX32GCTfWmztpnLlKWhA4iES1Y1XeJ_YAWy-1sqsuIgNElCt6uxFraxSqyPk62al4R21asuCV3LbeOE9j2Do16cMSSUgtg==&ref=10972072",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s427-2569-32-video_post",
-   "topic": "s427",
-   "kind": "video_post",
-   "n": 32,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 15.00 น.",
-   "title": "การแจ้งเกิดอันเป็นเท็จ: รับฟังแพทยสภาและราชวิทยาลัย และศึกษาร่างกฎหมายแรงงานทางทะเล",
-   "page": "https://parliamentx.com/social/2569/s/v-32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zuc-BmtCvUZld7m3N7auNW5CD0bO8Bpz33EoovzeZFcLMW5hKlJnAgS9yGdEnNv006KvTvhJp6_aOLVa7Le0K3cyAE1i16emV_k2ZKxpL6W1lSsjqH6swfVImK1QlCVVB0D2EOlbV2dQVzTOhe8QMb7FyEcHTbUQDuzZmA==&ref=10981504",
-   "published": "2026-11-13T17:29:52Z"
-  },
-  {
-   "id": "s427-2569-32-post",
-   "topic": "s427",
-   "kind": "post",
-   "n": 32,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 15.00 น.",
-   "title": "การแจ้งเกิดอันเป็นเท็จ: รับฟังแพทยสภาและราชวิทยาลัย และศึกษาร่างกฎหมายแรงงานทางทะเล",
-   "page": "https://parliamentx.com/social/2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zuc-BmtCvUZld7m3N7auNW5CD0bO8Bpz33EoovzeZFcLMW5hKlJnAgS9yGdEnNv006KvTvhJp6_aOLVa7Le0K3cyAE1i16emV_k2ZKxpL6W1lSsjqH6swfVImK1QlCVVB0D2EOlbV2dQVzTOhe8QMb7FyEcHTbUQDuzZmA==&ref=10981504",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s426-2569-30-video_post",
-   "topic": "s426",
-   "kind": "video_post",
-   "n": 30,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 14.00 น.",
-   "title": "กำลังคนเซมิคอนดักเตอร์ ทรัพย์สินทางปัญญาของรายย่อย และการค้าออนไลน์ของ SMEs",
-   "page": "https://parliamentx.com/commerce/2569/s/v-30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ybrjeE0TeiZ-aHDCx5D5kijbe9Bcu9Sdcr9H60OgOBy2TOCTmGEh28UsCC_P1rGGr9CiEWRAxe5dbOBalmOBOS9vQd4z2sSWyz6DHiMuX5XKOyMz3vTTe8D36zKCUV0CsdO_o75ERov2j4U_uwoAB2oFvW3WNURfotbnpA==&ref=10980770",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s426-2569-30-post",
-   "topic": "s426",
-   "kind": "post",
-   "n": 30,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 14.00 น.",
-   "title": "กำลังคนเซมิคอนดักเตอร์ ทรัพย์สินทางปัญญาของรายย่อย และการค้าออนไลน์ของ SMEs",
-   "page": "https://parliamentx.com/commerce/2569/s/30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ybrjeE0TeiZ-aHDCx5D5kijbe9Bcu9Sdcr9H60OgOBy2TOCTmGEh28UsCC_P1rGGr9CiEWRAxe5dbOBalmOBOS9vQd4z2sSWyz6DHiMuX5XKOyMz3vTTe8D36zKCUV0CsdO_o75ERov2j4U_uwoAB2oFvW3WNURfotbnpA==&ref=10980770",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-vocational-2569-30-video_post",
-   "topic": "s425-vocational",
-   "kind": "video_post",
-   "n": 30,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "แนวทางและแผนการดำเนินงานปีงบประมาณ 2570",
-   "page": "https://parliamentx.com/education/2569/s/v-vocational-30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sVIyAfhquvG5ea29Py-Dw5scONJiuRkQIiTBZQF_bJcrX4-gv4l_WCk7vyIPBp_lJW2oQJ8RySZqW7T-iOh6pdk_dpGIA31qrMIb4CYHI0LhxP5XyYgm-KuEX7PovqHvLNsW3bsWFcry6H-w-m6cyBdDzyNi5XgpdwCIUg==&ref=10972064",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-vocational-2569-30-post",
-   "topic": "s425-vocational",
-   "kind": "post",
-   "n": 30,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "แนวทางและแผนการดำเนินงานปีงบประมาณ 2570",
-   "page": "https://parliamentx.com/education/2569/s/vocational-30.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=sVIyAfhquvG5ea29Py-Dw5scONJiuRkQIiTBZQF_bJcrX4-gv4l_WCk7vyIPBp_lJW2oQJ8RySZqW7T-iOh6pdk_dpGIA31qrMIb4CYHI0LhxP5XyYgm-KuEX7PovqHvLNsW3bsWFcry6H-w-m6cyBdDzyNi5XgpdwCIUg==&ref=10972064",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-learning-2569-19-video_post",
-   "topic": "s425-learning",
-   "kind": "video_post",
-   "n": 19,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "ยกระดับมาตรฐานโรงเรียนเอกชนนอกระบบ ผลการเสวนา และแนวทางศึกษาเรื่อง กยศ.",
-   "page": "https://parliamentx.com/education/2569/s/v-learning-19.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZwL_5ZbmI4DQIsV0cQpIdXaQdIK-fgDcpxK2CO37PFsBTCni87ITSuVyuQx809YlGv4_Vrz-BVhxfYZ6sy9cyiZzB8EpTMiPPvO6TbVonEgCsnjyzd2lm1M7xR7-t2rWb3mgIbTtC7m6n5KLs9wrlod7XEmwWFJPrmRbKg==&ref=10972042",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-learning-2569-19-post",
-   "topic": "s425-learning",
-   "kind": "post",
-   "n": 19,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "ยกระดับมาตรฐานโรงเรียนเอกชนนอกระบบ ผลการเสวนา และแนวทางศึกษาเรื่อง กยศ.",
-   "page": "https://parliamentx.com/education/2569/s/learning-19.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ZwL_5ZbmI4DQIsV0cQpIdXaQdIK-fgDcpxK2CO37PFsBTCni87ITSuVyuQx809YlGv4_Vrz-BVhxfYZ6sy9cyiZzB8EpTMiPPvO6TbVonEgCsnjyzd2lm1M7xR7-t2rWb3mgIbTtC7m6n5KLs9wrlod7XEmwWFJPrmRbKg==&ref=10972042",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-2569-41-video_post",
-   "topic": "s425",
-   "kind": "video_post",
-   "n": 41,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.30 น.",
-   "title": "ทำอย่างไรให้งานวิจัยด้านการแพทย์ เกษตร และอาหาร ได้ใช้ประโยชน์จริง",
-   "page": "https://parliamentx.com/education/2569/s/v-41.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2HYK49nBsiEzZTlFWFBiwhL9kFNGftzXbOYnXz-g72zuEJT1366V8Y0kl3bM7F_hqu15mdw_YAHCECo3BifBWZqX1kUeWDgNHkN40B0hZ-18x6KrK2fu4sT1vF5kAbIbXI2BxHq15pMFtLvwgIwCUjGxfJbWECMdGG9a8Q==&ref=10972253",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s425-2569-41-post",
-   "topic": "s425",
-   "kind": "post",
-   "n": 41,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.30 น.",
-   "title": "ทำอย่างไรให้งานวิจัยด้านการแพทย์ เกษตร และอาหาร ได้ใช้ประโยชน์จริง",
-   "page": "https://parliamentx.com/education/2569/s/41.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=2HYK49nBsiEzZTlFWFBiwhL9kFNGftzXbOYnXz-g72zuEJT1366V8Y0kl3bM7F_hqu15mdw_YAHCECo3BifBWZqX1kUeWDgNHkN40B0hZ-18x6KrK2fu4sT1vF5kAbIbXI2BxHq15pMFtLvwgIwCUjGxfJbWECMdGG9a8Q==&ref=10972253",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s423-welfare-2569-21-video_post",
-   "topic": "s423-welfare",
-   "kind": "video_post",
-   "n": 21,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "สรุปผลดูงานเรื่องร่างกฎหมายคุ้มครองแรงงาน",
-   "page": "https://parliamentx.com/labour/2569/s/v-welfare-21.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4pGcaQq0iT9pELy4aJ0aJHIqlI24lhNlGqPArL7sNG7Tf5DQZJZJlkIkksQ4iCEKjJvjndN_M_vpyAH2N5XBA8Mc5L0uRH9cQuJfOpmo7OJTW3VOi0hmt60fQy-MXTCFCNrKdDqhSMPYnghiYbX5bLMdx_nqNF_KHBQ68w==&ref=10992967",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s423-welfare-2569-21-post",
-   "topic": "s423-welfare",
-   "kind": "post",
-   "n": 21,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "สรุปผลดูงานเรื่องร่างกฎหมายคุ้มครองแรงงาน",
-   "page": "https://parliamentx.com/labour/2569/s/welfare-21.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4pGcaQq0iT9pELy4aJ0aJHIqlI24lhNlGqPArL7sNG7Tf5DQZJZJlkIkksQ4iCEKjJvjndN_M_vpyAH2N5XBA8Mc5L0uRH9cQuJfOpmo7OJTW3VOi0hmt60fQy-MXTCFCNrKdDqhSMPYnghiYbX5bLMdx_nqNF_KHBQ68w==&ref=10992967",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s421-2569-22-video_post",
-   "topic": "s421",
-   "kind": "video_post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "รถไฟสายท่องเที่ยวแนวทางหลวงหมายเลข 44 สุราษฎร์ธานี–กระบี่ คุ้มค่าทางเศรษฐกิจ",
-   "page": "https://parliamentx.com/transport/2569/s/v-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rpZXi2N-LoFZf33SQQVh72JnrDXwVKfyzKOFrImDw5Gqczt0EPthlqExuWJ3nlw4TA3JClw6Ihez32cWo3CNFl70yeDVoQXvq89X_RUJ2CcJ2eUqkVkWrnmfIU-tPTJ3YCObiEJLHPKNiDL37TpeYYmj9ikc4UtLwOiyHQ==&ref=10963047",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s421-2569-22-post",
-   "topic": "s421",
-   "kind": "post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 10.00 น.",
-   "title": "รถไฟสายท่องเที่ยวแนวทางหลวงหมายเลข 44 สุราษฎร์ธานี–กระบี่ คุ้มค่าทางเศรษฐกิจ",
-   "page": "https://parliamentx.com/transport/2569/s/22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=rpZXi2N-LoFZf33SQQVh72JnrDXwVKfyzKOFrImDw5Gqczt0EPthlqExuWJ3nlw4TA3JClw6Ihez32cWo3CNFl70yeDVoQXvq89X_RUJ2CcJ2eUqkVkWrnmfIU-tPTJ3YCObiEJLHPKNiDL37TpeYYmj9ikc4UtLwOiyHQ==&ref=10963047",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s417-land-2569-1-video_post",
-   "topic": "s417-land",
-   "kind": "video_post",
-   "n": 1,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "ร่างรายงานนโยบายเพิ่มพื้นที่ป่าไม้และพื้นที่สีเขียว และตั้งคณะทำงานใหม่ 2 คณะ",
-   "page": "https://parliamentx.com/environment/2569/s/v-land-1.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5AUfPH3cpg6xdMlLQHolfpk2N0c5DPnQ5G1E9lqpYqp6yniywuOpBG8f1qUh0tpTfdPBzLCzrkION6lM_1yvwIawZfRt3JO22EqXoU967tw3m-ICsJpVfs4gYQMqfKadBqanrmAJ54sXa5EzBQgzsgnMzAGTBYi5p_EIuA==&ref=11029631",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s417-land-2569-1-post",
-   "topic": "s417-land",
-   "kind": "post",
-   "n": 1,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "ร่างรายงานนโยบายเพิ่มพื้นที่ป่าไม้และพื้นที่สีเขียว และตั้งคณะทำงานใหม่ 2 คณะ",
-   "page": "https://parliamentx.com/environment/2569/s/land-1.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5AUfPH3cpg6xdMlLQHolfpk2N0c5DPnQ5G1E9lqpYqp6yniywuOpBG8f1qUh0tpTfdPBzLCzrkION6lM_1yvwIawZfRt3JO22EqXoU967tw3m-ICsJpVfs4gYQMqfKadBqanrmAJ54sXa5EzBQgzsgnMzAGTBYi5p_EIuA==&ref=11029631",
-   "published": "2026-10-07T00:00:00Z"
-  },
-  {
-   "id": "s414-dev-2569-13-video_post",
-   "topic": "s414-dev",
-   "kind": "video_post",
-   "n": 13,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "หารือรายละเอียดการสัมมนา เน้นภารกิจของกระทรวงมหาดไทยในระดับพื้นที่",
-   "page": "https://parliamentx.com/committee-archive-2569/s/v-dev-13.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wiYENq708x3tXxHKWAM2DvRT64R9AD3VhdTbkdL93ZwKFZsVjYh0LaOMDiyj17liQeUO_bDprBqrrxfmNf2DmD0EA4EG0F0vYEDnYqTPi08d4ySWO_99NSmpyjmvuFKJQEMjFhaZPs4d6QRqEWTk-8i0VgSJhyadj0C5Gg==&ref=10980805",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s414-dev-2569-13-post",
-   "topic": "s414-dev",
-   "kind": "post",
-   "n": 13,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "หารือรายละเอียดการสัมมนา เน้นภารกิจของกระทรวงมหาดไทยในระดับพื้นที่",
-   "page": "https://parliamentx.com/committee-archive-2569/s/dev-13.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wiYENq708x3tXxHKWAM2DvRT64R9AD3VhdTbkdL93ZwKFZsVjYh0LaOMDiyj17liQeUO_bDprBqrrxfmNf2DmD0EA4EG0F0vYEDnYqTPi08d4ySWO_99NSmpyjmvuFKJQEMjFhaZPs4d6QRqEWTk-8i0VgSJhyadj0C5Gg==&ref=10980805",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s414-2569-32-video_post",
-   "topic": "s414",
-   "kind": "video_post",
-   "n": 32,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "ข้อเสนอเบื้องต้น 6 ด้านเรื่องสถานบริการ และเริ่มศึกษาร่าง พ.ร.บ.คุ้มครองผู้ถูกกระทำด้วยความรุนแรงในครอบครัว",
-   "page": "https://parliamentx.com/committee-archive-2569/s/v-32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YgTHtSpeYI1bdN1lVNyZN7CuRH2BYh2_FvUn2BbIzJI7WdK7NW6ta2yVLyV3gVfRxbKVR1q-cKfOcM5E9h9nc9l0ZoAIgiwEwabXCHCSxXlTbrUv2F5oZwQD4Mxre5lHjC01dZYDVxp5ZTCPTJE8eFR1T4GVoL85Z2I2Ig==&ref=10972158",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s414-2569-32-post",
-   "topic": "s414",
-   "kind": "post",
-   "n": 32,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "ข้อเสนอเบื้องต้น 6 ด้านเรื่องสถานบริการ และเริ่มศึกษาร่าง พ.ร.บ.คุ้มครองผู้ถูกกระทำด้วยความรุนแรงในครอบครัว",
-   "page": "https://parliamentx.com/committee-archive-2569/s/32.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YgTHtSpeYI1bdN1lVNyZN7CuRH2BYh2_FvUn2BbIzJI7WdK7NW6ta2yVLyV3gVfRxbKVR1q-cKfOcM5E9h9nc9l0ZoAIgiwEwabXCHCSxXlTbrUv2F5oZwQD4Mxre5lHjC01dZYDVxp5ZTCPTJE8eFR1T4GVoL85Z2I2Ig==&ref=10972158",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s410-holistic-2569-17-video_post",
-   "topic": "s410-holistic",
-   "kind": "video_post",
-   "n": 17,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "แผนงานปีงบประมาณ 2570: รับงาน 7 เรื่อง เตรียมเชิญกองกำลังชายแดน 8 หน่วย",
-   "page": "https://parliamentx.com/military/2569/s/v-holistic-17.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=orREdMcYIHYaELIbfZpDoG2r3ok2OoJ5Dp9_r-Pb2HxD24Q8UaKxWzS1mE7E4H5lyRpjw-gyIOdTQcDxJuL9EYLehvr825ZK3fG6FQsbHtGuz4yjaqPah7itdIMttKV4JcjfIE0UpBhYuqnK1Iq_XyC9nH8wBPJsDNd_7Q==&ref=11156846",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s410-holistic-2569-17-post",
-   "topic": "s410-holistic",
-   "kind": "post",
-   "n": 17,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "แผนงานปีงบประมาณ 2570: รับงาน 7 เรื่อง เตรียมเชิญกองกำลังชายแดน 8 หน่วย",
-   "page": "https://parliamentx.com/military/2569/s/holistic-17.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=orREdMcYIHYaELIbfZpDoG2r3ok2OoJ5Dp9_r-Pb2HxD24Q8UaKxWzS1mE7E4H5lyRpjw-gyIOdTQcDxJuL9EYLehvr825ZK3fG6FQsbHtGuz4yjaqPah7itdIMttKV4JcjfIE0UpBhYuqnK1Iq_XyC9nH8wBPJsDNd_7Q==&ref=11156846",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s410-cyber-2569-22-video_post",
-   "topic": "s410-cyber",
-   "kind": "video_post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "พิจารณารายงานความต้องการระบบต่อต้านโดรน และวางแผนงานปีงบประมาณ 2570",
-   "page": "https://parliamentx.com/military/2569/s/v-cyber-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=prCiE_VxopQ_x8AXlSypC8mStQLxp2R_3GWFpw15FZTQ-lBqg8j0WKGDh9k2yOpBx6bb82qmcG_EtjoS9hAj9ywJEikCuskkyoWhX3Y6VOLEmmsoZ9wf2bREBk1QuxZ9ya9ql1lhdMGvNG379JK5JVKwlPB8cSsp_Eaggg==&ref=11010965",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s410-cyber-2569-22-post",
-   "topic": "s410-cyber",
-   "kind": "post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "พุธที่ 7 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "พิจารณารายงานความต้องการระบบต่อต้านโดรน และวางแผนงานปีงบประมาณ 2570",
-   "page": "https://parliamentx.com/military/2569/s/cyber-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=prCiE_VxopQ_x8AXlSypC8mStQLxp2R_3GWFpw15FZTQ-lBqg8j0WKGDh9k2yOpBx6bb82qmcG_EtjoS9hAj9ywJEikCuskkyoWhX3Y6VOLEmmsoZ9wf2bREBk1QuxZ9ya9ql1lhdMGvNG379JK5JVKwlPB8cSsp_Eaggg==&ref=11010965",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s427-women-2569-24-video_post",
-   "topic": "s427-women",
-   "kind": "video_post",
-   "n": 24,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 14.00 น.",
-   "title": "วางแผนงานปีงบประมาณ 2570 และกรณีศึกษากระบี่โมเดล",
-   "page": "https://parliamentx.com/social/2569/s/v-women-24.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nDWZPbTuo94NR0Gm-I90zk6BfGCIOjRe7MW-OHczawVRp6hIvMhg-iADhURFpAQ5xK542ZGhcysnCzKdDwtgUjvd2XJ_oVdiV1cu53QAP-_lbpFAUip-Bg7mQPmUZztEbjpdL3wuCKYIYBTS7UAsj1bWHJLjnpUE5Y7cWQ==&ref=10962532",
-   "published": "2026-11-13T17:29:52Z"
-  },
-  {
-   "id": "s427-women-2569-24-post",
-   "topic": "s427-women",
-   "kind": "post",
-   "n": 24,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 14.00 น.",
-   "title": "วางแผนงานปีงบประมาณ 2570 และกรณีศึกษากระบี่โมเดล",
-   "page": "https://parliamentx.com/social/2569/s/women-24.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nDWZPbTuo94NR0Gm-I90zk6BfGCIOjRe7MW-OHczawVRp6hIvMhg-iADhURFpAQ5xK542ZGhcysnCzKdDwtgUjvd2XJ_oVdiV1cu53QAP-_lbpFAUip-Bg7mQPmUZztEbjpdL3wuCKYIYBTS7UAsj1bWHJLjnpUE5Y7cWQ==&ref=10962532",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s427-children-2569-22-video_post",
-   "topic": "s427-children",
-   "kind": "video_post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "ดูแลเด็กที่ถูกกระทำด้วยความรุนแรงในครอบครัว และการสอบถามเด็กในคดีอาญา",
-   "page": "https://parliamentx.com/social/2569/s/v-children-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=E5jtWuie-NsZaTCKaftLRRPkpyEgtrP3x-XSrCte_gnG80MtEyOnIpITlmiVsV7QbdihxFLu3SaRMx0LXrlsnHdZLzcoEqYd4fqeciV2Mw-62gX0WtZETf1dBpedgvINzTAOJpLT2dBAawFCw1I_k4A7qvPe67ydnb44YQ==&ref=10962534",
-   "published": "2026-11-13T17:29:52Z"
-  },
-  {
-   "id": "s427-children-2569-22-post",
-   "topic": "s427-children",
-   "kind": "post",
-   "n": 22,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.30 น.",
-   "title": "ดูแลเด็กที่ถูกกระทำด้วยความรุนแรงในครอบครัว และการสอบถามเด็กในคดีอาญา",
-   "page": "https://parliamentx.com/social/2569/s/children-22.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=E5jtWuie-NsZaTCKaftLRRPkpyEgtrP3x-XSrCte_gnG80MtEyOnIpITlmiVsV7QbdihxFLu3SaRMx0LXrlsnHdZLzcoEqYd4fqeciV2Mw-62gX0WtZETf1dBpedgvINzTAOJpLT2dBAawFCw1I_k4A7qvPe67ydnb44YQ==&ref=10962534",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s426-smegov-2569-12-video_post",
-   "topic": "s426-smegov",
-   "kind": "video_post",
-   "n": 12,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "แนวทางผลักดัน SMEs สู่การค้าออนไลน์ และเสริมความสามารถในการแข่งขันของแพลตฟอร์มไทย",
-   "page": "https://parliamentx.com/commerce/2569/s/v-smegov-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hCg2zG2MsdvgvQkTHISUHhlx5CToNJxROMXUiLpuvg4sYYEjxBwMTujhyWzSYf0fGyBCA09LR24RVvGvIGA0UMx4mp8Dbl1T-k1cT9sTOGG4HBzuFwTHkIo1NKaPQnA9Jj8Dvyyn0UXzbMJNQJo8xzaEF7YJHaLy6GYzgQ==&ref=10962635",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s426-smegov-2569-12-post",
-   "topic": "s426-smegov",
-   "kind": "post",
-   "n": 12,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "แนวทางผลักดัน SMEs สู่การค้าออนไลน์ และเสริมความสามารถในการแข่งขันของแพลตฟอร์มไทย",
-   "page": "https://parliamentx.com/commerce/2569/s/smegov-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hCg2zG2MsdvgvQkTHISUHhlx5CToNJxROMXUiLpuvg4sYYEjxBwMTujhyWzSYf0fGyBCA09LR24RVvGvIGA0UMx4mp8Dbl1T-k1cT9sTOGG4HBzuFwTHkIo1NKaPQnA9Jj8Dvyyn0UXzbMJNQJo8xzaEF7YJHaLy6GYzgQ==&ref=10962635",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s425-higher-2569-36-video_post",
-   "topic": "s425-higher",
-   "kind": "video_post",
-   "n": 36,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "ลดความเหลื่อมล้ำในการเข้าถึงอุดมศึกษา การเรียนรู้ตลอดชีวิต และกำลังคนด้าน STEM",
-   "page": "https://parliamentx.com/education/2569/s/v-higher-36.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=B0V6GpTI_QRv9KjkLtAHczusxpuhTtWWM2SNDdbkUY8hZM76LJI69IlHS6L58IJ5M5XyqmOjH_FBHx0ZfBd5DWnOVkxaJPfVtvIsqCZw1BXtQ0nrCPDIfU14qozZaeqliAow3k8o77e3IEB71iXtZy1ZdUubBsINFCczRA==&ref=10980837",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s425-higher-2569-36-post",
-   "topic": "s425-higher",
-   "kind": "post",
-   "n": 36,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "ลดความเหลื่อมล้ำในการเข้าถึงอุดมศึกษา การเรียนรู้ตลอดชีวิต และกำลังคนด้าน STEM",
-   "page": "https://parliamentx.com/education/2569/s/higher-36.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=B0V6GpTI_QRv9KjkLtAHczusxpuhTtWWM2SNDdbkUY8hZM76LJI69IlHS6L58IJ5M5XyqmOjH_FBHx0ZfBd5DWnOVkxaJPfVtvIsqCZw1BXtQ0nrCPDIfU14qozZaeqliAow3k8o77e3IEB71iXtZy1ZdUubBsINFCczRA==&ref=10980837",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s424-2569-27-video_post",
-   "topic": "s424",
-   "kind": "video_post",
-   "n": 27,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "สถานะการเงินโรงพยาบาลกระทรวงสาธารณสุข ปี 2566–2568",
-   "page": "https://parliamentx.com/health/2569/s/v-27.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CjLaTh6OHUoLDu6gSG1ZXwnZESSi3Bv-6ZeFt9X13KcPqYfsaWDfQ-FR9XaIgQnpJ4iFYWcmcqmj71CwEeN00I0JWysZiARE9VAWPlwLBNl1q-xrAU7t181ijy4h9XS46Z3P30aqt-7wU1pNJbCcl-zcGXk4GhMkYhROIA==&ref=10953392",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s424-2569-27-post",
-   "topic": "s424",
-   "kind": "post",
-   "n": 27,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "สถานะการเงินโรงพยาบาลกระทรวงสาธารณสุข ปี 2566–2568",
-   "page": "https://parliamentx.com/health/2569/s/27.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CjLaTh6OHUoLDu6gSG1ZXwnZESSi3Bv-6ZeFt9X13KcPqYfsaWDfQ-FR9XaIgQnpJ4iFYWcmcqmj71CwEeN00I0JWysZiARE9VAWPlwLBNl1q-xrAU7t181ijy4h9XS46Z3P30aqt-7wU1pNJbCcl-zcGXk4GhMkYhROIA==&ref=10953392",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s420-2569-46-video_post",
-   "topic": "s420",
-   "kind": "video_post",
-   "n": 46,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "โซลาร์รูฟท็อปภาคประชาชน และความคืบหน้าคณะอนุกรรมาธิการ 3 คณะ",
-   "page": "https://parliamentx.com/energy/2569/s/v-46.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yktfH3i9k5yAD-UuQx4nzAlJ6c4USIz1FG_8TEQpWBHGOk__wmC0tQXziKLAJNgZW7zsHyR503AHva-iWiPn4EHcPxscJfoW3-liiIY3q3fTzLg2EWhGyoEH10ArhBtSEt99l-WwtGbycEltJ6Y_odOhMcZ5m-iwvC7U9w==&ref=11130179",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s420-2569-46-post",
-   "topic": "s420",
-   "kind": "post",
-   "n": 46,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569 เวลา 13.00 น.",
-   "title": "โซลาร์รูฟท็อปภาคประชาชน และความคืบหน้าคณะอนุกรรมาธิการ 3 คณะ",
-   "page": "https://parliamentx.com/energy/2569/s/46.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yktfH3i9k5yAD-UuQx4nzAlJ6c4USIz1FG_8TEQpWBHGOk__wmC0tQXziKLAJNgZW7zsHyR503AHva-iWiPn4EHcPxscJfoW3-liiIY3q3fTzLg2EWhGyoEH10ArhBtSEt99l-WwtGbycEltJ6Y_odOhMcZ5m-iwvC7U9w==&ref=11130179",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s417-2569-36-video_post",
-   "topic": "s417",
-   "kind": "video_post",
-   "n": 36,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "ตั้งคณะอนุกรรมาธิการและที่ปรึกษาปีงบประมาณ 2570 และเรื่องร้องเรียนขุดหินในพังงา",
-   "page": "https://parliamentx.com/environment/2569/s/v-36.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=eRs_QrND9qEzRcHg_V0Xb6egyO-_bM06uuh3g7ImP1aJ4DvBUZSiaFrpqBA0xJ9YJ2y4o3j9IwT25dVXXr1OM9QvPuyziw-lGq_k9X7bXasmA4sfZTGql1zdK3f_V6Pdq36Mo5TRztX2DnXFkKwdzb9BAZFGiV30d6iTjA==&ref=10991151",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s417-2569-36-post",
-   "topic": "s417",
-   "kind": "post",
-   "n": 36,
-   "year": 2569,
-   "date_th": "อังคารที่ 6 ตุลาคม 2569",
-   "title": "ตั้งคณะอนุกรรมาธิการและที่ปรึกษาปีงบประมาณ 2570 และเรื่องร้องเรียนขุดหินในพังงา",
-   "page": "https://parliamentx.com/environment/2569/s/36.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=eRs_QrND9qEzRcHg_V0Xb6egyO-_bM06uuh3g7ImP1aJ4DvBUZSiaFrpqBA0xJ9YJ2y4o3j9IwT25dVXXr1OM9QvPuyziw-lGq_k9X7bXasmA4sfZTGql1zdK3f_V6Pdq36Mo5TRztX2DnXFkKwdzb9BAZFGiV30d6iTjA==&ref=10991151",
-   "published": "2026-10-06T00:00:00Z"
-  },
-  {
-   "id": "s428-2569-34-video_post",
-   "topic": "s428",
-   "kind": "video_post",
-   "n": 34,
-   "year": 2569,
-   "date_th": "จันทร์ที่ 5 ตุลาคม 2569 เวลา 15.00 น.",
-   "title": "เห็นชอบข้อสังเกตเพิ่มเติมท้ายรายงานความมั่นคงทางอาหาร และติดตามงานของคณะอนุกรรมาธิการ",
-   "page": "https://parliamentx.com/agriculture/2569/s/v-34.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n87HTAO-E3hrBf25ROsSbMgvMcAkUYydVsUx8kGoInLe6B70eLhHYvxdo3xexxl3yYpzdaiirK43pN-Dm6KNDDuUSrZrh9LuAMfEQVTkKaqRFrOHOSCek_Vk1jp9YqpkDBKsnHF6o7HBU-6CgJatX5MJHtg6bwDlIgzReg==&ref=11195042",
-   "published": "2026-11-22T23:36:23Z"
-  },
-  {
-   "id": "s428-2569-34-post",
-   "topic": "s428",
-   "kind": "post",
-   "n": 34,
-   "year": 2569,
-   "date_th": "จันทร์ที่ 5 ตุลาคม 2569 เวลา 15.00 น.",
-   "title": "เห็นชอบข้อสังเกตเพิ่มเติมท้ายรายงานความมั่นคงทางอาหาร และติดตามงานของคณะอนุกรรมาธิการ",
-   "page": "https://parliamentx.com/agriculture/2569/s/34.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n87HTAO-E3hrBf25ROsSbMgvMcAkUYydVsUx8kGoInLe6B70eLhHYvxdo3xexxl3yYpzdaiirK43pN-Dm6KNDDuUSrZrh9LuAMfEQVTkKaqRFrOHOSCek_Vk1jp9YqpkDBKsnHF6o7HBU-6CgJatX5MJHtg6bwDlIgzReg==&ref=11195042",
-   "published": "2026-11-17T14:51:24Z"
-  },
-  {
-   "id": "s414-dev-2569-12-video_post",
-   "topic": "s414-dev",
-   "kind": "video_post",
-   "n": 12,
-   "year": 2569,
-   "date_th": "ศุกร์ที่ 2 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "เห็นชอบจัดโครงการสัมมนาร่วมกับสถาบันพระปกเกล้า สำนักงาน ก.พ.ร. และกระทรวงมหาดไทย",
-   "page": "https://parliamentx.com/committee-archive-2569/s/v-dev-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=QCV6oeT04RGkR5XASxP7pALEgNwvD5zUbBNFUs3njffPa5NfNv-PHO2Wz7ORSunkpH44sx_LLi6CgGFW3BGFtd4E3s52mzsi1GXmfnnEJDtsghuvel0338oCF3VKSAnJHI6H7_Mu_h36Kfeu547ihtsv5wYVnxKD4fxrEw==&ref=10980755",
-   "published": "2026-11-11T19:21:52Z"
-  },
-  {
-   "id": "s414-dev-2569-12-post",
-   "topic": "s414-dev",
-   "kind": "post",
-   "n": 12,
-   "year": 2569,
-   "date_th": "ศุกร์ที่ 2 ตุลาคม 2569 เวลา 09.30 น.",
-   "title": "เห็นชอบจัดโครงการสัมมนาร่วมกับสถาบันพระปกเกล้า สำนักงาน ก.พ.ร. และกระทรวงมหาดไทย",
-   "page": "https://parliamentx.com/committee-archive-2569/s/dev-12.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=QCV6oeT04RGkR5XASxP7pALEgNwvD5zUbBNFUs3njffPa5NfNv-PHO2Wz7ORSunkpH44sx_LLi6CgGFW3BGFtd4E3s52mzsi1GXmfnnEJDtsghuvel0338oCF3VKSAnJHI6H7_Mu_h36Kfeu547ihtsv5wYVnxKD4fxrEw==&ref=10980755",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JxD6bXkZgSJbL6P_k1NstCg8mwPZZZGWq9Xr8SjFfpprjyr4Fs3FFnAQ0ppJOOlKE1e5veSV5Rs0Xj7HbPeRXA0qYuH0fmAuyYSb1L0_6LzOQ8FMUzn42ZdJ39du56T6vErH0jLjkn0Hx7IJNuXVZQTqt7EOse0r8Yhymg==&ref=11010964",
    "published": "2026-11-11T19:21:52Z"
   }
  ],

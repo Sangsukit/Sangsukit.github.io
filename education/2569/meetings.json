@@ -1,5 +1,64 @@
 [
  {
+  "n": 49,
+  "date": "2026-12-09",
+  "time": "10.30",
+  "room": "",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NOkTz5CXcc7G-20J-ADJKXVdXVffQE_457M-4h2s9uVkXDoHNMhJdg3frXj4vv_j2vqK7HmFwuBfBv_skTqOmNSU6MdiWvJMdqabsw5jJX25IeajtmXvuRd6r5K8YMQKV_fN65ofx2d9OghqRKpyHQkS76PjVCLB8keoTg==&ref=11315807"
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=VTlIQs4u_UDGh2yyqaI"
+   }
+  ],
+  "chair": "นายกมล รอดคล้าย",
+  "chair_role": "ประธานคณะกรรมาธิการ",
+  "upcoming": true,
+  "headline": "ประชุมออนไลน์: พิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ",
+  "summary": "การประชุมวันพุธที่ 9 ธันวาคม 2569 เวลา 10.30 น. เป็นการประชุมผ่านสื่ออิเล็กทรอนิกส์ (ออนไลน์) ทั้งหมด ไม่มีการประชุมที่ห้องประชุม ณ อาคารรัฐสภา วาระคือพิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "ผลการดำเนินงานของคณะอนุกรรมาธิการ",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "คณะอนุกรรมาธิการ",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "media": {
+   "video": {
+    "src": "/video-2/education/2569/media/v49pre.mp4",
+    "poster": "img/poster49pre.jpg",
+    "vtt": "media/v49pre.th.vtt",
+    "kind": "pre",
+    "label": "วิดีโอก่อนการประชุม",
+    "dur": "2:11",
+    "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+    "ck": "49p",
+    "size": 5248042
+   },
+   "videos": [
+    {
+     "src": "/video-2/education/2569/media/v49pre.mp4",
+     "poster": "img/poster49pre.jpg",
+     "vtt": "media/v49pre.th.vtt",
+     "kind": "pre",
+     "label": "วิดีโอก่อนการประชุม",
+     "dur": "2:11",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "49p",
+     "size": 5248042
+    }
+   ]
+  }
+ },
+ {
   "n": 48,
   "date": "2026-12-02",
   "time": "10.30",
@@ -7,18 +66,21 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=O57ecmPUtrVxZjxo36QWGXlx8Fru4XIZG_ucDcQaceI0Zq7j7c7UxhK4iRozh2AOwTbzEJDTTAZeiAoPJG8lMdqKR3lbDfmyzn387dP2EKYxcIiYub9sZTIKjwurrKF6vCR0GOEqj1L6x2wh_xjQj-0ZmvRyonuhS9lA-g==&ref=11254742"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N1mDmkdDQ_I_KIp5eHxnM4ezyKePK-2uzuQ4xgkLwNLT8eLUxEF5wXy3dtUzN6e1X-5P7uLDMVmpyIkkaH3i_kWKatbVmqEjoQZrsE8MSNf4WGSn9P-9OOgLG5pEmDAw7acKgrtxeXOJTdEPgj6--WhJYs74TG41-IUxSQ==&ref=11254742"
+   },
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ctCg4gKUoMUSUmHgNxiabXSXxvNvFkWRAOtRHDfNlwJwFG4bjcZ1_zR8MLgCwMDDUVLjYclIrKNBZh8sQ2eJm8CJAwbfkfX7gUvMBl8hvCncNIsoo5FsbVEQYxVRiFDSxdGIq6ksI6MIHqk_mPGi4umZ0t2MVI414cTiog==&ref=11324894"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=C5zpWX8kbi-Gm0IcgP8"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=4hU1sNOGdcpwGeSLmbM"
    }
   ],
   "chair": "นายกมล รอดคล้าย",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
   "headline": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
-  "summary": "การประชุมวันพุธที่ 2 ธันวาคม 2569 เวลา 10.30 น. ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา และผ่านสื่ออิเล็กทรอนิกส์ วาระคือพิจารณาศึกษาแนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิกองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) ต่อจากการประชุมครั้งก่อน โดยเชิญปลัดกระทรวงศึกษาธิการ และปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม หรือผู้แทน มาให้ข้อมูล และพิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "summary": "ตามหนังสือนัดประชุม วาระคือพิจารณาศึกษาแนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิกองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) ต่อจากการประชุมครั้งก่อน โดยเชิญปลัดกระทรวงศึกษาธิการ และปลัดกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม หรือผู้แทน มาให้ข้อมูล และพิจารณาผลการดำเนินงานของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
   "items": [
    [
     "แนวทางการเตรียมความพร้อมด้านการศึกษาของประเทศไทยสู่การเป็นสมาชิก OECD (กระทรวงศึกษาธิการ กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม)",
@@ -39,12 +101,6 @@
   "places": [
    "อาคารรัฐสภา"
   ],
-  "map": {
-   "n": "อาคารรัฐสภา (สัปปายะสภาสถาน)",
-   "a": "สัปปายะสภาสถาน 1111 ถนนสามเสน เขตดุสิต กรุงเทพมหานคร",
-   "q": "รัฐสภา สัปปายะสภาสถาน ถนนสามเสน กรุงเทพมหานคร",
-   "t": "ห้องประชุมกรรมาธิการ CA 426 ชั้น 4 อาคารรัฐสภา"
-  },
   "media": {
    "video": {
     "src": "/video-2/education/2569/media/v48pre.mp4",
@@ -70,7 +126,8 @@
      "size": 6246730
     }
    ]
-  }
+  },
+  "agenda_only": true
  },
  {
   "n": 47,

@@ -95,31 +95,47 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jyUJof-qyEVtHcWEQEg1-d-860I6Oy9r7q9ZHP4okITEMN41oHcExxZHoN0wmfVvqnWzt01djy46fqOl4NFioQB5REv4uRJTdrcLULDhlspYFZIdrZeqywV9PWBGuEVlWMYhCllyTD1Kt2q7eg__qhR0pwmu6KKJbz-04w==&ref=11225702",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ByZDjY8X01Y1v0nNlr__IIlwkxAi9d33kLqziesss_8pDZ3tFnf471aJ4lBQsDYanmRBrxTJn1wjQD-wswYSfuRA2NDOdcTJ_dVaaHksAlp50kmOZifLuODjYR8JcjiQ48MnwhJCtjryQIzztXoKlUvbJQGVSpbEF3hFUg==&ref=11225702",
     "size": 179531
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=y2pbT80OYmZyWQqsPWKEthAfWGHH9b0qbPaQpRTDTTS8VP02gWzgIggXriZRg1zmx7CrC8AwTnxbpwfuZquzy2STfpNZgOOfTHfq2MZ-FO71ABPVqqPCSkj3mFlibbkp8l-M-beDSnx67VrUxd411wzkicLpETWX5jShcg==&ref=11236468"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=M7X5MOLoF8wv0ce5_Mf2H2R_4PUGwgRfvRDlmr7get6LWLaVF2Q__emtDI5SFjQcffXE_T9QKMSP6YkkdmwnfCXpS0yyQz5vSIbgXmWu6nZLtQP709tH0D8Qxw5v2TkejpHr_Pr8gPyV_IS0nEoWb0pA--1oqOYtiGL9nQ==&ref=11236468"
+   },
+   {
+    "k": "summary",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4FDvIHkkTHng3RUN0XKnOb8HD8W3c_NCTYiwq0v6xnUGr0UToTRy2ZJgnTEgEBh53MCMWkToHLFqIldaBu1LU_saL8rbyEHMh-AkvFz7SKWnDPJzzpidEASVgHzmE2lKza8_LiGp29tlcg0CGw8ghN-rNS8bkbfOAVLP9g==&ref=11295422",
+    "size": 1674011
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=ECVaCSxkx4a5IWY7VpA"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=OB50eVdqPXx-IlXmQfk"
    }
   ],
   "media": {
    "video": {
-    "src": "/video-2/military/2569/media/v32pre.mp4",
-    "poster": "img/poster32pre.jpg",
-    "vtt": "media/v32pre.th.vtt",
-    "kind": "pre",
-    "label": "วิดีโอก่อนการประชุม",
-    "dur": "2:34",
+    "src": "/video-2/military/2569/media/v32.mp4",
+    "poster": "img/poster32.jpg",
+    "vtt": "media/v32.th.vtt",
+    "kind": "post",
+    "label": "วิดีโอสรุปผลการประชุม",
+    "dur": "5:22",
     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
-    "ck": "32p",
-    "size": 6388240
+    "ck": "32",
+    "size": 12498413
    },
    "videos": [
+    {
+     "src": "/video-2/military/2569/media/v32.mp4",
+     "poster": "img/poster32.jpg",
+     "vtt": "media/v32.th.vtt",
+     "kind": "post",
+     "label": "วิดีโอสรุปผลการประชุม",
+     "dur": "5:22",
+     "cc": "เสียงบรรยายภาษาไทย มีคำบรรยายภาษาอังกฤษในวิดีโอ",
+     "ck": "32",
+     "size": 12498413
+    },
     {
      "src": "/video-2/military/2569/media/v32pre.mp4",
      "poster": "img/poster32pre.jpg",
@@ -135,43 +151,82 @@
   },
   "chair": "นายสมบูรณ์ หนูนวล",
   "chair_role": "ประธานคณะกรรมาธิการ",
-  "upcoming": true,
-  "headline": "ประชุมด่วน: กรอบการศึกษาการแก้ไขปัญหาความไม่สงบชายแดนใต้แบบองค์รวม และติดตามงานคณะอนุกรรมาธิการ",
-  "summary": "การประชุม (นัดเป็นเรื่องด่วน) วันอังคารที่ 24 พฤศจิกายน 2569 เวลา 14.30 น. ห้องประชุม 301 ชั้น 3 (ฝั่งวุฒิสภา) อาคารรัฐสภา ตามหนังสือนัดประชุม วาระสำคัญคือกรอบแนวทางการพิจารณาศึกษาการแก้ไขปัญหาความไม่สงบในพื้นที่จังหวัดชายแดนภาคใต้ เพื่อยกระดับการพัฒนาคุณภาพในทุกมิติแบบองค์รวม นอกจากนี้มีการติดตามงานของคณะอนุกรรมาธิการ รายงานผลการศึกษาดูงานจังหวัดสงขลาและจังหวัดปัตตานี (30–31 ต.ค. 2569) ร่างรายงานสรุปผลการดำเนินงานประจำปีงบประมาณ 2569 และการแต่งตั้งที่ปรึกษากิตติมศักดิ์ ประจำปีงบประมาณ 2570 (เพิ่มเติม)",
+  "headline": "ส่งข้อเสนอเยียวยาผู้ได้รับผลกระทบชายแดนใต้ถึง ผอ.รมน. มอบศึกษาปัญหาชายแดนใต้แบบองค์รวมต่อ และเห็นชอบรายงานผลงานปี 2569",
+  "summary": "ที่ประชุมพิจารณากรอบการศึกษาการแก้ไขปัญหาความไม่สงบในจังหวัดชายแดนภาคใต้แบบองค์รวม โดยรับทราบผลการศึกษาเบื้องต้นของคณะอนุกรรมาธิการด้านกิจการทหาร และเห็นชอบส่งข้อเสนอแนวทางฟื้นฟู เยียวยา และสร้างสันติสุขแก่ผู้ได้รับผลกระทบ ให้ผู้อำนวยการรักษาความมั่นคงภายในราชอาณาจักร (ผอ.รมน.) พิจารณา รับทราบผลและยุติเรื่องข้อเสนอการสร้างรั้วชายแดนไทย–มาเลเซีย โดยมีข้อเสนอให้รัฐบาลเร่งก่อสร้างรั้วชายแดนถาวรตลอดแนวแม่น้ำโก-ลก รับทราบข้อเสนอแนะเรื่องกฎหมายด้านความมั่นคงในพื้นที่และเห็นควรยุติเรื่อง และมอบคณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวมรวบรวมข้อมูลให้ครบถ้วนเพื่อเสนอที่ประชุมต่อไป เช่น การเสนอญัตติหรือการจัดทำรายงาน นอกจากนี้ ที่ประชุมเห็นชอบในหลักการให้เชิญผู้บัญชาการทหารเรือมาร่วมประชุมเรื่องการจัดหาเรือฟริเกตของกองทัพเรือในเดือนธันวาคม 2569 รับทราบว่ารายงานเรื่องระบบบริหารจัดการด้านการรักษาความมั่นคงภายในของประเทศคาดว่าจะเข้าวาระการประชุมวุฒิสภาวันอังคารที่ 1 ธันวาคม 2569 รับทราบรายงานการศึกษาดูงานที่จังหวัดสงขลาและปัตตานี และที่กองบัญชาการกองทัพไทย เห็นชอบร่างรายงานสรุปผลการดำเนินงานประจำปีงบประมาณ 2569 เพื่อเสนอที่ประชุมวุฒิสภาทราบ และแต่งตั้งที่ปรึกษากิตติมศักดิ์เพิ่มเติม 3 คน",
   "items": [
    [
     "กรอบแนวทางการพิจารณาศึกษาการแก้ไขปัญหาความไม่สงบในจังหวัดชายแดนภาคใต้ เพื่อยกระดับการพัฒนาคุณภาพในทุกมิติแบบองค์รวม",
-    "วาระที่ 3.1",
+    "มอบคณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวมรวบรวมข้อมูลให้ครบถ้วน แล้วเสนอที่ประชุมพิจารณา เช่น เสนอญัตติหรือจัดทำรายงาน",
     "other"
    ],
    [
-    "ติดตามงาน รายงานผล และขออนุมัติการดำเนินงานของคณะอนุกรรมาธิการทั้ง 3 คณะ",
-    "วาระที่ 3.2",
+    "ข้อเสนอแนวทางฟื้นฟู เยียวยา และสร้างสันติสุขอย่างยั่งยืนแก่ผู้ได้รับผลกระทบจากสถานการณ์ในจังหวัดชายแดนภาคใต้ (คณะอนุกรรมาธิการด้านกิจการทหารศึกษาเบื้องต้น)",
+    "รับทราบ เห็นชอบส่งเรื่องให้ ผอ.รมน. พิจารณา",
+    "complaint"
+   ],
+   [
+    "ข้อเสนอการสร้างรั้วชายแดนไทย–มาเลเซีย",
+    "รับทราบผลและยุติเรื่อง โดยมีข้อเสนอให้รัฐบาลเร่งก่อสร้างรั้วชายแดนถาวรตลอดแนวแม่น้ำโก-ลก",
+    "complaint"
+   ],
+   [
+    "ข้อเสนอแนะเรื่องการแก้ไขกฎหมายด้านความมั่นคงในจังหวัดชายแดนภาคใต้ จากโครงการสมาชิกวุฒิสภาพบประชาชน กลุ่มภาคใต้ (ตอนล่าง)",
+    "รับทราบ เห็นควรยุติเรื่อง",
+    "complaint"
+   ],
+   [
+    "คณะอนุกรรมาธิการ: ดูงานจังหวัดลพบุรีและสระบุรี (25–26 พ.ย. 2569) เชิญกองกำลังเทพสตรีและกองบัญชาการป้องกันชายแดนจันทบุรีและตราดมาให้ข้อมูลเรื่องความมั่นคงชายแดน (25 พ.ย. 2569) และเชิญหน่วยงานด้านความมั่นคงและพลังงานเรื่องการเตรียมพร้อมรับมือภาวะสงครามขนาดใหญ่หรือวิกฤตการณ์ระดับโลก (2–3 ธ.ค. 2569)",
+    "รับทราบ",
     "sub"
    ],
    [
-    "รายงานผลการศึกษาดูงานเรื่องการฟื้นฟูเยียวยาในจังหวัดชายแดนภาคใต้ (สงขลา ปัตตานี 30–31 ต.ค. 2569)",
-    "วาระที่ 3.3",
+    "เชิญผู้บัญชาการทหารเรือมาร่วมประชุมเรื่องการจัดหาเรือฟริเกตของกองทัพเรือและระบบอาวุธประจำเรือ (ธ.ค. 2569)",
+    "เห็นชอบในหลักการ",
+    "sub"
+   ],
+   [
+    "คณะทำงานศึกษาการรักษาผลประโยชน์ของชาติทางอากาศและอวกาศ: เชิญผู้แทนกระทรวงกลาโหมและสำนักงานสภาความมั่นคงแห่งชาติ",
+    "เห็นควรเชิญมาประชุมในคณะอนุกรรมาธิการ",
+    "sub"
+   ],
+   [
+    "รายงานการศึกษายุทธศาสตร์การพัฒนาระบบบริหารจัดการด้านการรักษาความมั่นคงภายในของประเทศ (คาดว่าเข้าวาระการประชุมวุฒิสภา อังคารที่ 1 ธ.ค. 2569)",
+    "รับทราบ ขอให้กรรมาธิการร่วมเสนอรายงาน",
+    "sub"
+   ],
+   [
+    "รายงานผลการศึกษาดูงานเรื่องการฟื้นฟู เยียวยา และบรรเทาผลกระทบในจังหวัดชายแดนภาคใต้ (สงขลา ปัตตานี 30–31 ต.ค. 2569)",
+    "รับทราบและเห็นชอบ",
     "visit"
    ],
    [
-    "ร่างรายงานสรุปผลการดำเนินงานของคณะกรรมาธิการ ปีงบประมาณ 2569",
-    "วาระที่ 3.4",
+    "รายงานผลการศึกษาดูงานและหารือข้อราชการเรื่องการขับเคลื่อนนโยบายและแนวทางการปฏิบัติงานของกองทัพไทย ณ กองบัญชาการกองทัพไทย (18 พ.ย. 2569)",
+    "รับทราบ ให้กรรมาธิการเสนอความเห็นเพิ่มเติมในการประชุมครั้งถัดไป",
+    "visit"
+   ],
+   [
+    "ร่างรายงานสรุปผลการดำเนินงานของคณะกรรมาธิการ ปีงบประมาณ 2569 (ต.ค. 2568–ก.ย. 2569)",
+    "เห็นชอบ เสนอที่ประชุมวุฒิสภาเพื่อทราบ",
     "other"
    ],
    [
-    "แต่งตั้งที่ปรึกษากิตติมศักดิ์คณะกรรมาธิการ ปีงบประมาณ 2570 (เพิ่มเติม)",
-    "วาระที่ 3.5",
+    "แต่งตั้งที่ปรึกษากิตติมศักดิ์คณะกรรมาธิการ ปีงบประมาณ 2570 (เพิ่มเติม) 3 คน",
+    "เห็นชอบ",
     "appoint"
    ]
   ],
   "tags": [
    "ชายแดนใต้",
-   "ความมั่นคงแบบองค์รวม",
-   "รายงานประจำปี",
-   "วาระการประชุม"
+   "รั้วชายแดน",
+   "เรือฟริเกต",
+   "รายงานประจำปี"
   ],
-  "places": []
+  "places": [
+   "สงขลา",
+   "ปัตตานี",
+   "ลพบุรี",
+   "สระบุรี"
+  ]
  },
  {
   "n": 31,
@@ -295,21 +350,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1_vjYN6OtVAERM3QcJtexjt2z-Kieed0cJ9CWyyAAYzQkhvabm3R0lKmRy363nd6TzEsvPJrgCZa0MMwJpiuE_1O_IVZEQGqI0w1pq9y_d3PKrsO683sy9FnQj5aqyUWxjmct2o7eLTaNwHxjy78ubqH6zB68MPeNCOTtQ==&ref=11127956",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=WOYSoF3eWdOAjCgCazrDQpVLvGNaYGamDFRpjo1JV35IPsKYXiaW--QUB9La_-j1tVeVYOwYfj8ntte3EaYAw0XUIjvve2qLJ-CsKdgW4u3FXTuxc_I7FS3YURt-Y522cIWRQcKsaG_dcumQ2PsygOngydJ6bXwtTgOrAw==&ref=11127956",
     "size": 130675
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=GgvNe65rz4sw8mToL_v7YJ8ClA-vUAK4-B1hgBV9mkXKKYhWbF0sKaK8v-cph_Jh4x6RFpZ4n8-A48WfgQ4n8s42oEjiyPrwI9DoKBHEVVvsyJSHk7kqngS65hCUB-ZnvCDbHkQmDvAuk75BrXDesqgJsjgyGmtc0fJtZg==&ref=11156088"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=3Mgy1P2_wtYI4O1ZH8LfZ8PmzWFxc1kRc5vyeCWEhbw48Q03zKVBrVpXjnTv7cSDdPH8O9gQuukd7cnkjXNQN6U-2NxjLVKVj8x2NKgeTBXSyU8Sn3JMGIyXkFfdo-BBZy2Zd_I_Yf7DlJEitVfRY8ej_LzhTaa9af9hJA==&ref=11156088"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=DEuOJTcgGXGNRwkIL2ZaYjhl7nSC9Gtd1tNDZUFSjdJoKM9KF3XWNj4zsILIBtbm0xNxj1HSC2x2EZrrs0RttY4I6oC-uTUFJ0gFvWN7EHp1fMpOWJjpgjJc623qMfxITSaXUfmdRoUroG7VAeWnOWBmmKoGSlHmxS6yUA==&ref=11244991",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=YUvzq7riH94dAju1jRjHxWgCdH3JMq38QQV2U0nqOM0CbxwQ-6hHjGO1CYBgP5HVtoii9EqdvZUOmFald6BRKnCEs0I-IljiLwF83sm8-VDIAbMj1ui0gKED4ZZb7QCZ2HyJT31dk-EQ23Mlj_g-xKqJgrTss1GaXPsgEA==&ref=11244991",
     "size": 1205235
    },
    {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=G0DsSX9c6GKANN2Lu0JpVHuzKZljJ8vBFtoPDhG3u4j-kLEmEBk_1ljKNPhhknUMKYMF30iqGuIU4lwEngnWFXUZtUthyUHLEcdj28DMNF0YRXsANNfEWKbwmD0nRBVtIgBdqlQIUOOm6JjAYohV-ydrpnhDzG8tQDgQMw==&ref=11295402"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=kLKnuIxCl1Y3P96PCC8"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=UaQLnD-kMtaT1cJa4UU"
    }
   ],
   "media": {
@@ -502,21 +561,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=L5zYbaqco9ZZTsQViQIWG1kVj2KxdR16QpdAwGzCm9CVqyF9uOJW-POiQUq0fAK_GiUyVkx0EV7mh5oMnfJrlgFINoP1WNyn1ly4J6XlGy2pkTuj8B5raJOeTBp6YCBWOp2eKki5lFW2yV7yJJ6yN7rsn7vuF6CtNR_5hw==&ref=11041389",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=VbJorJZSc0UbDcarTUJBZXjwpZqinxCC0LTr1JucqtlxZuoBVa47B3H3teaDGMFUk08u35RM8IYUyej2l6D60vSizC9HmotvLg0jBlJNJyNx55IoWWywiwEoO6PJ22CZmbG93WehTKWHCgVxfA48njca3Jloj-1Qoy9_sw==&ref=11041389",
     "size": 249448
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ae52-LGqhmfhjEv3rKvEPmo86nxrUJwpm-RB77nma9_69wTbF-Nt9vp2pZFOy9eBkTIUY9ZtrQ5vfAweHz8Xu53KQisnxzjB9fAoUo5C_mMpTDYk3Jq2tLsCZsoltq5NG_qPWYmbRk426dTMZ_sXMwO_Zz42zU_IUB1pRQ==&ref=11060371"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=cRXrd5wDdT4HUgSn1t1He0zkKy1sCF9IL6kMvgE448fTDvE_hYfsKAt7kPJbVF4qp_A5vgM3UKFvD5j_NjqLTBylhWSXDRCEFqD-5i0y2tHjYCKuMA2BQJndsUlCgyeBCcPtz6PkTgglQcOE6vp07TW8MqdqAFgbXc1t5A==&ref=11060371"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=pAhuvRBVfy6tiAex3B687Pohbrw5LeAR1GH3jKXFGpkAFNfRpqQnCL9JNQAqux3uXZw-boyr_O_933O_XdbRM7iC1D3vUHF5MnFf1OxfzkjfyhhOxkx5_sMw_2lQPKa7pHd8InPTofdSdlZ1T-MvCZJ7FXzq9VwRMt18uQ==&ref=11078825",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=SlW17zwuR5al0uHOBjE6SxZTzZe0haGAJra9Tg_bzg6JmlRw01-Uoga_m3hxWc0c2JwSVK3qRNz-zZJa8Cp5xAfGPudxm-g3vl_M4EFgx75zCkcF3E3HvoR9w2dT5Jh7BCVET_TYJRB9C1_yhg176lN7oTbcmEPhd42cUw==&ref=11078825",
     "size": 1196459
    },
    {
+    "k": "minutes",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=Qm_FMNtMtgHC-gryvRrJqxfjgShh9ApXO8S4NP1veGWCDmXa8ZaoI-GvTxhbjYjKBNLWqeahgOeeQX8u0ntJjmy7RM7B1LQACssHLgB3wRhb6YHkccZRz82Siu_NBsFNJITqdFhIbhbRmOLlbNVVTmFeRhneqnaecBiyug==&ref=11315560"
+   },
+   {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=1lk5nIJH1ljJxC4acWM"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=AWzvso72IVWjiH68zy0"
    }
   ],
   "media": {
@@ -592,25 +655,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nYg5QDGccD9yqX1lEMinCMhEpShBhQztZw8er71xgzP1YbYk3CEsf-8txi2oRzMO8281EIzGaB2yhDXsJBnJ2A05ve1PeNHFC0lofyMLbgBbNySIbwYkl_TMlHGKgH-cELlIelz1Aal0ltCzYCaJ_BuYtHz9VCWKyZfFPQ==&ref=11000325",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=hVmfx2UgvVVu5kv2SyhdW0HYMDLt1fGcX1rWMOuPm8azQdtJnRyRfJzGOEDJk7B1S7r-y8Yhum3Z7HlE6FlPA19XUmk8TZzbAL9S1Hpfje7fEAZkv1rhqF9RM7LHRC2jWw3qIOoxYC7kjAiKjnjWwcCdG1kATNGUh8gFsw==&ref=11000325",
     "size": 198829
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=5fwxK1gVMKx23yOnoBtj3np1FDlUt9chevBhyENbNB2lWgJbuuCYaX64TC4oNZ3VSwmXD__en4YCQpn4lqmHBlJTbPW2MriM_9aKOCcKceFVG3JGu9oCqDzBFjPRanwhmxi7NXoG6DV1in3LyQ0BY928VZ041XgKHEVxSg==&ref=11001761"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=CVHvKUvmLt7fuANQsbO2mcHq-56wH5RZTTtFrlg-PXQNOWJ3LSgkdMztXPlPtPgOLUxYjNLSQjPcn_FylsyLySUVpkii389Nvjkfhe0EA9Yhz8-NluaLUWS0Dc50Hw3S2dZ2TOR-mR4YLSqvL_kE1qoLjBcz2xfCZhx9yA==&ref=11001761"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=a8ANZ_hUYGt-chz7FIasSzTP6p9qxrpYXSa0Liv8ZDXAWOISMIE7h5MucwOXRN-hOgS_vGRQECns_5RBWIEI8Zv14ntu1h5gjKXaf7tcbnG47-eL2D4J4llFzlPg3s3-Tgt9quAWhVckkq7LE78zwPD-BVpgk-6o2Bp71g==&ref=11059404",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=0vy4WtyVrjulD66WD19N-bL3Yp8Gp_Namq7M6CZcDUFX0V93mkslw-j3BhSNvgBG_QoBPXoA9IQP64UiXJU5bMdB52tjCUTENLeKcx6e9vHuDHBYjMZFUiAOPP3q9JM4eEWb038PuR76ZpuCzbiQ08sm-q1Ri3U5UjZoag==&ref=11059404",
     "size": 1563725
    },
    {
     "k": "minutes",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=jFAyYOqMNQulvkbdZx2-2_Sajzy6U_UlhzQ4QjDQLuLTkF0aocplnVkgzeLhJIG2mxipFtJQwRTjBgMHskW4uFu5P4XzGy8LwDJyzNaie_Ql-gk_eGqVWfwk2mBjzE2YFufjy2ERyEdHIwo-TpkBHvIvRvFwQAVtYooMNA==&ref=11108505"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=TRfLnV_nJM10cdOuIEksxSuTWzW8sE097L-Bb78kl4zs4mn0bTtXHKV68pGFo7ipiW-kom2S1b3ehkzPDf__DSiO0gzUXZSIdPZlXPnjylZ7YPGLfWUXpRq6uGh7aynZWDoA2Wwc10SIKuUtoKxo8wXvv3-fk3IIb4MQng==&ref=11294933"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=Zaix4goWkdB_ZDlehqg"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=FznF_dadnjj1hiaf_p4"
    }
   ],
   "media": {
@@ -691,25 +754,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=tIIXUivUfxxI84lDG4j1ZvwfIidmHBWTAamjH9HWUciQLUFR5OtLFuqAokwBxyxkxc4AnqB3QZ40cA4pHsTqixQFdf7--hctJxCZwIJYqx5-IVS7US_f6IO2iDiTszb7K22GaWF5SLILGogCds219nRgLCJOjNu5HtFpsw==&ref=10962097",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dau5Cl0ZUgTD89kR7onSqKhCrEdMywAIFPQ7DjWhe2Qf4fGdONh6QqEkLQAS1Oz-l1Shp-jhyJ8MOFlDp2_WaOU8yvcJC-OTTIBHU6cnbTANtYP9wzUx1Bfsyfo0jqwIL83tWP04KNeDxVSaGkrfHyv35bVJInPYfxTwMw==&ref=10962097",
     "size": 204257
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=LyrqUwGhAzHziBz0AV9TYOyXE80W0Effv40Dcv1JekY4IkIPmhI5yYHE-v8jGVV0Cd7I_zBgPJ9Ew2ad56i_cYA71xTUR_H7rGQ7WAsf-uuST0If3n0mxweE_L38TLuXVk_nLC6UfkyjHY5ektUPU2Cp23TdtNVLjpc8PQ==&ref=10962203"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=NowtqxiDv647MSVOLZdRNfiYEnfT-G3khjZhWfNE4vfEsvJFatk3xDvB8ZCa9REF3tfRjEjKX7MkP7Zq63G2CoJlTL8PUUc_hBJh4F6k5D0hpDon2ux38t05Ge8iltqxHRD1lj2T0sTcvRwobhA8PcRJH6SNpYk3zzCZiw==&ref=10962203"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=p4tLzqTL-cVELMrtCkLKe94DNVeaFgH5gj06naphqLG958KpjMKjfk8N7bRXQJ_FSn38jCxtuVNOjl7R8BNDmdN9GvWSryeGssNMpgHc5LyWaVOP2mVlgkhFdvYyzVG6rZhqWU90WK5lXs39e3vnL2nqqLofbPgfnkI0iA==&ref=11010964",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=JxD6bXkZgSJbL6P_k1NstCg8mwPZZZGWq9Xr8SjFfpprjyr4Fs3FFnAQ0ppJOOlKE1e5veSV5Rs0Xj7HbPeRXA0qYuH0fmAuyYSb1L0_6LzOQ8FMUzn42ZdJ39du56T6vErH0jLjkn0Hx7IJNuXVZQTqt7EOse0r8Yhymg==&ref=11010964",
     "size": 903066
    },
    {
     "k": "minutes",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=U5_e80S-WxkmrI4VrK0BEAPsMBxbVSQWp4kgl1Mg5XmncH80cZ14kRXcvkRF4d-yUSuBCv9-uCpAofHmtfv4drqez0elkjjG5C0tkRtARjrlzrXibafZARcYZ5dFlmXvHLzR7PLSQROJRfkQRxIYPsZ0YxKTI0Lue9rqMw==&ref=11031725"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=vUqxHhPJ0-kqJfvhGlMleh7zj7rdE3Rx5A9GZek2HsGKkkki1mPx0P5SHDJ8L5t2ORDu0eBqCYVMBWHJzfF2Hiw2VsWBxl96oGmld5KvSysAg-TUhdlOYAeat6Vb9elAgrm8kAvqjnIdp9OwftSmAVUvWZSG1zIl8uZ2ug==&ref=11294897"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=yKmbeCbtcKTkjrD9PS0"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=AnnJFGN_X9duZUNuu_s"
    }
   ],
   "media": {
@@ -859,25 +922,25 @@
   "docs": [
    {
     "k": "notice",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zPw6aqZX-GJj5PQzHc4RLvM_E7ZAQuosfYQOAZbAfYjiPFog8Omf-rlo3025iks_kjzljGcfPxRgePRtq2ovx0CXujgkSo50b_DRXHJhpecZxrFQuSDLaKKuSXB-x1jYsMiXQt7zlgAzPAanEB6E3dBjp8PKoxGuCAb8jQ==&ref=10756874",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=lo-9bcf5q2q-VJ8-gYykpxladIn8KuKtr_E5irmfvUsuAss6ZNMNjD-nnkD34amQQqP1GQ-kNnolTL2poGNnQHcL0H05QClT1psj0RfDuLgKVnabOq0rAbnkf3K7KV8etXkeBU2ZCEBdyNZzXW2i58oCgx9-ZAd47I1Jlg==&ref=10756874",
     "size": 166934
    },
    {
     "k": "doc",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=h6000CSqigzpov8M-1iRh0FlEAPxwFPdb9QgKMXaD-Xq9m3CcY3y4-1g5xY0UpFKjDSfkVatW1M7KtL2YIbk36I0lnpxSlqWeQMdbXF7ddwslR5XSYh3NgfzdgVHcT0f9FMbbCeJ7IiNfzbVPn87FNMwMaoNyFGfT0S7Lw==&ref=10767066"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=wDqIIqzvqWo66ijNMwFd-tGTgdofoLvA7a8ibjcI1PgY61z6tXoaXnyPBNJh1PcskrQJosmssBJsGRcGmwexkxLvg9xnwMdXfpyEWp_kE13GBh2KykIxCfT1cJMNmMxAos1jSZ6rydHVs7hpy_PeM1W2vhr3oAVH3ANM2Q==&ref=10767066"
    },
    {
     "k": "summary",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=_xxBTqLZim-RzzPWM5_yqF0vnFISMksT59AcnN5ktsZ8Gi832TIxqZlfJNQxHQqDEKGmhWauZ52Ue9Jr2f7JLHsmqcbYhW0Kf53cHToW-RF3dWb9jzpzNjta5CKVbtMRCD8j8J-aqeHnQjZB2UMmLOSyv3kEZW7SRaH8Vw==&ref=10806376",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=ra5RS0A1e8A-WG_VpwljSo7axV2p-iVaztmX_lIutCUYdczm1lv5I-7AT6AIWgtGo9wBjnqCqPy6hRhK1gIEwolTfErSl_6C_l17J6WDnjmRIJImfplPRuNNaz64CRwzozyvRlOa68YbU92IzSbIXsD0KvJALd9sYww1qg==&ref=10806376",
     "size": 1151315
    },
    {
     "k": "minutes",
-    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=7XofX4MWJN09P60y3lOjndQydOAJu_YjUdCSuNWnrmVn_rYHv5tohKrhzdiaD14nBVw1L3Huubh2e5aCGllHz8I3iZBhXIDH1NC6oppQ4UfIM5dDd_jFkXfrXDosESomidOM-JXDbJjZi3rN7a-45FkhXh6GKsUVkHerEQ==&ref=11010914"
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=U0fniR3t80HIT6PwC6PM9ps3sKZlSJY0ZhTJhiBmsSNPL7HGHUIVQWKYWxNuh0OhdZHJFidaYs38cfuKe2AItQZDxmK1NaMKcTHPk8zZ1oYtyBva6l1Jjj4whKadSMWtWxpQQLpXqFxkTw5rQxR5tqyVb54YqwKKjwyXrA==&ref=11295376"
    },
    {
     "k": "agenda",
-    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=n_STGmkFpNH_0LOq60I"
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=RWKSMe4nWU-fbAGPxYI"
    }
   ],
   "media": {},

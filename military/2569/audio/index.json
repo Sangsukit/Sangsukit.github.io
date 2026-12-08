@@ -4,76 +4,95 @@
   "h": "496b4f44",
   "d": 201.8,
   "v": "Nook",
-  "at": "2026-11-24"
+  "at": "2026-11-24",
+  "u": "/video-3/military/2569/audio/index-29-496b4f44.mp3"
  },
  "sub-cyber#24": {
   "f": "audio/sub-cyber-24-49f025d6.mp3",
   "h": "49f025d6",
   "d": 109.1,
   "v": "Nook",
-  "at": "2026-11-12"
+  "at": "2026-11-12",
+  "u": "/video-3/military/2569/audio/sub-cyber-24-49f025d6.mp3"
  },
  "sub-holistic#19": {
   "f": "audio/sub-holistic-19-e0788b79.mp3",
   "h": "e0788b79",
   "d": 73.5,
   "v": "Nook",
-  "at": "2026-11-11"
+  "at": "2026-11-11",
+  "u": "/video-3/military/2569/audio/sub-holistic-19-e0788b79.mp3"
  },
  "sub-holistic#20": {
   "f": "audio/sub-holistic-20-2d656a18.mp3",
   "h": "2d656a18",
   "d": 90.0,
   "v": "Nook",
-  "at": "2026-11-13"
+  "at": "2026-11-13",
+  "u": "/video-3/military/2569/audio/sub-holistic-20-2d656a18.mp3"
  },
  "sub-military#30": {
   "f": "audio/sub-military-30-c480386f.mp3",
   "h": "c480386f",
   "d": 120.5,
   "v": "Nook",
-  "at": "2026-11-11"
+  "at": "2026-11-11",
+  "u": "/video-3/military/2569/audio/sub-military-30-c480386f.mp3"
  },
  "sub-cyber#25": {
   "f": "audio/sub-cyber-25-7c0e3e79.mp3",
   "h": "7c0e3e79",
   "d": 144.2,
   "v": "Nook",
-  "at": "2026-11-13"
+  "at": "2026-11-13",
+  "u": "/video-3/military/2569/audio/sub-cyber-25-7c0e3e79.mp3"
  },
  "sub-military#32": {
   "f": "audio/sub-military-32-6b2bf7a5.mp3",
   "h": "6b2bf7a5",
   "d": 171.1,
   "v": "Nook",
-  "at": "2026-11-12"
+  "at": "2026-11-12",
+  "u": "/video-3/military/2569/audio/sub-military-32-6b2bf7a5.mp3"
  },
  "sub-cyber#26": {
   "f": "audio/sub-cyber-26-2fba6f06.mp3",
   "h": "2fba6f06",
   "d": 118.8,
   "v": "Nook",
-  "at": "2026-11-13"
+  "at": "2026-11-13",
+  "u": "/video-3/military/2569/audio/sub-cyber-26-2fba6f06.mp3"
  },
  "index#31": {
   "f": "audio/index-31-c7c96605.mp3",
   "h": "c7c96605",
   "d": 243.0,
   "v": "Nook",
-  "at": "2026-11-24"
+  "at": "2026-11-24",
+  "u": "/video-3/military/2569/audio/index-31-c7c96605.mp3"
  },
  "sub-holistic#21": {
   "f": "audio/sub-holistic-21-730a26a3.mp3",
   "h": "730a26a3",
   "d": 97.8,
   "v": "Nook",
-  "at": "2026-11-13"
+  "at": "2026-11-13",
+  "u": "/video-3/military/2569/audio/sub-holistic-21-730a26a3.mp3"
  },
  "index#30": {
   "f": "audio/index-30-d34fe375.mp3",
   "h": "d34fe375",
   "d": 194.9,
   "v": "Nook",
-  "at": "2026-11-24"
+  "at": "2026-11-24",
+  "u": "/video-3/military/2569/audio/index-30-d34fe375.mp3"
+ },
+ "index#32": {
+  "f": "audio/index-32-37e6fe7d.mp3",
+  "h": "37e6fe7d",
+  "d": 383.7,
+  "v": "Nook",
+  "at": "2026-12-06",
+  "u": "/video-3/military/2569/audio/index-32-37e6fe7d.mp3"
  }
 }
