@@ -1,97 +1,109 @@
 {
- "updated": "2026-12-08T04:29:41Z",
+ "updated": "2026-12-09T05:55:57Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
   {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
+   "id": "livestock",
+   "th": "ปศุสัตว์และประมง",
+   "en": "Livestock and fisheries",
+   "icon": "cs-agri",
    "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
+    "src": "hot/img/livestock",
+    "credit": "Love Krittaya",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "alt_th": "วัวกินหญ้าในทุ่งนา",
+    "alt_en": "A cow grazing in a rice field"
    },
-   "outlets": 1,
-   "count": 2,
+   "outlets": 2,
+   "count": 3,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
+    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
+    "en": "Subcommittee on Livestock and Fisheries Standards",
+    "url": "agriculture/2569/sub-livestock.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
    },
    "meeting": {
-    "n": 23,
-    "date": "2026-12-02",
-    "url": "military/2569/sub-holistic.html#read-23"
+    "n": 7,
+    "date": "2026-07-15",
+    "url": "agriculture/2569/sub-livestock.html#read-7"
    },
    "items": [
     {
-     "title": "นายกฯ เปิดทำเนียบฯ ต้อนรับนายกฯ มาเลเซีย หารือความร่วมมือชายแดน-เศรษฐกิจ-พลังงาน",
-     "url": "https://www.matichon.co.th/politics/news_6006404",
+     "title": "ราคาหมูหน้าฟาร์มขยับขึ้น 2 บาท โรงเชือดเร่งสต๊อกรับปีใหม่ คาดผลผลิตสุกรโลกปี’70 ลดลง",
+     "url": "https://www.prachachat.net/economic/news-2108882",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T03:23:34Z"
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-09T04:52:20Z"
     },
     {
-     "title": "นายกฯ มาเลเซียเยือนไทย วันนอร์ เชื่อราบรื่น แนะนำผู้อำนวยความสะดวกชายแดนใต้ จ่อเจรจารอบใหม่ต้น ม.ค.",
-     "url": "https://www.matichon.co.th/politics/news_6006383",
+     "title": "15 ค่ายแห่ร่วมคึกคัก รถเก่าแลกใหม่-จยย.อีวี ‘อนุทิน’ถก’อันวาร์’บูมศก. เชื่อม’ระบบราง’2ประเทศ มาเลย์เคาะนำเข้ากุ้งไทย",
+     "url": "https://www.matichon.co.th/economy/news_6007443",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-08T03:11:04Z"
+     "date": "2026-12-08T23:00:36Z"
+    },
+    {
+     "title": "สุริยะ เผยข่าวดี มาเลเซียยอมในหลักการเปิดนำเข้ากุ้งจากไทยแล้ว เตรียมเร่งสรุปรายละเอียดทางปฏิบัติโดยเร็ว",
+     "url": "https://www.matichon.co.th/economy/news_6006909",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T08:25:14Z"
     }
    ]
   },
   {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
+   "id": "crops",
+   "th": "ราคาพืชผลและเกษตรกร",
+   "en": "Crop prices and farmers",
+   "icon": "cs-agri",
    "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
+    "src": "hot/img/crops",
+    "credit": "松岡明芳",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
+    "alt_th": "สวนยางพาราเรียงเป็นแถว",
+    "alt_en": "Rows of rubber trees in a plantation"
    },
    "outlets": 1,
-   "count": 1,
+   "count": 2,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
    },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
+   "parent": null,
    "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
+    "n": 41,
+    "date": "2026-11-30",
+    "url": "agriculture/2569/#read-41"
    },
    "items": [
     {
-     "title": "นพดล เตือน เมื่อผู้โจมตีทางไซเบอร์ ใช้ซูเปอร์อินเทลลิเจนซ์โจมตี แต่ภาครัฐตอบโต้ด้วยความเร็วแบบราชการ",
-     "url": "https://www.matichon.co.th/article/news_6006444",
+     "title": "กรมวิชาการเกษตรลุยตรวจโรงงานปุ๋ยนครปฐม สกัดใช้กากอุตสาหกรรมผิดมาตรฐาน",
+     "url": "https://www.dailynews.co.th/news/6425226/",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T03:46:12Z"
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-09T05:39:54Z"
+    },
+    {
+     "title": "ออกมาตรการเร่งด่วน เยียวยาเกษตรกรผู้เพาะเลี้ยงสัตว์น้ำภาคตะวันออก",
+     "url": "https://www.dailynews.co.th/news/6424510/",
+     "lang": "th",
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-09T05:34:00Z"
     }
    ]
   },
@@ -128,50 +140,54 @@
    },
    "items": [
     {
-     "title": "คปภ. จัดระเบียบขายประกันภัย ดัน e-Payment สกัดสวมสิทธิ ดีเดย์ 1 ม.ค. 70",
-     "url": "https://www.prachachat.net/finance/news-2108038",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-08T02:24:58Z"
+     "title": "Bangkok, 24 provinces warned of storms and heavy wind",
+     "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-12-09T03:44:00Z"
     }
    ]
   },
   {
-   "id": "rice",
-   "th": "ข้าวและชาวนา",
-   "en": "Rice and rice farmers",
-   "icon": "cs-agri",
+   "id": "civilservice",
+   "th": "ระบบราชการและข้าราชการ",
+   "en": "Government services and civil servants",
+   "icon": "cs-admin",
    "photo": {
-    "src": "hot/img/rice",
-    "credit": "Eerin25",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
-    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
-    "alt_en": "Green rice paddies with a bamboo walkway"
+    "src": "hot/img/civilservice",
+    "credit": "Per Meistrup",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
+    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
+    "alt_en": "Aerial view of Bangkok"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
+    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
+    "en": "Subcommittee on Public Administration and Civil Service Development",
+    "url": "committee-archive-2569/sub-dev.html"
    },
-   "parent": null,
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
    "meeting": {
-    "n": 36,
-    "date": "2026-10-26",
-    "url": "agriculture/2569/#read-36"
+    "n": 18,
+    "date": "2026-12-02",
+    "url": "committee-archive-2569/sub-dev.html#read-18"
    },
    "items": [
     {
-     "title": "สนค. แนะปรับแผนรายกลุ่ม ตามราคาข้าว รับนโยบาย New Rice Economy",
-     "url": "https://www.matichon.co.th/economy/news_6003798",
+     "title": "น็อนแบงก์ชง ธปท.รวมใบอนุญาต คุมเพดานดอกเบี้ยบีบกู้ไม่ผ่านพุ่ง",
+     "url": "https://www.prachachat.net/no1/news-2108632",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-05T06:40:01Z"
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-09T02:09:00Z"
     }
    ]
   }
