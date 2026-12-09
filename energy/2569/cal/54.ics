@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:energy-2569-m54@sangsukit.github.io
-DTSTAMP:20261206T202635Z
-DTSTART:20261215T080000Z
-DTEND:20261215T110000Z
+DTSTAMP:20261209T062113Z
+DTSTART:20261215T030000Z
+DTEND:20261215T060000Z
 SUMMARY:ประชุม กมธ.การพลังงาน ว
  ุฒิสภา ครั้งที่ 54/2569
 LOCATION:ห้องประชุมกรรมาธิการ CA 
- 427 ชั้น 4 อาคารรัฐสภา (สัปปาย
+ 327 ชั้น 3 อาคารรัฐสภา (สัปปาย
  ะสภาสถาน 1111 ถนนสามเสน เขตด
  ุสิต กรุงเทพมหานคร)
 DESCRIPTION:นัดประชุมตามหนังสือน
