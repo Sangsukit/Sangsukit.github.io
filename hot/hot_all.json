@@ -1,63 +1,121 @@
 {
- "updated": "2026-12-09T05:55:57Z",
+ "updated": "2026-12-09T21:22:54Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
   {
-   "id": "livestock",
-   "th": "ปศุสัตว์และประมง",
-   "en": "Livestock and fisheries",
-   "icon": "cs-agri",
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
    "photo": {
-    "src": "hot/img/livestock",
-    "credit": "Love Krittaya",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "alt_th": "วัวกินหญ้าในทุ่งนา",
-    "alt_en": "A cow grazing in a rice field"
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 3,
+   "count": 3,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 12,
+    "date": "2026-11-26",
+    "url": "committee-archive-2569/sub-disaster.html#read-12"
+   },
+   "items": [
+    {
+     "title": "คปภ. ดันประกันหลักสิบรับปีใหม่ คุ้มครองอุบัติเหตุ-ไฟไหม้-โจรกรรม",
+     "url": "https://www.prachachat.net/finance/news-2109067",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-09T09:22:43Z"
+    },
+    {
+     "title": "คปภ. เปิดเวทีสัมมนาวิชาการ International Insurance Symposium 2026 ชี้ 4 ความเสี่ยงโลก เปิดโอกาสประกันภัยไทยแข่งขันในอาเซียน",
+     "url": "https://www.matichon.co.th/economy/news_6008178",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-09T04:36:46Z"
+    },
+    {
+     "title": "Bangkok, 24 provinces warned of storms and heavy wind",
+     "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-12-09T03:44:00Z"
+    }
+   ]
+  },
+  {
+   "id": "wage",
+   "th": "ค่าแรงและการคุ้มครองแรงงาน",
+   "en": "Wages and worker protection",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/wage",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "lic": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice,_Poland.jpg",
+    "alt_th": "สายการผลิตในโรงงาน",
+    "alt_en": "A factory production line"
    },
    "outlets": 2,
    "count": 3,
    "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
-    "en": "Subcommittee on Livestock and Fisheries Standards",
-    "url": "agriculture/2569/sub-livestock.html"
+    "th": "คณะอนุกรรมาธิการด้านการสวัสดิการและคุ้มครองแรงงาน",
+    "en": "Subcommittee on Labour Welfare and Protection",
+    "url": "labour/2569/sub-welfare.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
    },
    "meeting": {
-    "n": 7,
-    "date": "2026-07-15",
-    "url": "agriculture/2569/sub-livestock.html#read-7"
+    "n": 25,
+    "date": "2026-11-18",
+    "url": "labour/2569/sub-welfare.html#read-25"
    },
    "items": [
     {
-     "title": "ราคาหมูหน้าฟาร์มขยับขึ้น 2 บาท โรงเชือดเร่งสต๊อกรับปีใหม่ คาดผลผลิตสุกรโลกปี’70 ลดลง",
-     "url": "https://www.prachachat.net/economic/news-2108882",
+     "title": "‘ไรเดอร์อินชัวร์รันส์’ เปิดตัว HERO Rider นวัตกรรมประกันภัยประชาชนพึ่งได้",
+     "url": "https://www.dailynews.co.th/news/6427253/",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-09T04:52:20Z"
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-09T17:22:30Z"
     },
     {
-     "title": "15 ค่ายแห่ร่วมคึกคัก รถเก่าแลกใหม่-จยย.อีวี ‘อนุทิน’ถก’อันวาร์’บูมศก. เชื่อม’ระบบราง’2ประเทศ มาเลย์เคาะนำเข้ากุ้งไทย",
-     "url": "https://www.matichon.co.th/economy/news_6007443",
+     "title": "รวบไรเดอร์หื่น พาผู้โดยสารเมาปักหมุดผิด เข้าโรงแรมขืนใจ",
+     "url": "https://www.matichon.co.th/local/crime/news_6008897",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-08T23:00:36Z"
+     "date": "2026-12-09T13:13:07Z"
     },
     {
-     "title": "สุริยะ เผยข่าวดี มาเลเซียยอมในหลักการเปิดนำเข้ากุ้งจากไทยแล้ว เตรียมเร่งสรุปรายละเอียดทางปฏิบัติโดยเร็ว",
-     "url": "https://www.matichon.co.th/economy/news_6006909",
+     "title": "ไรเดอร์ อินชัวร์รันส์ เปิดตัว HERO Rider นวัตกรรมประกันภัย ตั้งเป้าปี 2570 รายได้โต 120 ล้าน",
+     "url": "https://www.matichon.co.th/economy/news_6008934",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-08T08:25:14Z"
+     "date": "2026-12-09T11:50:07Z"
     }
    ]
   },
@@ -90,104 +148,196 @@
    },
    "items": [
     {
-     "title": "กรมวิชาการเกษตรลุยตรวจโรงงานปุ๋ยนครปฐม สกัดใช้กากอุตสาหกรรมผิดมาตรฐาน",
-     "url": "https://www.dailynews.co.th/news/6425226/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-09T05:39:54Z"
-    },
-    {
-     "title": "ออกมาตรการเร่งด่วน เยียวยาเกษตรกรผู้เพาะเลี้ยงสัตว์น้ำภาคตะวันออก",
-     "url": "https://www.dailynews.co.th/news/6424510/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-09T05:34:00Z"
-    }
-   ]
-  },
-  {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": {
-    "n": 12,
-    "date": "2026-11-26",
-    "url": "committee-archive-2569/sub-disaster.html#read-12"
-   },
-   "items": [
-    {
-     "title": "Bangkok, 24 provinces warned of storms and heavy wind",
-     "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
-     "lang": "en",
-     "outlet_th": "บางกอกโพสต์",
-     "outlet_en": "Bangkok Post",
-     "date": "2026-12-09T03:44:00Z"
-    }
-   ]
-  },
-  {
-   "id": "civilservice",
-   "th": "ระบบราชการและข้าราชการ",
-   "en": "Government services and civil servants",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/civilservice",
-    "credit": "Per Meistrup",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
-    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
-    "alt_en": "Aerial view of Bangkok"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
-    "en": "Subcommittee on Public Administration and Civil Service Development",
-    "url": "committee-archive-2569/sub-dev.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": {
-    "n": 18,
-    "date": "2026-12-02",
-    "url": "committee-archive-2569/sub-dev.html#read-18"
-   },
-   "items": [
-    {
-     "title": "น็อนแบงก์ชง ธปท.รวมใบอนุญาต คุมเพดานดอกเบี้ยบีบกู้ไม่ผ่านพุ่ง",
-     "url": "https://www.prachachat.net/no1/news-2108632",
+     "title": "เปิด 5 ข้อเท็จจริงน้ำมัน B20 ลดต้นทุนเกษตรกร ลุ้นเพิ่มรายได้ชาวสวนปาล์ม 3.6 หมื่นล้านต่อปี",
+     "url": "https://www.prachachat.net/economic/news-2109043",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-09T02:09:00Z"
+     "date": "2026-12-09T09:30:19Z"
+    },
+    {
+     "title": "ลำไยไทยเจอด่านหินจีน พลิกตรวจ SO₂ ทั้งผล เจรจาคืนเกณฑ์เดิมยังไม่สำเร็จ",
+     "url": "https://www.prachachat.net/economic/news-2109022",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-09T08:54:14Z"
+    }
+   ]
+  },
+  {
+   "id": "livestock",
+   "th": "ปศุสัตว์และประมง",
+   "en": "Livestock and fisheries",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/livestock",
+    "credit": "Love Krittaya",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "alt_th": "วัวกินหญ้าในทุ่งนา",
+    "alt_en": "A cow grazing in a rice field"
+   },
+   "outlets": 1,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
+    "en": "Subcommittee on Livestock and Fisheries Standards",
+    "url": "agriculture/2569/sub-livestock.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 7,
+    "date": "2026-07-15",
+    "url": "agriculture/2569/sub-livestock.html#read-7"
+   },
+   "items": [
+    {
+     "title": "15 ค่ายแห่ร่วมคึกคัก รถเก่าแลกใหม่-จยย.อีวี ‘อนุทิน’ถก’อันวาร์’บูมศก. เชื่อม’ระบบราง’2ประเทศ มาเลย์เคาะนำเข้ากุ้งไทย",
+     "url": "https://www.matichon.co.th/economy/news_6007443",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T23:00:36Z"
+    },
+    {
+     "title": "สุริยะ เผยข่าวดี มาเลเซียยอมในหลักการเปิดนำเข้ากุ้งจากไทยแล้ว เตรียมเร่งสรุปรายละเอียดทางปฏิบัติโดยเร็ว",
+     "url": "https://www.matichon.co.th/economy/news_6006909",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-08T08:25:14Z"
+    }
+   ]
+  },
+  {
+   "id": "armed",
+   "th": "กองทัพและกิจการทหาร",
+   "en": "Armed forces and military affairs",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/armed",
+    "credit": "Mobius1TH",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
+    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
+    "alt_en": "A Thai air force helicopter on the apron"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
+    "en": "Subcommittee on Military Affairs",
+    "url": "military/2569/sub-military.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 33,
+    "date": "2026-12-02",
+    "url": "military/2569/sub-military.html#read-33"
+   },
+   "items": [
+    {
+     "title": "ทบ.ต้อนรับผู้ช่วยทูตฝ่ายทหารสิงคโปร์ ย้ำมิตรภาพสองกองทัพ",
+     "url": "https://www.matichon.co.th/local/news_6008893",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-09T12:54:46Z"
+    }
+   ]
+  },
+  {
+   "id": "socialsec",
+   "th": "ประกันสังคม",
+   "en": "Social security",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/socialsec",
+    "credit": "SquidHomme",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
+    "alt_th": "ป้ายกระทรวงแรงงาน",
+    "alt_en": "The Ministry of Labour sign"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
+    "en": "Subcommittee on Social Security",
+    "url": "labour/2569/sub-socialsec.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "labour/2569/sub-socialsec.html#read-20"
+   },
+   "items": [
+    {
+     "title": "เท้ง ปัดตอบแทน ประกันสังคมก้าวหน้า ปมเมินรับนโยบาย ป้อง สก.ส้ม กดบัตรแทนต้องดูเจตนา",
+     "url": "https://www.matichon.co.th/politics/news_6008694",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-09T10:50:40Z"
+    }
+   ]
+  },
+  {
+   "id": "drought",
+   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
+   "en": "Drought and water for farms",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/drought",
+    "credit": "NASA image created by Jesse Allen",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
+    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
+    "alt_en": "Satellite image of drought in Southeast Asia"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
+    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
+    "url": "agriculture/2569/sub-water.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 21,
+    "date": "2026-11-24",
+    "url": "agriculture/2569/sub-water.html#read-21"
+   },
+   "items": [
+    {
+     "title": "ฝนหลวงกางแผนปี’70 ดีเดย์ ก.พ. เปิดปฏิบัติการรับมือภัยแล้ง เติมน้ำเขื่อน-ลดฝุ่น PM 2.5",
+     "url": "https://www.prachachat.net/economic/news-2109019",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-09T08:46:50Z"
     }
    ]
   }
