@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "s423-welfare-2569-26-pre",
+   "topic": "s423-welfare",
+   "kind": "pre",
+   "n": 26,
+   "year": 2569,
+   "date_th": "พุธที่ 23 ธันวาคม 2569 เวลา 09.00 น.",
+   "title": "ร่างกฎหมายคุ้มครองผู้รับงานไปทำที่บ้าน: รับฟังข้อมูลจากนักวิชาการ ผู้ประกอบการ และกลุ่มผู้รับงานไปทำที่บ้าน",
+   "page": "https://parliamentx.com/labour/2569/s/welfare-26.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=4RONGACy0WpN4YIXOL3h0bH6GrsNAPlvfzJ7pfSvhZrCadbSaoEbCqmVA0yCVpZBqf-p7yQ4qbbUqy68AP2UGPz8IobOubyrl-u02_chshRIvQw3A3Dn_bu_duwjEE_TwkZG9dIlgJiuiKh2wib_yNZWdJKxvX744zPCOw==&ref=11338252",
+   "published": "2026-12-08T12:59:34Z"
+  },
+  {
+   "id": "s427-children-2569-27-pre",
+   "topic": "s427-children",
+   "kind": "pre",
+   "n": 27,
+   "year": 2569,
+   "date_th": "อังคารที่ 22 ธันวาคม 2569 เวลา 09.00 น.",
+   "title": "นัดประชุมครั้งที่ 27 (เปลี่ยนวันเป็นวันอังคารที่ 22 ธันวาคม)",
+   "page": "https://parliamentx.com/social/2569/s/children-27.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yqTmrK2wFRXKkF1DbF9kQX9eUSDBjYcHyq6Y5TbqMmW7_6GUdgr9vVJOS2FKjIvzQ1QXjATR6CqAURgeaARMeN3NGMWGYksNlYY9efTG7zrTylNkqSzVlf-pl4UZrlpFPRgk3XTfrio-Xips9AuZqaAZevP0JMha60oLtA==&ref=11338250",
+   "published": "2026-12-08T12:42:00Z"
+  },
+  {
    "id": "s427-2569-39-pre",
    "topic": "s427",
    "kind": "pre",
@@ -109,6 +133,18 @@
    "published": "2026-12-06T20:21:58Z"
   },
   {
+   "id": "s425-higher-2569-43-pre",
+   "topic": "s425-higher",
+   "kind": "pre",
+   "n": 43,
+   "year": 2569,
+   "date_th": "จันทร์ที่ 14 ธันวาคม 2569 เวลา 13.30 น.",
+   "title": "นัดประชุม: แนวนโยบายการอุดมศึกษารองรับจำนวนเด็กเกิดน้อยลงและนักศึกษาที่ออกจากระบบ",
+   "page": "https://parliamentx.com/education/2569/s/higher-43.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=yBoGcGaSJoR07kVGdF7iabKIh2GTfE7yuLOBPtbr5bL2SVDBsL8CHw28ySgL1NucX_xojujLeliI0pAJ7tWTl6rFIKkctuvhw_9ltbl9SYBk7PNbzBy3n2n-J9MBV1yC0ddTuwd2lyhzxZp4RPacSs61XUsL-pbmh2vVLQ==&ref=11337735",
+   "published": "2026-12-08T12:42:00Z"
+  },
+  {
    "id": "s424-hospfin-2569-12-pre",
    "topic": "s424-hospfin",
    "kind": "pre",
@@ -119,6 +155,18 @@
    "page": "https://parliamentx.com/health/2569/s/hospfin-12.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=qn31SZIUDy9vOKFDccPHEAb0_XaA8yqLZqL4G8FDgN3GrOcBntEWUptw9e513ZV5EPAkYihS7GfUHDREp9gDdlZiDe8tzbExe-EP0CavmuVcvEkEtyjB9bd7in3B4mCKrpx-T-VAm1XdgjvksdEWVX3U2lCSWaPJtiyIQw==&ref=11337151",
    "published": "2026-12-08T06:37:40Z"
+  },
+  {
+   "id": "s421-isantransit-2569-6-pre",
+   "topic": "s421-isantransit",
+   "kind": "pre",
+   "n": 6,
+   "year": 2569,
+   "date_th": "จันทร์ที่ 14 ธันวาคม 2569 เวลา 14.00 น.",
+   "title": "รูปแบบธุรกิจ ต้นทุน และรายได้ของการเดินรถโดยสารสาธารณะ",
+   "page": "https://parliamentx.com/transport/2569/s/isantransit-6.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=EUl1suhlNsADwt8Hpy06jglyOrenLEsg8-mN-X9B-1YwKlD9Rv1oVj8EOyab_asrfOYROOcHIqlCz1M5p_EoyaYLoMDx9jJvKqcnrkE3GcjnZCMb0lDJCj6813bussZ5JWhIuHTt4nO1DLIvxYjc71QIZQhaKepUK8p2Ww==&ref=11337885",
+   "published": "2026-12-08T12:42:00Z"
   },
   {
    "id": "s427-elderly-2569-27-video_pre",
@@ -295,7 +343,7 @@
    "n": 36,
    "year": 2569,
    "date_th": "อังคารที่ 8 ธันวาคม 2569 เวลา 10.00 น.",
-   "title": "ติดตามความคืบหน้าของคณะอนุกรรมาธิการ และพิจารณาเรื่องร้องเรียนเกี่ยวกับระบบการรับรองอาหารฮาลาล โดยเชิญผู้ร้องเรียนมาให้ข้อมูล",
+   "title": "ผลการเสวนาด้านเซมิคอนดักเตอร์ การศึกษาดูงานเขตเศรษฐกิจพิเศษจังหวัดกาญจนบุรี และการเตรียมสัมมนา “SME Connect 2027”",
    "page": "https://parliamentx.com/commerce/2569/s/v-36-pre.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j79r5z0nFru3J_p6IDGwfrjhrc-gTtVe0NEzx-Y1mMn2Lx0j4kDjQsJV5TpcgfiLa2DeaUyd59n6ny3fEUCgZK-TVXmFwBut21NLnYR-5tMi-x5os6jydDLvT7fHwGRn32hgTEJXNe8QTu1J_Wt7BEGHiBKbWbCRKXBXPg==&ref=11293497",
    "published": "2026-12-01T06:13:20Z"
@@ -307,10 +355,22 @@
    "n": 36,
    "year": 2569,
    "date_th": "อังคารที่ 8 ธันวาคม 2569 เวลา 10.00 น.",
-   "title": "ติดตามความคืบหน้าของคณะอนุกรรมาธิการ และพิจารณาเรื่องร้องเรียนเกี่ยวกับระบบการรับรองอาหารฮาลาล โดยเชิญผู้ร้องเรียนมาให้ข้อมูล",
+   "title": "ผลการเสวนาด้านเซมิคอนดักเตอร์ การศึกษาดูงานเขตเศรษฐกิจพิเศษจังหวัดกาญจนบุรี และการเตรียมสัมมนา “SME Connect 2027”",
    "page": "https://parliamentx.com/commerce/2569/s/36.html",
    "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=j79r5z0nFru3J_p6IDGwfrjhrc-gTtVe0NEzx-Y1mMn2Lx0j4kDjQsJV5TpcgfiLa2DeaUyd59n6ny3fEUCgZK-TVXmFwBut21NLnYR-5tMi-x5os6jydDLvT7fHwGRn32hgTEJXNe8QTu1J_Wt7BEGHiBKbWbCRKXBXPg==&ref=11293497",
    "published": "2026-12-01T06:13:20Z"
+  },
+  {
+   "id": "s426-2569-36-post",
+   "topic": "s426",
+   "kind": "post",
+   "n": 36,
+   "year": 2569,
+   "date_th": "อังคารที่ 8 ธันวาคม 2569 เวลา 10.00 น.",
+   "title": "ผลการเสวนาด้านเซมิคอนดักเตอร์ การศึกษาดูงานเขตเศรษฐกิจพิเศษจังหวัดกาญจนบุรี และการเตรียมสัมมนา “SME Connect 2027”",
+   "page": "https://parliamentx.com/commerce/2569/s/36.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=3o63bOt3zqAHdnrkvYsxFigrzBiDCQqBw4-TWjry31jfKw0Q2_nfQOAXoE7XSf35I_Ebd8GlDCJoPsyArnVwPCt6HQMtJfrEwkWKWKS4-L2wiSDYFlvHIk1kNVd-83IdvBAciTYUgs9X49Bo-PNOsYGXciB-uGfQIxsQqg==&ref=11338246",
+   "published": "2026-12-08T12:24:16Z"
   },
   {
    "id": "s423-2569-32-video_pre",
@@ -583,9 +643,9 @@
    "n": 48,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 10.30 น.",
-   "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
+   "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: ข้อมูลจากกระทรวงศึกษาธิการ และรายงานผลกระทบของ AI ต่ออุดมศึกษา",
    "page": "https://parliamentx.com/education/2569/s/v-48-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N1mDmkdDQ_I_KIp5eHxnM4ezyKePK-2uzuQ4xgkLwNLT8eLUxEF5wXy3dtUzN6e1X-5P7uLDMVmpyIkkaH3i_kWKatbVmqEjoQZrsE8MSNf4WGSn9P-9OOgLG5pEmDAw7acKgrtxeXOJTdEPgj6--WhJYs74TG41-IUxSQ==&ref=11254742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xkmbqK16IB5M16QpQOv-Oas2DX1wyQsGRclkj33OiFUO7CwgopD1tBFW8vl8UdFpGSqKFPuGDgAt-KI-IJHDm_OIYH0pr2_7ae9MspQdkvX_v9rB6CPIH7cQF9AcSMLQARe7f6WP5Sg0oTrXBl8DGU7u-2Vn9J1yaExOAA==&ref=11254742",
    "published": "2026-11-29T22:48:44Z"
   },
   {
@@ -595,10 +655,22 @@
    "n": 48,
    "year": 2569,
    "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 10.30 น.",
-   "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: รับฟังกระทรวงศึกษาธิการและกระทรวง อว.",
+   "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: ข้อมูลจากกระทรวงศึกษาธิการ และรายงานผลกระทบของ AI ต่ออุดมศึกษา",
    "page": "https://parliamentx.com/education/2569/s/48.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=N1mDmkdDQ_I_KIp5eHxnM4ezyKePK-2uzuQ4xgkLwNLT8eLUxEF5wXy3dtUzN6e1X-5P7uLDMVmpyIkkaH3i_kWKatbVmqEjoQZrsE8MSNf4WGSn9P-9OOgLG5pEmDAw7acKgrtxeXOJTdEPgj6--WhJYs74TG41-IUxSQ==&ref=11254742",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=xkmbqK16IB5M16QpQOv-Oas2DX1wyQsGRclkj33OiFUO7CwgopD1tBFW8vl8UdFpGSqKFPuGDgAt-KI-IJHDm_OIYH0pr2_7ae9MspQdkvX_v9rB6CPIH7cQF9AcSMLQARe7f6WP5Sg0oTrXBl8DGU7u-2Vn9J1yaExOAA==&ref=11254742",
    "published": "2026-11-29T22:48:44Z"
+  },
+  {
+   "id": "s425-2569-48-post",
+   "topic": "s425",
+   "kind": "post",
+   "n": 48,
+   "year": 2569,
+   "date_th": "พุธที่ 2 ธันวาคม 2569 เวลา 10.30 น.",
+   "title": "เตรียมความพร้อมด้านการศึกษาสู่ OECD: ข้อมูลจากกระทรวงศึกษาธิการ และรายงานผลกระทบของ AI ต่ออุดมศึกษา",
+   "page": "https://parliamentx.com/education/2569/s/48.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=nEoF4NfVyNDFKpOGAoaJ8c0BdYJYTdMKIsICWAH6i5cXH4ZrkE-WHBwqzCpk_dIKfnc0Z49zxrK313VUD7_ssGXN3ro0dntPVoxJ4RZuPOHDnzlc_DW15o-KYIjjdhztaf3C-9k_dIPuqCJmYU2_VrZpZlba-UjuuxdgVQ==&ref=11339160",
+   "published": "2026-12-08T12:42:00Z"
   },
   {
    "id": "s414-dev-2569-18-video_pre",
@@ -873,7 +945,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "พิจารณารายงานการศึกษา 2 ฉบับ: กลุ่มชาติพันธุ์ และเด็กเกิดน้อย",
    "page": "https://parliamentx.com/social/2569/s/v-37-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=f78phRtY6TF-W_G3RTWHPrvsbNFyK2c1476rVXB6cWsfje0O8xFtcpoU2HlCIWd3APIACvlfilJ_pQjJ8OpVOCpOeV0rhXxcSDUYmNIqFzb6Zod4xOpmUhyHjfIKLWd8RZ50OF_3npQ2Wy9zPg8GppZVp3hIqiuU3nntjg==&ref=11225916",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zQgq8ybF9yaGInrEHu5hucKR3NgNzKnoLpMUehv8rUtQhAcbWUTxCO0iU2B5H-zyuJcKeXb2QVXouuSSj1vG3ToOKyKQjhW6L0gVJpOHPvmFvr53WZlK5kL5pa3M3Y-hhWAmcxfR2AXv8XuXQmsT-asGEgDlJCpJSdTfMw==&ref=11225916",
    "published": "2026-11-22T23:36:23Z"
   },
   {
@@ -885,7 +957,7 @@
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "พิจารณารายงานการศึกษา 2 ฉบับ: กลุ่มชาติพันธุ์ และเด็กเกิดน้อย",
    "page": "https://parliamentx.com/social/2569/s/37.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=f78phRtY6TF-W_G3RTWHPrvsbNFyK2c1476rVXB6cWsfje0O8xFtcpoU2HlCIWd3APIACvlfilJ_pQjJ8OpVOCpOeV0rhXxcSDUYmNIqFzb6Zod4xOpmUhyHjfIKLWd8RZ50OF_3npQ2Wy9zPg8GppZVp3hIqiuU3nntjg==&ref=11225916",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=zQgq8ybF9yaGInrEHu5hucKR3NgNzKnoLpMUehv8rUtQhAcbWUTxCO0iU2B5H-zyuJcKeXb2QVXouuSSj1vG3ToOKyKQjhW6L0gVJpOHPvmFvr53WZlK5kL5pa3M3Y-hhWAmcxfR2AXv8XuXQmsT-asGEgDlJCpJSdTfMw==&ref=11225916",
    "published": "2026-11-22T20:46:32Z"
   },
   {
@@ -931,9 +1003,9 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "การลักลอบทิ้งกากของเสียอุตสาหกรรม และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย",
+   "title": "ร่างรายงานเรื่องการลักลอบทิ้งกากอุตสาหกรรมและนำเข้าขยะโดยผิดกฎหมาย และเตรียมศึกษาดูงานมลพิษในแม่น้ำ",
    "page": "https://parliamentx.com/environment/2569/s/v-water-5-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dC-SQYNoqSjPiebJZvx51jR5WMtDYm4gXs8TRCO5cITTOzeTxzuO5tfSeF6hU7Nmi90VptRaFooPzJJn5AGxNhOCeYZwmJjc-ynePYUPI5dX9wWOATsyZeQmTE5Ho6YbdPVvGQktnCPHxT7Oh7fypH3BGhx2htHFccCsZA==&ref=11236547",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1cEPIJHJvxhMhp9r7oSTXulPfLwJmu6wJSFU2AUJFeoyVLWiC8bSqAurwikaK2xXZeSzWGAARlNqthHIk9Wgf5Z7KIxWL8vXxeFQeT4rtrgzj-WFfJgGR82vnjDToEV1TV6__yzBTKfJJt4GNdMC_m3ms-YNo1jjci3m9A==&ref=11236547",
    "published": "2026-11-24T06:24:16Z"
   },
   {
@@ -943,10 +1015,22 @@
    "n": 5,
    "year": 2569,
    "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
-   "title": "การลักลอบทิ้งกากของเสียอุตสาหกรรม และการนำเข้าขยะพลาสติกและขยะอิเล็กทรอนิกส์โดยผิดกฎหมาย",
+   "title": "ร่างรายงานเรื่องการลักลอบทิ้งกากอุตสาหกรรมและนำเข้าขยะโดยผิดกฎหมาย และเตรียมศึกษาดูงานมลพิษในแม่น้ำ",
    "page": "https://parliamentx.com/environment/2569/s/water-5.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=dC-SQYNoqSjPiebJZvx51jR5WMtDYm4gXs8TRCO5cITTOzeTxzuO5tfSeF6hU7Nmi90VptRaFooPzJJn5AGxNhOCeYZwmJjc-ynePYUPI5dX9wWOATsyZeQmTE5Ho6YbdPVvGQktnCPHxT7Oh7fypH3BGhx2htHFccCsZA==&ref=11236547",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=1cEPIJHJvxhMhp9r7oSTXulPfLwJmu6wJSFU2AUJFeoyVLWiC8bSqAurwikaK2xXZeSzWGAARlNqthHIk9Wgf5Z7KIxWL8vXxeFQeT4rtrgzj-WFfJgGR82vnjDToEV1TV6__yzBTKfJJt4GNdMC_m3ms-YNo1jjci3m9A==&ref=11236547",
    "published": "2026-11-24T06:24:16Z"
+  },
+  {
+   "id": "s417-water-2569-5-post",
+   "topic": "s417-water",
+   "kind": "post",
+   "n": 5,
+   "year": 2569,
+   "date_th": "พฤหัสบดีที่ 26 พฤศจิกายน 2569 เวลา 09.30 น.",
+   "title": "ร่างรายงานเรื่องการลักลอบทิ้งกากอุตสาหกรรมและนำเข้าขยะโดยผิดกฎหมาย และเตรียมศึกษาดูงานมลพิษในแม่น้ำ",
+   "page": "https://parliamentx.com/environment/2569/s/water-5.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=9bbGZWyQkIRGGPdPbNypAsroMTIJ0b3CNV5Zi3OrhXxnd-E38MQ9L8f-dChkCeZLvbv9pQ92F4aHv-76dsumc7wpiUdwY_yygWfItG48YpOJU50c1qMgRQvP5XuSc71YbHlMaZUowI9MVcju96YmwI12suSeQGj6jQbuIQ==&ref=11338093",
+   "published": "2026-12-08T12:42:00Z"
   },
   {
    "id": "s414-disaster-2569-12-video_pre",
@@ -1567,9 +1651,9 @@
    "n": 26,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 13.30 น.",
-   "title": "รับมือเด็กเกิดน้อย: รับฟังข้อมูลจากหน่วยงานด้านการศึกษา",
+   "title": "รับมือเด็กเกิดน้อย: เด็กยากจน เด็กนอกระบบการศึกษา และโรงเรียนขนาดเล็ก",
    "page": "https://parliamentx.com/social/2569/s/v-children-26-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=K3euluuzPG__Y9Y0U0PPbcG622c-9ymTtQ4-P_YnepmUrZ4OOGQOxwGxsMab6-_mzlWYMCdrNYsN9akflXZ546Mzfl1zS5ap0Du3J8_4AKwyfMpPovY5oL0zNpQYD-Sd8NOof7jbj_-3oMbLZ5bUPsVH3wguOiT-NGMCAQ==&ref=11194733",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=IRJkrqjkBlRgf1JqUlo-OMHBS4D_SVkT8dfvXc39nMfTHKbeJITVE-feYRDGz_ieAmJYet0FYKXAeACyNXFcP-CArW_Vq7El9jeYo6WH_PHs_6LAZdb3YjNPIm6lCEzgRl1aQmgVpYHlyuSsf3TaeKeIm2v_zEpJWpH1ZQ==&ref=11194733",
    "published": "2026-11-17T08:37:10Z"
   },
   {
@@ -1579,10 +1663,22 @@
    "n": 26,
    "year": 2569,
    "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 13.30 น.",
-   "title": "รับมือเด็กเกิดน้อย: รับฟังข้อมูลจากหน่วยงานด้านการศึกษา",
+   "title": "รับมือเด็กเกิดน้อย: เด็กยากจน เด็กนอกระบบการศึกษา และโรงเรียนขนาดเล็ก",
    "page": "https://parliamentx.com/social/2569/s/children-26.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=K3euluuzPG__Y9Y0U0PPbcG622c-9ymTtQ4-P_YnepmUrZ4OOGQOxwGxsMab6-_mzlWYMCdrNYsN9akflXZ546Mzfl1zS5ap0Du3J8_4AKwyfMpPovY5oL0zNpQYD-Sd8NOof7jbj_-3oMbLZ5bUPsVH3wguOiT-NGMCAQ==&ref=11194733",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=IRJkrqjkBlRgf1JqUlo-OMHBS4D_SVkT8dfvXc39nMfTHKbeJITVE-feYRDGz_ieAmJYet0FYKXAeACyNXFcP-CArW_Vq7El9jeYo6WH_PHs_6LAZdb3YjNPIm6lCEzgRl1aQmgVpYHlyuSsf3TaeKeIm2v_zEpJWpH1ZQ==&ref=11194733",
    "published": "2026-11-17T08:33:43Z"
+  },
+  {
+   "id": "s427-children-2569-26-post",
+   "topic": "s427-children",
+   "kind": "post",
+   "n": 26,
+   "year": 2569,
+   "date_th": "อังคารที่ 24 พฤศจิกายน 2569 เวลา 13.30 น.",
+   "title": "รับมือเด็กเกิดน้อย: เด็กยากจน เด็กนอกระบบการศึกษา และโรงเรียนขนาดเล็ก",
+   "page": "https://parliamentx.com/social/2569/s/children-26.html",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=gArcqs5NwmmKmrNes3PjU4ZuFIJkvtOn4q3AH8m7G7KhDSpVXTCc_KoCta3bnyXWr4PdoNMNkXGe09c0aTJEQcJS3d-WJspSx_Ev60GRI_PI0SpeonZw5ZsaK9i6GBHrwQ4NwWMEMtneuzN7jOFLvd4M9-KpjohYts-puw==&ref=11337779",
+   "published": "2026-12-08T12:42:00Z"
   },
   {
    "id": "s426-smegov-2569-18-video_pre",
@@ -1893,7 +1989,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "สรุปการสัมมนาโครงสร้างประชากร และเตรียมลงพื้นที่เชียงใหม่–ลำปาง",
    "page": "https://parliamentx.com/social/2569/s/v-36-pre.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n1jHs9CBBa4SplyrLoL-QZZbZMc8T-VLCfwt1gOyx5adQiZtmWCHjgyUEx3YjXROFuR6YueCISmB5odCIlNFLEYam_2dYj_cCGHEl3pFW2ByFn3seDLWTNciSrE9J6Pr82FIaL0Hfg_m-XW_K9rAEtZUXXISCTuad5ab5A==&ref=11127498",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=X4k1XeaZzCC82zRPYQRtc5jJoZ5m80dYbVh4OWvzARpuMGf9dgUwR2hU688BJ40RxsskYk_u0zV4qRaF5oLZah0cxpiFjQAof9N_zvO45U0IEGd0OiQ6UQFnwzD9d1QJ4SgdzLHUA-r9h0or6oSC4q8isFxyuHJA7jouBg==&ref=11127498",
    "published": "2026-11-13T17:29:52Z"
   },
   {
@@ -1905,7 +2001,7 @@
    "date_th": "พฤหัสบดีที่ 19 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "สรุปการสัมมนาโครงสร้างประชากร และเตรียมลงพื้นที่เชียงใหม่–ลำปาง",
    "page": "https://parliamentx.com/social/2569/s/36.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=n1jHs9CBBa4SplyrLoL-QZZbZMc8T-VLCfwt1gOyx5adQiZtmWCHjgyUEx3YjXROFuR6YueCISmB5odCIlNFLEYam_2dYj_cCGHEl3pFW2ByFn3seDLWTNciSrE9J6Pr82FIaL0Hfg_m-XW_K9rAEtZUXXISCTuad5ab5A==&ref=11127498",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=X4k1XeaZzCC82zRPYQRtc5jJoZ5m80dYbVh4OWvzARpuMGf9dgUwR2hU688BJ40RxsskYk_u0zV4qRaF5oLZah0cxpiFjQAof9N_zvO45U0IEGd0OiQ6UQFnwzD9d1QJ4SgdzLHUA-r9h0or6oSC4q8isFxyuHJA7jouBg==&ref=11127498",
    "published": "2026-11-13T15:59:54Z"
   },
   {
@@ -4077,7 +4173,7 @@
    "date_th": "พฤหัสบดีที่ 5 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "เตรียมลงพื้นที่เชียงใหม่–ลำปาง สัมมนาโครงสร้างประชากร และศึกษาร่างกฎหมายคุ้มครองผู้รับงานไปทำที่บ้าน",
    "page": "https://parliamentx.com/social/2569/s/v-35.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=RmF2v_pN7FBFDv8eqp8rnmGmRwrdM01p-1IEyEk9SEi3s-RXtXjEWb0MXn1QQIoYmzZeAhKYLpLm4-oF6UaiNbVL10UYG_HImmUi97yUGY4Oa_tnA1ElkKcAyW_rDGAegUOhVla0eXQUuCzBpV8734u0UEacM4FR3iFDTg==&ref=11137526",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=U3bE1oEz-v61TOPPWJm7sf4njZZmRWy9APq_pheSHWsI9EQd_zEvLR7nTKpHk8neFkqt7L42RI_AyfUlzou5lwRZfgK3axYL3YkMyzenRUtLRV3vXJ_Z0cO6B50r86Mmjn6kKeCaZoLj0kYOix0KJZOhl5zzj352fv--RQ==&ref=11137526",
    "published": "2026-11-13T17:29:52Z"
   },
   {
@@ -4089,7 +4185,7 @@
    "date_th": "พฤหัสบดีที่ 5 พฤศจิกายน 2569 เวลา 09.00 น.",
    "title": "เตรียมลงพื้นที่เชียงใหม่–ลำปาง สัมมนาโครงสร้างประชากร และศึกษาร่างกฎหมายคุ้มครองผู้รับงานไปทำที่บ้าน",
    "page": "https://parliamentx.com/social/2569/s/35.html",
-   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=RmF2v_pN7FBFDv8eqp8rnmGmRwrdM01p-1IEyEk9SEi3s-RXtXjEWb0MXn1QQIoYmzZeAhKYLpLm4-oF6UaiNbVL10UYG_HImmUi97yUGY4Oa_tnA1ElkKcAyW_rDGAegUOhVla0eXQUuCzBpV8734u0UEacM4FR3iFDTg==&ref=11137526",
+   "official": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=U3bE1oEz-v61TOPPWJm7sf4njZZmRWy9APq_pheSHWsI9EQd_zEvLR7nTKpHk8neFkqt7L42RI_AyfUlzou5lwRZfgK3axYL3YkMyzenRUtLRV3vXJ_Z0cO6B50r86Mmjn6kKeCaZoLj0kYOix0KJZOhl5zzj352fv--RQ==&ref=11137526",
    "published": "2026-11-05T00:00:00Z"
   },
   {
