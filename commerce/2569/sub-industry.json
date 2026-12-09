@@ -1,10 +1,51 @@
 [
  {
+  "n": 21,
+  "date": "2026-12-17",
+  "time": "10.00",
+  "room": "ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom)",
+  "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=v6WEmoXdUTsSoBrvRlosFeht_t6_t21Bv4SUumljVUkGR_aHQj6BOWMXwO6LRAmbn72LLZgKuue8dmsR9fVwzqXfaZiX2dybiG2JlS8KCE4vbeJkPCFmWo82dALXjnDGLRNu_Ud_fDeFAJu4JgMTSuiQvMVepbLKfo8VMQ==&ref=11348487",
+    "size": 152457
+   },
+   {
+    "k": "agenda",
+    "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=MaMKXRNuRH-A7l76aK8"
+   }
+  ],
+  "media": {},
+  "chair": "",
+  "chair_role": "",
+  "headline": "ความคืบหน้าการจัดทำรายงานการพิจารณาศึกษา",
+  "summary": "การประชุมวันพฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 10.00 น. ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom) ตามมาตรการประหยัดพลังงานตามมติคณะรัฐมนตรี ตามหนังสือนัดประชุม วาระคือการพิจารณาความคืบหน้าการจัดทำรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "ความคืบหน้าการจัดทำรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "อุตสาหกรรม",
+   "วาระการประชุม"
+  ],
+  "places": [],
+  "pending": false,
+  "upcoming": true
+ },
+ {
   "n": 20,
   "date": "2026-11-30",
-  "time": "",
-  "room": "",
+  "time": "13.00",
+  "room": "ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom)",
   "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=6CohPnjkbgGdNGGYwO7jrJXw0OztTbxDBD26uL-CJpVR_A0XUBSFqCsP7MdTkG_3cDvdWMI-r2l0D2aBXrt2jaOupPtRVWe_DDzG8H9bYBqVQiOSFWPZ2ncdhUbDH_2FjwW6T1NvqS4qMSanr4-ki_e-4Qa2wHbWZTcjDQ==&ref=11275035",
+    "size": 138951
+   },
    {
     "k": "agenda",
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=1dfYgBXF3me4d2syuXo"
@@ -13,20 +54,40 @@
   "media": {},
   "chair": "",
   "chair_role": "",
-  "headline": "การประชุมครั้งที่ 20/2569",
-  "summary": "นัดประชุมครั้งนี้ วุฒิสภายังไม่ได้เผยแพร่หนังสือนัดประชุม เปิดอ่านเอกสารต้นฉบับของรัฐสภาได้จากหน้ารายละเอียด บทสรุปจะเพิ่มหลังวุฒิสภาเผยแพร่สรุปผลการประชุม",
-  "items": [],
-  "tags": [],
+  "headline": "สรุปผลการจัดเสวนา และการเตรียมนำเสนอรายงานการศึกษาด้านอุตสาหกรรมเหล็ก",
+  "summary": "การประชุมวันจันทร์ที่ 30 พฤศจิกายน 2569 เวลา 13.00 น. ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom) ตามมาตรการประหยัดพลังงานตามมติคณะรัฐมนตรี ตามหนังสือนัดประชุม วาระคือการพิจารณาสรุปผลการจัดเสวนาของคณะอนุกรรมาธิการ และการเตรียมความพร้อมนำเสนอรายงานการพิจารณาศึกษา เรื่อง แนวทางการกำกับดูแลคุณภาพมาตรฐานอุตสาหกรรมผลิตเหล็ก และกระบวนการเปลี่ยนผ่านจากระบบ IF สู่ระบบ EF/EAF เพื่อความยั่งยืนตาม SDGs สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "สรุปผลการจัดเสวนาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3.1",
+    "seminar"
+   ],
+   [
+    "เตรียมนำเสนอรายงานการพิจารณาศึกษา เรื่อง แนวทางการกำกับดูแลคุณภาพมาตรฐานอุตสาหกรรมผลิตเหล็ก และการเปลี่ยนผ่านจากระบบ IF สู่ระบบ EF/EAF เพื่อความยั่งยืนตาม SDGs",
+    "วาระที่ 3.2",
+    "sub"
+   ]
+  ],
+  "tags": [
+   "อุตสาหกรรม",
+   "เหล็ก",
+   "วาระการประชุม"
+  ],
   "places": [],
   "pending": false,
-  "upcoming": true
+  "upcoming": false
  },
  {
   "n": 19,
   "date": "2026-11-23",
-  "time": "",
-  "room": "",
+  "time": "13.00",
+  "room": "ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom)",
   "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=3kBOT02tsleR4dl_JboNLThE6kNKgGi2oGy3gxbnXhsRJs20PryFV2H5w8P61OvmKSCsxBbCR3rtvYoZyh3nbjaoSyRiBSQ3xbt2_iRi3nSzW4ByytHoxyQIY78jp0d4SC395T5q2sYW1vFZLx21zm3RJ_SKvs_7zr29Gg==&ref=11216653",
+    "size": 164106
+   },
    {
     "k": "agenda",
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=oQ80hH8MmoKkwpNFY1I"
@@ -35,10 +96,24 @@
   "media": {},
   "chair": "",
   "chair_role": "",
-  "headline": "การประชุมครั้งที่ 19/2569",
-  "summary": "เว็บไซต์วุฒิสภายังไม่ได้เผยแพร่สรุปผลการประชุมครั้งนี้ เปิดอ่านหนังสือนัดประชุมและระเบียบวาระได้จากหน้ารายละเอียด",
-  "items": [],
-  "tags": [],
+  "headline": "ความคืบหน้ารายงานการพิจารณาศึกษา และการเตรียมจัดเสวนา",
+  "summary": "การประชุมวันจันทร์ที่ 23 พฤศจิกายน 2569 เวลา 13.00 น. ประชุมผ่านสื่ออิเล็กทรอนิกส์ (Zoom) ตามมาตรการประหยัดพลังงานตามมติคณะรัฐมนตรี ตามหนังสือนัดประชุม วาระคือการพิจารณาความคืบหน้าการจัดทำรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ และการเตรียมความพร้อมในการจัดเสวนาของคณะอนุกรรมาธิการ สรุปผลจะเพิ่มหลังวุฒิสภาเผยแพร่",
+  "items": [
+   [
+    "ความคืบหน้าการจัดทำรายงานการพิจารณาศึกษาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3.1",
+    "sub"
+   ],
+   [
+    "การเตรียมความพร้อมในการจัดเสวนาของคณะอนุกรรมาธิการ",
+    "วาระที่ 3.2",
+    "seminar"
+   ]
+  ],
+  "tags": [
+   "อุตสาหกรรม",
+   "วาระการประชุม"
+  ],
   "places": [],
   "pending": false,
   "upcoming": false
@@ -145,9 +220,14 @@
  {
   "n": 16,
   "date": "2026-11-05",
-  "time": "",
-  "room": "",
+  "time": "09.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 334 ชั้น 3 อาคารรัฐสภา",
   "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=QNT79LWsWzRDRBkD1lsbXE8N_iSeVG_SbhNLSB8kHjuFNkSEuJByWUwjcCc_k31_G5FJa0W5QbxKbVI8PJeaikfzs6jhnQQs8nDqhSI1AbdBmTlWxzl4c-kZlZdfLF9euttyrL0s93C_kEIc1y9qIHfzKOKlUwos25cxug==&ref=11088950",
+    "size": 163364
+   },
    {
     "k": "agenda",
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=dxAFPs0GzVgF5NrcAgA"
@@ -167,9 +247,14 @@
  {
   "n": 15,
   "date": "2026-10-29",
-  "time": "",
-  "room": "",
+  "time": "09.00",
+  "room": "ห้องประชุมกรรมาธิการ CA 334 ชั้น 3 อาคารรัฐสภา",
   "docs": [
+   {
+    "k": "notice",
+    "url": "https://pis.parliament.go.th/PARFileDownloadProxy/download?s=UoHOroTckzj8dcTM-ymmfiLepkNxLaWPP-N35wqUzEWCjIfVwvPqwkhRIN4IyKt8zWBYL9GsvSyU3MWGt4bmggD6J7zxGzVaxMEezINKfsvjj7JvSVzFjrFRmtZZxGfF8foKgwZSrIyaWFXakVPcuizoE4AOySzKFqopQA==&ref=11348567",
+    "size": 155896
+   },
    {
     "k": "agenda",
     "url": "https://pis.parliament.go.th/PARWeb/doc/meeting-agenda/MeetingAgendaDetailForQRCode?meetingId=Un9TBe6OkJQdsJ5iuL4"
