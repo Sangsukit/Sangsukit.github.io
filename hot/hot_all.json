@@ -1,66 +1,8 @@
 {
- "updated": "2026-12-09T21:22:54Z",
+ "updated": "2026-12-10T09:50:28Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
-  {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
-   "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
-   },
-   "outlets": 3,
-   "count": 3,
-   "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
-   },
-   "meeting": {
-    "n": 12,
-    "date": "2026-11-26",
-    "url": "committee-archive-2569/sub-disaster.html#read-12"
-   },
-   "items": [
-    {
-     "title": "คปภ. ดันประกันหลักสิบรับปีใหม่ คุ้มครองอุบัติเหตุ-ไฟไหม้-โจรกรรม",
-     "url": "https://www.prachachat.net/finance/news-2109067",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-09T09:22:43Z"
-    },
-    {
-     "title": "คปภ. เปิดเวทีสัมมนาวิชาการ International Insurance Symposium 2026 ชี้ 4 ความเสี่ยงโลก เปิดโอกาสประกันภัยไทยแข่งขันในอาเซียน",
-     "url": "https://www.matichon.co.th/economy/news_6008178",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-09T04:36:46Z"
-    },
-    {
-     "title": "Bangkok, 24 provinces warned of storms and heavy wind",
-     "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
-     "lang": "en",
-     "outlet_th": "บางกอกโพสต์",
-     "outlet_en": "Bangkok Post",
-     "date": "2026-12-09T03:44:00Z"
-    }
-   ]
-  },
   {
    "id": "wage",
    "th": "ค่าแรงและการคุ้มครองแรงงาน",
@@ -75,8 +17,8 @@
     "alt_th": "สายการผลิตในโรงงาน",
     "alt_en": "A factory production line"
    },
-   "outlets": 2,
-   "count": 3,
+   "outlets": 1,
+   "count": 2,
    "body": {
     "th": "คณะอนุกรรมาธิการด้านการสวัสดิการและคุ้มครองแรงงาน",
     "en": "Subcommittee on Labour Welfare and Protection",
@@ -94,20 +36,12 @@
    },
    "items": [
     {
-     "title": "‘ไรเดอร์อินชัวร์รันส์’ เปิดตัว HERO Rider นวัตกรรมประกันภัยประชาชนพึ่งได้",
-     "url": "https://www.dailynews.co.th/news/6427253/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-09T17:22:30Z"
-    },
-    {
-     "title": "รวบไรเดอร์หื่น พาผู้โดยสารเมาปักหมุดผิด เข้าโรงแรมขืนใจ",
-     "url": "https://www.matichon.co.th/local/crime/news_6008897",
+     "title": "ก.แรงงาน ขอความร่วมมือนายจ้างให้ลูกจ้างหยุดงาน 16 ธ.ค. ร่วมถวายความอาลัยพระพันปีหลวง",
+     "url": "https://www.matichon.co.th/local/quality-life/news_6009491",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-09T13:13:07Z"
+     "date": "2026-12-10T07:58:43Z"
     },
     {
      "title": "ไรเดอร์ อินชัวร์รันส์ เปิดตัว HERO Rider นวัตกรรมประกันภัย ตั้งเป้าปี 2570 รายได้โต 120 ล้าน",
@@ -116,52 +50,6 @@
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
      "date": "2026-12-09T11:50:07Z"
-    }
-   ]
-  },
-  {
-   "id": "crops",
-   "th": "ราคาพืชผลและเกษตรกร",
-   "en": "Crop prices and farmers",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/crops",
-    "credit": "松岡明芳",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubber_tree_plantation_Thailand_%E3%82%BF%E3%82%A4%E3%81%AE%E3%82%B4%E3%83%A0%E5%9C%92_DSC05246.jpg",
-    "alt_th": "สวนยางพาราเรียงเป็นแถว",
-    "alt_en": "Rows of rubber trees in a plantation"
-   },
-   "outlets": 1,
-   "count": 2,
-   "body": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "parent": null,
-   "meeting": {
-    "n": 41,
-    "date": "2026-11-30",
-    "url": "agriculture/2569/#read-41"
-   },
-   "items": [
-    {
-     "title": "เปิด 5 ข้อเท็จจริงน้ำมัน B20 ลดต้นทุนเกษตรกร ลุ้นเพิ่มรายได้ชาวสวนปาล์ม 3.6 หมื่นล้านต่อปี",
-     "url": "https://www.prachachat.net/economic/news-2109043",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-09T09:30:19Z"
-    },
-    {
-     "title": "ลำไยไทยเจอด่านหินจีน พลิกตรวจ SO₂ ทั้งผล เจรจาคืนเกณฑ์เดิมยังไม่สำเร็จ",
-     "url": "https://www.prachachat.net/economic/news-2109022",
-     "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-09T08:54:14Z"
     }
    ]
   },
@@ -216,25 +104,25 @@
    ]
   },
   {
-   "id": "armed",
-   "th": "กองทัพและกิจการทหาร",
-   "en": "Armed forces and military affairs",
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
    "icon": "cs-security",
    "photo": {
-    "src": "hot/img/armed",
-    "credit": "Mobius1TH",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force_S-70i,_Childrens_Day_2025.png",
-    "alt_th": "เฮลิคอปเตอร์ของกองทัพอากาศไทยจอดบนลานบิน",
-    "alt_en": "A Thai air force helicopter on the apron"
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการด้านกิจการทหาร",
-    "en": "Subcommittee on Military Affairs",
-    "url": "military/2569/sub-military.html"
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
@@ -242,102 +130,144 @@
     "url": "military/2569/"
    },
    "meeting": {
-    "n": 33,
-    "date": "2026-12-02",
-    "url": "military/2569/sub-military.html#read-33"
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
    },
    "items": [
     {
-     "title": "ทบ.ต้อนรับผู้ช่วยทูตฝ่ายทหารสิงคโปร์ ย้ำมิตรภาพสองกองทัพ",
-     "url": "https://www.matichon.co.th/local/news_6008893",
+     "title": "ระบบประกันการว่างงานใน 17 รัฐของอเมริกาถูกโจมตีทางไซเบอร์ หลายรัฐสั่งปิดระบบแล้ว",
+     "url": "https://www.infoquest.co.th/2026/692033",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-09T12:54:46Z"
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-12-10T06:28:16Z"
     }
    ]
   },
   {
-   "id": "socialsec",
-   "th": "ประกันสังคม",
-   "en": "Social security",
-   "icon": "cs-labour",
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
    "photo": {
-    "src": "hot/img/socialsec",
-    "credit": "SquidHomme",
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 23,
+    "date": "2026-12-02",
+    "url": "military/2569/sub-holistic.html#read-23"
+   },
+   "items": [
+    {
+     "title": "\"เขาส่งพ่อเข้าชายแดนวันนี้\" ญาติร้องช่วยพ่อถูกเกณฑ์ไปรบ ไทยกำลังตกเป็นเป้าเกณฑ์กำลังพลของรัสเซียหรือไม่",
+     "url": "https://www.bbc.com/thai/articles/cqy7r38j0267o?at_medium=RSS&at_campaign=rss",
+     "lang": "th",
+     "outlet_th": "บีบีซีไทย",
+     "outlet_en": "BBC News Thai",
+     "date": "2026-12-10T06:11:03Z"
+    }
+   ]
+  },
+  {
+   "id": "civilservice",
+   "th": "ระบบราชการและข้าราชการ",
+   "en": "Government services and civil servants",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/civilservice",
+    "credit": "Per Meistrup",
     "lic": "CC BY-SA 4.0",
     "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
-    "alt_th": "ป้ายกระทรวงแรงงาน",
-    "alt_en": "The Ministry of Labour sign"
+    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
+    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
+    "alt_en": "Aerial view of Bangkok"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
-    "en": "Subcommittee on Social Security",
-    "url": "labour/2569/sub-socialsec.html"
+    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
+    "en": "Subcommittee on Public Administration and Civil Service Development",
+    "url": "committee-archive-2569/sub-dev.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
    },
    "meeting": {
-    "n": 20,
-    "date": "2026-11-11",
-    "url": "labour/2569/sub-socialsec.html#read-20"
+    "n": 18,
+    "date": "2026-12-02",
+    "url": "committee-archive-2569/sub-dev.html#read-18"
    },
    "items": [
     {
-     "title": "เท้ง ปัดตอบแทน ประกันสังคมก้าวหน้า ปมเมินรับนโยบาย ป้อง สก.ส้ม กดบัตรแทนต้องดูเจตนา",
-     "url": "https://www.matichon.co.th/politics/news_6008694",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-09T10:50:40Z"
-    }
-   ]
-  },
-  {
-   "id": "drought",
-   "th": "ภัยแล้งและน้ำเพื่อการเกษตร",
-   "en": "Drought and water for farms",
-   "icon": "cs-agri",
-   "photo": {
-    "src": "hot/img/drought",
-    "credit": "NASA image created by Jesse Allen",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Drought_in_Southeast_Asia_(14733).jpg",
-    "alt_th": "ภาพดาวเทียมแสดงพื้นที่แห้งแล้งในเอเชียตะวันออกเฉียงใต้",
-    "alt_en": "Satellite image of drought in Southeast Asia"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการการบริหารจัดการน้ำในพื้นที่เกษตรนอกเขตชลประทาน",
-    "en": "Subcommittee on Water for Farms outside Irrigation Zones",
-    "url": "agriculture/2569/sub-water.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
-   },
-   "meeting": {
-    "n": 21,
-    "date": "2026-11-24",
-    "url": "agriculture/2569/sub-water.html#read-21"
-   },
-   "items": [
-    {
-     "title": "ฝนหลวงกางแผนปี’70 ดีเดย์ ก.พ. เปิดปฏิบัติการรับมือภัยแล้ง เติมน้ำเขื่อน-ลดฝุ่น PM 2.5",
-     "url": "https://www.prachachat.net/economic/news-2109019",
+     "title": "สกัดซากสัตว์ปีกแช่แข็ง 20 ตัน ชายแดนอุบลฯ พบไร้ใบอนุญาตนำเข้า",
+     "url": "https://www.prachachat.net/economic/news-2109261",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-09T08:46:50Z"
+     "date": "2026-12-10T05:26:12Z"
+    }
+   ]
+  },
+  {
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
+   "photo": {
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
+   },
+   "meeting": {
+    "n": 12,
+    "date": "2026-11-26",
+    "url": "committee-archive-2569/sub-disaster.html#read-12"
+   },
+   "items": [
+    {
+     "title": "คปภ. เปิดเวทีสัมมนาวิชาการ International Insurance Symposium 2026 ชี้ 4 ความเสี่ยงโลก เปิดโอกาสประกันภัยไทยแข่งขันในอาเซียน",
+     "url": "https://www.matichon.co.th/economy/news_6008178",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-09T04:36:46Z"
     }
    ]
   }
