@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:59:03Z",
+ "updated": "2026-12-11T23:44:42Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
@@ -17,8 +17,8 @@
     "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
     "alt_en": "A flooded street and houses"
    },
-   "outlets": 1,
-   "count": 3,
+   "outlets": 3,
+   "count": 4,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
     "en": "Subcommittee on National Disaster Management",
@@ -36,78 +36,28 @@
    },
    "items": [
     {
-     "title": "รัดเกล้า ผิดหวังอนุทินไม่ตอบเอง ปมบริหารน้ำท่วม-สารพิษ ส่ง โฆษกแจง ก็ตอบไม่ตรงคำถาม",
-     "url": "https://www.matichon.co.th/politics/news_6010531",
+     "title": "ปิดสวิตช์ฝุ่นพิษ PM 2.5 ผ่าแผน “พลังงานจิ๋ว SMR” อาวุธลับทวงคืนฟ้าใส อย่างยั่งยืน",
+     "url": "https://www.matichon.co.th/sdg-updates/news_6011517",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-11T05:23:38Z"
+     "date": "2026-12-11T15:38:22Z"
     },
     {
-     "title": "กทม.แจงลมสงบ ทำฟ้าขมุกขมัว PM2.5 กลับมาสะสม ชี้ความชื้นสูงเอื้อเกิดฝุ่นอ้วน เฝ้าระวังถึง 19 ธ.ค.",
-     "url": "https://www.matichon.co.th/local/news_6010399",
+     "title": "รัฐบาล ยัน นายกฯ อนุทิน สั่งเตรียมรับมือฝุ่น PM2.5 ล่วงหน้ามา 3 เดือนแล้ว",
+     "url": "https://www.thairath.co.th/news/politic/2977825",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-11T04:05:47Z"
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-11T13:43:45Z"
     },
     {
-     "title": "คปภ. เปิดเวทีสัมมนาวิชาการ International Insurance Symposium 2026 ชี้ 4 ความเสี่ยงโลก เปิดโอกาสประกันภัยไทยแข่งขันในอาเซียน",
-     "url": "https://www.matichon.co.th/economy/news_6008178",
+     "title": "คพ.เตือนฝุ่น PM 2.5 อีก 7 วันเสี่ยงสะสมเพิ่ม กทม.สีส้ม 3 จังหวัดสีแดง จ่อคุมเข้มแหล่งกำเนิด",
+     "url": "https://www.prachachat.net/news/news-2109996",
      "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-09T04:36:46Z"
-    }
-   ]
-  },
-  {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
-   },
-   "outlets": 1,
-   "count": 2,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
-   },
-   "items": [
-    {
-     "title": "ทนายนรเศรษฐ์’ ร้อง ตร.ไซเบอร์ เอาผิดร้านตู้คีบตุ๊กตา ปมพนัน-ฟอกเงิน จี้สอบนอมินี จิมมี่",
-     "url": "https://www.matichon.co.th/local/crime/news_6010607",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-11T05:53:51Z"
-    },
-    {
-     "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า",
-     "url": "https://www.matichon.co.th/economy/eco-report/news_6010011",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-11T02:47:43Z"
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-11T09:22:45Z"
     }
    ]
   },
@@ -140,77 +90,73 @@
    },
    "items": [
     {
-     "title": "ทรัมป์เผย ต่ออายุพักรบการค้ากับจีน ปักกิ่งซื้อสินค้าเกษตรเพิ่ม",
-     "url": "https://www.matichon.co.th/foreign/news_6010338",
+     "title": "ผู้ว่าฯระยอง นำทีมพบ “สรวุฒิ” ผนึกกำลังกระทรวงเกษตรฯ แก้ภัยแล้งระยองชง",
+     "url": "https://www.matichon.co.th/region/news_6011336",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-11T03:05:10Z"
+     "date": "2026-12-11T11:36:41Z"
     }
    ]
   },
   {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
+   "id": "rice",
+   "th": "ข้าวและชาวนา",
+   "en": "Rice and rice farmers",
+   "icon": "cs-agri",
    "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
+    "src": "hot/img/rice",
+    "credit": "Eerin25",
     "lic": "CC0",
     "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
+    "page": "https://commons.wikimedia.org/wiki/File:Rice_paddy_in_Thailand_(Boon_Kho_Ku_Sui_Bridge).jpg",
+    "alt_th": "ทุ่งนาข้าวสีเขียวและสะพานไม้ไผ่",
+    "alt_en": "Green rice paddies with a bamboo walkway"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
    },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
+   "parent": null,
    "meeting": {
-    "n": 23,
-    "date": "2026-12-02",
-    "url": "military/2569/sub-holistic.html#read-23"
+    "n": 36,
+    "date": "2026-10-26",
+    "url": "agriculture/2569/#read-36"
    },
    "items": [
     {
-     "title": "\"เขาส่งพ่อเข้าชายแดนวันนี้\" ญาติร้องช่วยพ่อถูกเกณฑ์ไปรบ ไทยกำลังตกเป็นเป้าเกณฑ์กำลังพลของรัสเซียหรือไม่",
-     "url": "https://www.bbc.com/thai/articles/cqy7r38j0267o?at_medium=RSS&at_campaign=rss",
+     "title": "ผู้ส่งออกข้าวไทย ชี้ ปี70 เหนื่อยขึ้น ยืนเป้าชิงตลาดโลก 7 ล้านตัน กาง 6 ปัจจัยดี-เสี่ยง",
+     "url": "https://www.matichon.co.th/economy/news_6011219",
      "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-12-10T06:11:03Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-11T10:18:06Z"
     }
    ]
   },
   {
-   "id": "wage",
-   "th": "ค่าแรงและการคุ้มครองแรงงาน",
-   "en": "Wages and worker protection",
+   "id": "jobs",
+   "th": "การหางานและแรงงานต่างชาติ",
+   "en": "Jobs and migrant workers",
    "icon": "cs-labour",
    "photo": {
-    "src": "hot/img/wage",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-    "lic": "CC BY 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice,_Poland.jpg",
-    "alt_th": "สายการผลิตในโรงงาน",
-    "alt_en": "A factory production line"
+    "src": "hot/img/jobs",
+    "credit": "Bigcitydata",
+    "lic": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Silom_-_Bangkok.jpg",
+    "alt_th": "อาคารสำนักงานย่านสีลม กรุงเทพฯ",
+    "alt_en": "Office towers in Silom, Bangkok"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการด้านการสวัสดิการและคุ้มครองแรงงาน",
-    "en": "Subcommittee on Labour Welfare and Protection",
-    "url": "labour/2569/sub-welfare.html"
+    "th": "คณะอนุกรรมาธิการด้านการจัดหางานและพัฒนาฝีมือแรงงาน",
+    "en": "Subcommittee on Employment and Skills",
+    "url": "labour/2569/sub-employment.html"
    },
    "parent": {
     "th": "คณะกรรมาธิการการแรงงาน",
@@ -218,18 +164,60 @@
     "url": "labour/2569/"
    },
    "meeting": {
-    "n": 25,
+    "n": 24,
     "date": "2026-11-18",
-    "url": "labour/2569/sub-welfare.html#read-25"
+    "url": "labour/2569/sub-employment.html#read-24"
    },
    "items": [
     {
-     "title": "ไรเดอร์ อินชัวร์รันส์ เปิดตัว HERO Rider นวัตกรรมประกันภัย ตั้งเป้าปี 2570 รายได้โต 120 ล้าน",
-     "url": "https://www.matichon.co.th/economy/news_6008934",
+     "title": "ตลาดแรงงานไทยปี 2570 สายงานไหน \"ไปต่อยาก\"และต้องปรับตัวอย่างไรเมื่อ AI ครองเมือง?",
+     "url": "https://www.thairath.co.th/money/economics/thai_economics/2977713",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-11T07:49:36Z"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
+   },
+   "items": [
+    {
+     "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า",
+     "url": "https://www.matichon.co.th/economy/eco-report/news_6010011",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-09T11:50:07Z"
+     "date": "2026-12-11T02:47:43Z"
     }
    ]
   }
