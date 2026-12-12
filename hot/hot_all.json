@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T23:44:42Z",
- "feeds_ok": 12,
+ "updated": "2026-12-12T14:55:42Z",
+ "feeds_ok": 14,
  "window_h": 72,
  "topics": [
   {
@@ -17,8 +17,8 @@
     "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
     "alt_en": "A flooded street and houses"
    },
-   "outlets": 3,
-   "count": 4,
+   "outlets": 5,
+   "count": 9,
    "body": {
     "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
     "en": "Subcommittee on National Disaster Management",
@@ -36,28 +36,28 @@
    },
    "items": [
     {
-     "title": "ปิดสวิตช์ฝุ่นพิษ PM 2.5 ผ่าแผน “พลังงานจิ๋ว SMR” อาวุธลับทวงคืนฟ้าใส อย่างยั่งยืน",
-     "url": "https://www.matichon.co.th/sdg-updates/news_6011517",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-11T15:38:22Z"
-    },
-    {
-     "title": "รัฐบาล ยัน นายกฯ อนุทิน สั่งเตรียมรับมือฝุ่น PM2.5 ล่วงหน้ามา 3 เดือนแล้ว",
-     "url": "https://www.thairath.co.th/news/politic/2977825",
-     "lang": "th",
-     "outlet_th": "ไทยรัฐ",
-     "outlet_en": "Thairath",
-     "date": "2026-12-11T13:43:45Z"
-    },
-    {
-     "title": "คพ.เตือนฝุ่น PM 2.5 อีก 7 วันเสี่ยงสะสมเพิ่ม กทม.สีส้ม 3 จังหวัดสีแดง จ่อคุมเข้มแหล่งกำเนิด",
-     "url": "https://www.prachachat.net/news/news-2109996",
+     "title": "กทม. ขอความร่วมมือรัฐ-เอกชน WFH 14-15 ธ.ค. ลดการสะสมฝุ่น PM2.5 ล่วงหน้า",
+     "url": "https://www.prachachat.net/biz-movement/news-2110432",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-11T09:22:45Z"
+     "date": "2026-12-12T12:28:59Z"
+    },
+    {
+     "title": "กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วงหน้า ก่อนคาดการณ์ค่าPM2.5เพิ่มสูง",
+     "url": "https://www.dailynews.co.th/news/6434132/",
+     "lang": "th",
+     "outlet_th": "เดลินิวส์",
+     "outlet_en": "Daily News",
+     "date": "2026-12-12T12:05:00Z"
+    },
+    {
+     "title": "กทม.ขอความร่วมมือภาครัฐ+เอกชน WFH 14–15 ธ.ค. ลดสะสมฝุ่น PM2.5",
+     "url": "https://www.matichon.co.th/heading-news/news_6012325",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-12T11:59:41Z"
     }
    ]
   },
@@ -75,8 +75,8 @@
     "alt_th": "สวนยางพาราเรียงเป็นแถว",
     "alt_en": "Rows of rubber trees in a plantation"
    },
-   "outlets": 1,
-   "count": 1,
+   "outlets": 2,
+   "count": 3,
    "body": {
     "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
     "en": "Committee on Agriculture and Cooperatives",
@@ -90,12 +90,250 @@
    },
    "items": [
     {
-     "title": "ผู้ว่าฯระยอง นำทีมพบ “สรวุฒิ” ผนึกกำลังกระทรวงเกษตรฯ แก้ภัยแล้งระยองชง",
-     "url": "https://www.matichon.co.th/region/news_6011336",
+     "title": "อุทาหรณ์ รถบรรทุกอ้อยเบรกลมหมด ไถลพลิกคว่ำ ทับร่างคนงานวัย 57 ปีดับ",
+     "url": "https://www.matichon.co.th/region/news_6012376",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-11T11:36:41Z"
+     "date": "2026-12-12T13:34:51Z"
+    },
+    {
+     "title": "พบแล้ว \"น้องวาวา\" เด็กวัยขวบเศษ หายจากบ้านกลางไร่อ้อย 8 ชม. ชาวบ้านนึกว่าตุ๊กตานอนข้างทาง",
+     "url": "https://www.thairath.co.th/news/local/northeast/2977966",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-12T13:29:09Z"
+    },
+    {
+     "title": "วอนช่วยตามหา น้องวาวา วัย 1 ขวบ 4 เดือน พลัดหลงในป่าอ้อยเกือบวัน ขอทีม K9-โดรนช่วย",
+     "url": "https://www.matichon.co.th/local/news_6012234",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-12T10:35:52Z"
+    }
+   ]
+  },
+  {
+   "id": "labour",
+   "th": "แรงงาน",
+   "en": "Labour",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/labour",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "lic": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
+    "alt_th": "สายการประกอบรถยนต์ในโรงงาน",
+    "alt_en": "A car assembly line"
+   },
+   "outlets": 2,
+   "count": 2,
+   "body": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "parent": null,
+   "meeting": {
+    "n": 32,
+    "date": "2026-12-03",
+    "url": "labour/2569/#read-32"
+   },
+   "items": [
+    {
+     "title": "จีนยกระดับจ้างงานเป็นวาระสำคัญ รับมือ AI เสี่ยงกระทบแรงงาน 70 ล้านคน",
+     "url": "https://www.infoquest.co.th/2026/692768",
+     "lang": "th",
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-12-12T07:14:37Z"
+    },
+    {
+     "title": "เปิดยุคแรงงานหุ่นยนต์ เมื่อโลกเข้าสู่ยุค Physical AI จุดเปลี่ยนครั้งใหญ่ของเศรษฐกิจโลก",
+     "url": "https://www.thairath.co.th/money/tech_innovation/tech_companies/2977899",
+     "lang": "th",
+     "outlet_th": "ไทยรัฐ",
+     "outlet_en": "Thairath",
+     "date": "2026-12-12T06:37:25Z"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
+   },
+   "outlets": 2,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
+   },
+   "items": [
+    {
+     "title": "ยกเครื่องรับภัยไซเบอร์ ด้วย ‘Post Quantum’",
+     "url": "https://www.prachachat.net/no1/news-2110165",
+     "lang": "th",
+     "outlet_th": "ประชาชาติธุรกิจ",
+     "outlet_en": "Prachachat",
+     "date": "2026-12-12T04:01:00Z"
+    },
+    {
+     "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า",
+     "url": "https://www.matichon.co.th/economy/eco-report/news_6010011",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-11T02:47:43Z"
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 23,
+    "date": "2026-12-02",
+    "url": "military/2569/sub-holistic.html#read-23"
+   },
+   "items": [
+    {
+     "title": "\"เขาส่งพ่อเข้าชายแดนวันนี้\" ญาติร้องช่วยพ่อถูกเกณฑ์ไปรบ ไทยกำลังตกเป็นเป้าเกณฑ์กำลังพลของรัสเซียหรือไม่",
+     "url": "https://www.bbc.com/thai/articles/cqy7r38j0267o?at_medium=RSS&at_campaign=rss",
+     "lang": "th",
+     "outlet_th": "บีบีซีไทย",
+     "outlet_en": "BBC News Thai",
+     "date": "2026-12-12T12:20:27Z"
+    }
+   ]
+  },
+  {
+   "id": "socialsec",
+   "th": "ประกันสังคม",
+   "en": "Social security",
+   "icon": "cs-labour",
+   "photo": {
+    "src": "hot/img/socialsec",
+    "credit": "SquidHomme",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Labour_headquarter_sign,_Bangkok.jpg",
+    "alt_th": "ป้ายกระทรวงแรงงาน",
+    "alt_en": "The Ministry of Labour sign"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการด้านการประกันสังคม",
+    "en": "Subcommittee on Social Security",
+    "url": "labour/2569/sub-socialsec.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
+   },
+   "meeting": {
+    "n": 20,
+    "date": "2026-11-11",
+    "url": "labour/2569/sub-socialsec.html#read-20"
+   },
+   "items": [
+    {
+     "title": "‘เชื่อเถอะ เราจะชนะ’ ษัษฐรัมย์ เห็นมากับตา ไฟล์ประกันสังคมตอกย้ำ ‘คนไทยมีชีวิตที่ดีได้’",
+     "url": "https://www.matichon.co.th/politics/news_6012256",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-12T10:46:21Z"
+    }
+   ]
+  },
+  {
+   "id": "livestock",
+   "th": "ปศุสัตว์และประมง",
+   "en": "Livestock and fisheries",
+   "icon": "cs-agri",
+   "photo": {
+    "src": "hot/img/livestock",
+    "credit": "Love Krittaya",
+    "lic": "Public domain",
+    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
+    "alt_th": "วัวกินหญ้าในทุ่งนา",
+    "alt_en": "A cow grazing in a rice field"
+   },
+   "outlets": 1,
+   "count": 1,
+   "body": {
+    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
+    "en": "Subcommittee on Livestock and Fisheries Standards",
+    "url": "agriculture/2569/sub-livestock.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
+    "en": "Committee on Agriculture and Cooperatives",
+    "url": "agriculture/2569/"
+   },
+   "meeting": {
+    "n": 7,
+    "date": "2026-07-15",
+    "url": "agriculture/2569/sub-livestock.html#read-7"
+   },
+   "items": [
+    {
+     "title": "แม่ทัพกุ้ง ทอดผ้าป่าสร้างสนามฟุตบอลโรงเรียน 1.2 ล้าน ยังหนุนให้มีมูลนิธิรับบริจาคแต่ต้องโปร่งใสมี หิริโอตัปปะ",
+     "url": "https://www.matichon.co.th/region/news_6012120",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-12T09:04:39Z"
     }
    ]
   },
@@ -176,132 +414,6 @@
      "outlet_th": "ไทยรัฐ",
      "outlet_en": "Thairath",
      "date": "2026-12-11T07:49:36Z"
-    }
-   ]
-  },
-  {
-   "id": "cyber",
-   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
-   "en": "Cyber and defence industry",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/cyber",
-    "credit": "Christopher Bowns",
-    "lic": "CC BY-SA 2.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
-    "alt_en": "An aisle between server racks in a data centre"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
-    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
-    "url": "military/2569/sub-cyber.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 26,
-    "date": "2026-11-18",
-    "url": "military/2569/sub-cyber.html#read-26"
-   },
-   "items": [
-    {
-     "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า",
-     "url": "https://www.matichon.co.th/economy/eco-report/news_6010011",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-11T02:47:43Z"
-    }
-   ]
-  },
-  {
-   "id": "border",
-   "th": "ชายแดนและความมั่นคง",
-   "en": "Borders and security",
-   "icon": "cs-security",
-   "photo": {
-    "src": "hot/img/border",
-    "credit": "Slleong",
-    "lic": "CC0",
-    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
-    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
-    "alt_en": "A border checkpoint building"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
-    "en": "Subcommittee on Holistic Security",
-    "url": "military/2569/sub-holistic.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
-    "en": "Committee on Military Affairs and State Security",
-    "url": "military/2569/"
-   },
-   "meeting": {
-    "n": 23,
-    "date": "2026-12-02",
-    "url": "military/2569/sub-holistic.html#read-23"
-   },
-   "items": [
-    {
-     "title": "\"เขาส่งพ่อเข้าชายแดนวันนี้\" ญาติร้องช่วยพ่อถูกเกณฑ์ไปรบ ไทยกำลังตกเป็นเป้าเกณฑ์กำลังพลของรัสเซียหรือไม่",
-     "url": "https://www.bbc.com/thai/articles/cqy7r38j0267o?at_medium=RSS&at_campaign=rss",
-     "lang": "th",
-     "outlet_th": "บีบีซีไทย",
-     "outlet_en": "BBC News Thai",
-     "date": "2026-12-10T06:11:03Z"
-    }
-   ]
-  },
-  {
-   "id": "wage",
-   "th": "ค่าแรงและการคุ้มครองแรงงาน",
-   "en": "Wages and worker protection",
-   "icon": "cs-labour",
-   "photo": {
-    "src": "hot/img/wage",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-    "lic": "CC BY 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice,_Poland.jpg",
-    "alt_th": "สายการผลิตในโรงงาน",
-    "alt_en": "A factory production line"
-   },
-   "outlets": 1,
-   "count": 1,
-   "body": {
-    "th": "คณะอนุกรรมาธิการด้านการสวัสดิการและคุ้มครองแรงงาน",
-    "en": "Subcommittee on Labour Welfare and Protection",
-    "url": "labour/2569/sub-welfare.html"
-   },
-   "parent": {
-    "th": "คณะกรรมาธิการการแรงงาน",
-    "en": "Committee on Labour",
-    "url": "labour/2569/"
-   },
-   "meeting": {
-    "n": 25,
-    "date": "2026-11-18",
-    "url": "labour/2569/sub-welfare.html#read-25"
-   },
-   "items": [
-    {
-     "title": "ไรเดอร์ อินชัวร์รันส์ เปิดตัว HERO Rider นวัตกรรมประกันภัย ตั้งเป้าปี 2570 รายได้โต 120 ล้าน",
-     "url": "https://www.matichon.co.th/economy/news_6008934",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-09T11:50:07Z"
     }
    ]
   }
