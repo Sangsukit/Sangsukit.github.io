@@ -1,63 +1,113 @@
 {
- "updated": "2026-12-09T05:55:57Z",
+ "updated": "2026-12-13T06:00:20Z",
  "feeds_ok": 12,
  "window_h": 72,
  "topics": [
   {
-   "id": "livestock",
-   "th": "ปศุสัตว์และประมง",
-   "en": "Livestock and fisheries",
-   "icon": "cs-agri",
+   "id": "disaster",
+   "th": "น้ำท่วมและภัยพิบัติ",
+   "en": "Floods and disasters",
+   "icon": "cs-admin",
    "photo": {
-    "src": "hot/img/livestock",
-    "credit": "Love Krittaya",
-    "lic": "Public domain",
-    "lic_url": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Oxen_in_rice_farm_Thailand.jpg",
-    "alt_th": "วัวกินหญ้าในทุ่งนา",
-    "alt_en": "A cow grazing in a rice field"
+    "src": "hot/img/disaster",
+    "credit": "ลิดกับเป้",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
+    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
+    "alt_en": "A flooded street and houses"
    },
-   "outlets": 2,
-   "count": 3,
+   "outlets": 4,
+   "count": 8,
    "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาคุณภาพและมาตรฐานด้านปศุสัตว์ และการประมง",
-    "en": "Subcommittee on Livestock and Fisheries Standards",
-    "url": "agriculture/2569/sub-livestock.html"
+    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
+    "en": "Subcommittee on National Disaster Management",
+    "url": "committee-archive-2569/sub-disaster.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
-    "en": "Committee on Agriculture and Cooperatives",
-    "url": "agriculture/2569/"
+    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
+    "en": "Committee on Public Administration",
+    "url": "committee-archive-2569/"
    },
    "meeting": {
-    "n": 7,
-    "date": "2026-07-15",
-    "url": "agriculture/2569/sub-livestock.html#read-7"
+    "n": 12,
+    "date": "2026-11-26",
+    "url": "committee-archive-2569/sub-disaster.html#read-12"
    },
    "items": [
     {
-     "title": "ราคาหมูหน้าฟาร์มขยับขึ้น 2 บาท โรงเชือดเร่งสต๊อกรับปีใหม่ คาดผลผลิตสุกรโลกปี’70 ลดลง",
-     "url": "https://www.prachachat.net/economic/news-2108882",
+     "title": "เช้านี้ 8 เขตในกทม.พบค่าฝุ่น PM 2.5 อยู่ระดับสีส้ม",
+     "url": "https://www.infoquest.co.th/2026/692800",
+     "lang": "th",
+     "outlet_th": "อินโฟเควสท์",
+     "outlet_en": "InfoQuest",
+     "date": "2026-12-13T04:23:03Z"
+    },
+    {
+     "title": "PM2.5 exceeds safe limits in eight Bangkok districts",
+     "url": "https://www.bangkokpost.com/thailand/general/3371654/pm25-exceeds-safe-limits-in-eight-bangkok-districts",
+     "lang": "en",
+     "outlet_th": "บางกอกโพสต์",
+     "outlet_en": "Bangkok Post",
+     "date": "2026-12-13T02:05:00Z"
+    },
+    {
+     "title": "เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เขตทวีวัฒนา-หนองแขม-ขุนเทียน พุ่งสูงสุด",
+     "url": "https://www.matichon.co.th/local/news_6012519",
+     "lang": "th",
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-13T01:58:19Z"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "th": "ไซเบอร์และอุตสาหกรรมป้องกันประเทศ",
+   "en": "Cyber and defence industry",
+   "icon": "cs-security",
+   "photo": {
+    "src": "hot/img/cyber",
+    "credit": "Christopher Bowns",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "alt_th": "ทางเดินระหว่างตู้เซิร์ฟเวอร์ในศูนย์ข้อมูล",
+    "alt_en": "An aisle between server racks in a data centre"
+   },
+   "outlets": 1,
+   "count": 2,
+   "body": {
+    "th": "คณะอนุกรรมาธิการกิจการทางทหารด้านไซเบอร์ เทคโนโลยี อาวุธยุทโธปกรณ์ และอุตสาหกรรมป้องกันประเทศ",
+    "en": "Subcommittee on Cyber, Technology, Arms and Defence Industry",
+    "url": "military/2569/sub-cyber.html"
+   },
+   "parent": {
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
+   },
+   "meeting": {
+    "n": 26,
+    "date": "2026-11-18",
+    "url": "military/2569/sub-cyber.html#read-26"
+   },
+   "items": [
+    {
+     "title": "ยกเครื่องรับภัยไซเบอร์ ด้วย ‘Post Quantum’",
+     "url": "https://www.prachachat.net/no1/news-2110165",
      "lang": "th",
      "outlet_th": "ประชาชาติธุรกิจ",
      "outlet_en": "Prachachat",
-     "date": "2026-12-09T04:52:20Z"
+     "date": "2026-12-12T04:01:00Z"
     },
     {
-     "title": "15 ค่ายแห่ร่วมคึกคัก รถเก่าแลกใหม่-จยย.อีวี ‘อนุทิน’ถก’อันวาร์’บูมศก. เชื่อม’ระบบราง’2ประเทศ มาเลย์เคาะนำเข้ากุ้งไทย",
-     "url": "https://www.matichon.co.th/economy/news_6007443",
+     "title": "ภัยไซเบอร์: ปัจจัยสำคัญต่อความมั่นคงทางการค้า",
+     "url": "https://www.matichon.co.th/economy/eco-report/news_6010011",
      "lang": "th",
      "outlet_th": "มติชน",
      "outlet_en": "Matichon",
-     "date": "2026-12-08T23:00:36Z"
-    },
-    {
-     "title": "สุริยะ เผยข่าวดี มาเลเซียยอมในหลักการเปิดนำเข้ากุ้งจากไทยแล้ว เตรียมเร่งสรุปรายละเอียดทางปฏิบัติโดยเร็ว",
-     "url": "https://www.matichon.co.th/economy/news_6006909",
-     "lang": "th",
-     "outlet_th": "มติชน",
-     "outlet_en": "Matichon",
-     "date": "2026-12-08T08:25:14Z"
+     "date": "2026-12-11T02:47:43Z"
     }
    ]
   },
@@ -76,7 +126,7 @@
     "alt_en": "Rows of rubber trees in a plantation"
    },
    "outlets": 1,
-   "count": 2,
+   "count": 1,
    "body": {
     "th": "คณะกรรมาธิการการเกษตรและสหกรณ์",
     "en": "Committee on Agriculture and Cooperatives",
@@ -90,104 +140,96 @@
    },
    "items": [
     {
-     "title": "กรมวิชาการเกษตรลุยตรวจโรงงานปุ๋ยนครปฐม สกัดใช้กากอุตสาหกรรมผิดมาตรฐาน",
-     "url": "https://www.dailynews.co.th/news/6425226/",
+     "title": "บสย.ปลดล็อกทุนเอสเอ็มอี พลิกสวนทุเรียน ‘มีสุขฟาร์ม’ สู่ไม้ทองคำลิตรละ 5 ล้าน",
+     "url": "https://www.matichon.co.th/economy/eco-report/news_6012215",
      "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-09T05:39:54Z"
-    },
-    {
-     "title": "ออกมาตรการเร่งด่วน เยียวยาเกษตรกรผู้เพาะเลี้ยงสัตว์น้ำภาคตะวันออก",
-     "url": "https://www.dailynews.co.th/news/6424510/",
-     "lang": "th",
-     "outlet_th": "เดลินิวส์",
-     "outlet_en": "Daily News",
-     "date": "2026-12-09T05:34:00Z"
+     "outlet_th": "มติชน",
+     "outlet_en": "Matichon",
+     "date": "2026-12-13T03:07:26Z"
     }
    ]
   },
   {
-   "id": "disaster",
-   "th": "น้ำท่วมและภัยพิบัติ",
-   "en": "Floods and disasters",
-   "icon": "cs-admin",
+   "id": "jobs",
+   "th": "การหางานและแรงงานต่างชาติ",
+   "en": "Jobs and migrant workers",
+   "icon": "cs-labour",
    "photo": {
-    "src": "hot/img/disaster",
-    "credit": "ลิดกับเป้",
-    "lic": "CC BY-SA 3.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Thailand,_flood_nontaburi_02.jpg",
-    "alt_th": "ถนนและบ้านเรือนที่มีน้ำท่วมขัง",
-    "alt_en": "A flooded street and houses"
+    "src": "hot/img/jobs",
+    "credit": "Bigcitydata",
+    "lic": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Silom_-_Bangkok.jpg",
+    "alt_th": "อาคารสำนักงานย่านสีลม กรุงเทพฯ",
+    "alt_en": "Office towers in Silom, Bangkok"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการการจัดการภัยพิบัติระดับชาติ",
-    "en": "Subcommittee on National Disaster Management",
-    "url": "committee-archive-2569/sub-disaster.html"
+    "th": "คณะอนุกรรมาธิการด้านการจัดหางานและพัฒนาฝีมือแรงงาน",
+    "en": "Subcommittee on Employment and Skills",
+    "url": "labour/2569/sub-employment.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
+    "th": "คณะกรรมาธิการการแรงงาน",
+    "en": "Committee on Labour",
+    "url": "labour/2569/"
    },
    "meeting": {
-    "n": 12,
-    "date": "2026-11-26",
-    "url": "committee-archive-2569/sub-disaster.html#read-12"
+    "n": 24,
+    "date": "2026-11-18",
+    "url": "labour/2569/sub-employment.html#read-24"
    },
    "items": [
     {
-     "title": "Bangkok, 24 provinces warned of storms and heavy wind",
-     "url": "https://www.bangkokpost.com/thailand/general/3369224/bangkok-24-provinces-warned-of-storms-and-heavy-wind",
+     "title": "Debt and rigid rules keep undocumented Thai workers going in South Korea",
+     "url": "https://www.bangkokpost.com/thailand/general/3371495/debt-and-rigid-rules-keep-undocumented-thai-workers-going-in-south-korea",
      "lang": "en",
      "outlet_th": "บางกอกโพสต์",
      "outlet_en": "Bangkok Post",
-     "date": "2026-12-09T03:44:00Z"
+     "date": "2026-12-12T22:07:00Z"
     }
    ]
   },
   {
-   "id": "civilservice",
-   "th": "ระบบราชการและข้าราชการ",
-   "en": "Government services and civil servants",
-   "icon": "cs-admin",
+   "id": "border",
+   "th": "ชายแดนและความมั่นคง",
+   "en": "Borders and security",
+   "icon": "cs-security",
    "photo": {
-    "src": "hot/img/civilservice",
-    "credit": "Per Meistrup",
-    "lic": "CC BY-SA 4.0",
-    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bangkok-highways-and-airport-train_IMG_9206.jpg",
-    "alt_th": "ภาพมุมสูงของกรุงเทพมหานคร",
-    "alt_en": "Aerial view of Bangkok"
+    "src": "hot/img/border",
+    "credit": "Slleong",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Betong_checkpoint_1.jpg",
+    "alt_th": "อาคารด่านตรวจคนเข้าเมืองบริเวณชายแดน",
+    "alt_en": "A border checkpoint building"
    },
    "outlets": 1,
    "count": 1,
    "body": {
-    "th": "คณะอนุกรรมาธิการพัฒนาระบบบริหารราชการแผ่นดินและบุคลากรภาครัฐ",
-    "en": "Subcommittee on Public Administration and Civil Service Development",
-    "url": "committee-archive-2569/sub-dev.html"
+    "th": "คณะอนุกรรมาธิการกิจการทหารด้านความมั่นคงแบบองค์รวม",
+    "en": "Subcommittee on Holistic Security",
+    "url": "military/2569/sub-holistic.html"
    },
    "parent": {
-    "th": "คณะกรรมาธิการการบริหารราชการแผ่นดิน",
-    "en": "Committee on Public Administration",
-    "url": "committee-archive-2569/"
+    "th": "คณะกรรมาธิการการทหารและความมั่นคงของรัฐ",
+    "en": "Committee on Military Affairs and State Security",
+    "url": "military/2569/"
    },
    "meeting": {
-    "n": 18,
+    "n": 23,
     "date": "2026-12-02",
-    "url": "committee-archive-2569/sub-dev.html#read-18"
+    "url": "military/2569/sub-holistic.html#read-23"
    },
    "items": [
     {
-     "title": "น็อนแบงก์ชง ธปท.รวมใบอนุญาต คุมเพดานดอกเบี้ยบีบกู้ไม่ผ่านพุ่ง",
-     "url": "https://www.prachachat.net/no1/news-2108632",
+     "title": "\"เขาส่งพ่อเข้าชายแดนวันนี้\" ญาติร้องช่วยพ่อถูกเกณฑ์ไปรบ ไทยกำลังตกเป็นเป้าเกณฑ์กำลังพลของรัสเซียหรือไม่",
+     "url": "https://www.bbc.com/thai/articles/cqy7r38j0267o?at_medium=RSS&at_campaign=rss",
      "lang": "th",
-     "outlet_th": "ประชาชาติธุรกิจ",
-     "outlet_en": "Prachachat",
-     "date": "2026-12-09T02:09:00Z"
+     "outlet_th": "บีบีซีไทย",
+     "outlet_en": "BBC News Thai",
+     "date": "2026-12-12T12:20:27Z"
     }
    ]
   }
